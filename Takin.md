@@ -1,1 +1,42 @@
-INFORMATION
+### **Spawning and Taming**
+
+Takin are [Rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [Tundra Alpine](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#tundra-alpine) biomes. They spwan in groups. up to 4. Males are uncommon and have. 25% chance of spawning. The Takin is not sexually dimorphic.
+
+The Takin is a [Slow](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [Defensive](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#defensive) animal and is harmless if left alone. However, players who anger these beautiful beasts will be met with a charge!
+
+The Takin can be tamed with [Herbivore Kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#kibble).
+
+### **Care**
+
+The Takin has 21 hearts (42 points) of health, can deal 3 hearts of damage, and drop 3 [Medium meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#medium-meat) and 3 leather upon death.
+
+Takin are [Large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with modest food needs. They eat a [Herbivorous diet](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet), consisting of fruit, vegetables & roughage.
+
+Takin can use the [Salt Lick](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Salt-Lick), [Boomer-Ball](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Boomer-Ball) and [Scratching Post](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Scratching-Post) enrichment items.
+
+Takin are a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with [Arctic Moss](https://github.com/ZAWA-Evolved/ZAWA/wiki/Plants#arctic-moss). As large animals they have a [Gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 72,000 ticks (1hr In Game), and give birth to 1 baby that will take 6 minecraft days to [Reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
+
+### **Exhibit Building**
+
+Takin live in groups of up to 20 Individuals! 
+
+Although most will not make enclosures for this many, the Takin's enclosures need to
+be pretty large! Takin live in mountainous areas, so rocks and rocky landscape are important.
+
+Takin are usually peaceful animal, but do not always co-exist with other species! 
+Although they may enjoy some avian company!
+
+Takin enjoy some coverage from various plants! BYG: Holly, Pine & Fir trees go well for some
+depth to the enclosures. [Arctic Moss](https://github.com/ZAWA-Evolved/ZAWA/wiki/Plants#arctic-moss)  & [Arctic Poppies](https://github.com/ZAWA-Evolved/ZAWA/wiki/Plants#arctic-poppy) are a nice splash of colour as well, with 
+ferns, tall ferns, grass & tall grass to accompany them.
+
+<!DOCTYPE html><h2 style="box-sizing: border-box; margin-top: 24px; margin-bottom: 16px; font-size: 1.5em; font-weight: var(--base-text-weight-semibold, 600); line-height: 1.25; padding-bottom: 0.3em; border-bottom: 1px solid var(--color-border-muted); caret-color: rgb(36, 41, 47); color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; text-decoration: none;">Variants</h2><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 16px; caret-color: rgb(36, 41, 47); color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; text-decoration: none;">Takin have four subspecies variants; Mishimi, Golden, Bhutan & Sichuan.</p>
+
+ | Mishimi| Golden| Bhutan | Sichuan | Baby
+-- | -- | -- | --| --
+  |   |   |  |
+
+<br class="Apple-interchange-newline">
+
+
+
