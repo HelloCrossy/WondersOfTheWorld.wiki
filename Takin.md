@@ -8,7 +8,7 @@ The Takin can be tamed with [Herbivore Kibble](https://github.com/ZAWA-Evolved/Z
 
 ### **Care**
 
-The Takin has 21 hearts (42 points) of health, can deal 3 hearts of damage, and drop 3 [Large meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#large-meat)& 3 leather upon death.
+The Takin has 21 hearts (42 points) of health, can deal 3 hearts of damage, and drop 3 [Large meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#large-meat) & 3 leather upon death.
 
 Takin are [Large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with modest food needs. They eat a [Herbivorous diet](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet), consisting of fruit, vegetables & roughage.
 
