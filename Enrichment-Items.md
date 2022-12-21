@@ -1,1 +1,0 @@
-Enrichment Items Information
