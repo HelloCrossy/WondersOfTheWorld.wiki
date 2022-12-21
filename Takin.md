@@ -1,6 +1,6 @@
 ### **Spawning and Taming**
 
-Takin are [Rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [Tundra Alpine](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#tundra-alpine) biomes. They spwan in groups. up to 4. Males are uncommon and have. 25% chance of spawning. The Takin is not sexually dimorphic.
+Takin are [Rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [Tundra Alpine](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#tundra-alpine) biomes. They spawn in groups of up to 4. Males are uncommon and have. 25% chance of spawning. The Takin is not sexually dimorphic.
 
 The Takin is a [Slow](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [Defensive](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#defensive) animal and is harmless if left alone. However, players who anger these beautiful beasts will be met with a charge!
 
@@ -8,7 +8,7 @@ The Takin can be tamed with [Herbivore Kibble](https://github.com/ZAWA-Evolved/Z
 
 ### **Care**
 
-The Takin has 21 hearts (42 points) of health, can deal 3 hearts of damage, and drop 3 [Medium meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#medium-meat) and 3 leather upon death.
+The Takin has 21 hearts (42 points) of health, can deal 3 hearts of damage, and drop 3 [Large meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#large-meat)& 3 leather upon death.
 
 Takin are [Large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with modest food needs. They eat a [Herbivorous diet](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet), consisting of fruit, vegetables & roughage.
 
