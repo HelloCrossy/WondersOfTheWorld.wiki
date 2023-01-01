@@ -4,7 +4,7 @@ Eurasian Lynx are [Super-Rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-
 
 The Eurasian Lynx is a [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [Aggressive](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#aggressive) animal and will attack!.
 
-The Takin can be tamed with [Carnivore Kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#kibble).
+The Eurasian Lynx can be tamed with [Carnivore Kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#kibble).
 
 ### **Care**
 
