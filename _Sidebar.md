@@ -14,7 +14,7 @@
 ### **[Ambients](https://github.com/ZAWA-Evolved/ZAWA/wiki/Ambient)**
 
 - [Stick Insect](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/)
-- [Discus Fish](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/)
+- [Discus Fish](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Discus-Fish)
 
 ### **[Plants](https://github.com/ZAWA-Evolved/ZAWA/wiki/)**
 
