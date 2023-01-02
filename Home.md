@@ -8,7 +8,7 @@ Chilotic,
 808s, 
 Kiew, 
 2by2WithNoah, 
-& Ferstborn,
+& Ferstborn!
 
 
 Our aim is to bring animals from all across the world onto YOUR screen! 
