@@ -1,6 +1,6 @@
 ### **Spawning and taming**
 
-Stick Insects are [Rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [Temperate Forest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#temperate-forest) biomes. They spawn either individually or in pairs.
+Stick Insects are [Rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [Temperate Forest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#temperate-forest), [Deep Rainforest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#deep-rainforest) & [Dry Rainforest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#dry-rainforest) biomes. They spawn either individually or in pairs.
 
 As ambient, [Neutral](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animals, they can be [Picked Up](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#bare-hand-capture) without issue. As [Slow](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed animals, it will most likely be quite easy to catch them!
 
