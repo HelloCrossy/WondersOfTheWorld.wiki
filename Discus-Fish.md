@@ -1,6 +1,6 @@
 ### **Spawning and taming**
 
-Discus Fish are [Uncommon](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in ponds, lakes and other water features in [Deep Rainforest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#deerp-rainforest) biomes. They always spawn in schools of 3-5 fish.
+Discus Fish are [Rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in ponds, lakes and other water features in [Deep Rainforest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#deerp-rainforest) biomes. They always spawn in schools of 3-5 fish.
 
 As ambient, [Neutral](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animals, they can be [Picked Up](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#bare-hand-capture) without issue. They can also be picked up in a bucket. As [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed animals, it may take you a couple tries.
 
