@@ -20,8 +20,8 @@ Discus Fish can be bred with [Earthworms](https://github.com/ZAWA-Evolved/ZAWA/w
 
 ### **Variants**
 
-The Discus Fish has 10 variants, Heckel, Green, Brown, Turquoise, Pigeon Blood, Golden, Blue, Red, White & Ghost of which only 3 are  natural spawns! (Heckel, Green, Brown)
+The Discus Fish has 10 variants, Heckel, Green, Brown, Turquoise, Pigeon Blood, Golden, Blue, Red, White & Yellow-Faced Ghost of which only 3 are  natural spawns! (Heckel, Green, Brown)
 
-| Heckel| Green| Brown| Turquoise|Pigeon Blood|  Golden|Blue| Red| White| Ghost |
+| Heckel| Green| Brown| Turquoise|Pigeon Blood|  Golden|Blue| Red| White| Yellow- Faced Ghost |
 -- | --| --|  --|  --|  --|  --|  --|  --|  --|
   |     |      |       |       |       |       |       |       |          |         
