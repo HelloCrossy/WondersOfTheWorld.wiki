@@ -22,6 +22,6 @@ Stick Insect can be bred with Jungle Leaves.
 
 The Stick Insect has 6 variants, Metallic, Vietnamese, Annam, Thorny, Mossy & Common Indian. The stick insect has no breed only variants
 
-| Metallic| Vietnamese| Annam| Thorny|Mossy|  Common Indian|
--- | --| --|  --|  --|  --| 
-  |     |      |       |       |       |       |
+| Metallic| Vietnamese| Annam| Thorny|Mossy|  Common Indian|Peruvian Fire|
+-- | --| --|  --|  --|  --| --| 
+  |     |      |       |       |       |       |       |
