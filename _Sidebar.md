@@ -2,7 +2,7 @@
 
 - [Takin](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Takin)
 - [Bongo](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Bongo)
-- [Oryx](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Gemsbok)
+- [Oryx](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Oryx)
 - [Nyala](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Water-Buffalo)
 - [Saiga Antelope](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Mouse-Deer)
 - [Tibetan Antelope](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Lowland-Anoa)
