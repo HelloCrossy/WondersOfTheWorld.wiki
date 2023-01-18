@@ -2,7 +2,7 @@ Welcome to the Wonders-Of-The-World wiki!
 
 Wonders Of The World Is A ZAWA Evolved Addon (1.16.5) 
 
-WOWTW is run by a small team of creators, 
+WOTW is run by a small team of creators, 
 Hellocrossy, 
 Chilotic, 
 808s, 
