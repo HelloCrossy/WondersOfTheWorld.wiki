@@ -1,6 +1,6 @@
 ### **Spawning and Taming**
 
-Sitatunga are [Rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [Wet Savannah](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#wet-rainforest) biomes. They spawn in groups of up to 3. Males are rare and have a 1:6 chance of spawning. Sitatunga are sexually dimorphic.
+Sitatunga are [Rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [Dry Savannah](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#dry-rainforest) biomes. They spawn in groups of up to 3. Males are rare and have a 1:6 chance of spawning. Sitatunga are sexually dimorphic.
 
 Sitatunga are [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [Defensive](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#defensive) animal and will attack if angered.
 
