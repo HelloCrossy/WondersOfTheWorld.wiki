@@ -2,7 +2,7 @@
 
 Oryx are [Rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [Dry Savannah](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#dry-rainforest) biomes. They spawn in groups of up to 3. Males are rare and have a 1:6 chance of spawning. Oryx are not sexually dimorphic.
 
-Oryx are [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [Defensive](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#defensive) animal and will attack if angered.
+Oryx are [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [Territorial](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#territorial) animal.
 
 Oryx can be tamed with [Herbivore Kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#kibble).
 
@@ -10,7 +10,7 @@ Oryx can be tamed with [Herbivore Kibble](https://github.com/ZAWA-Evolved/ZAWA/w
 
 Oryx have 21 hearts (42 points) of health, can deal 3 hearts of damage, and drop 2 [Large meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#large-meat) and 3 leather upon death.
 
-Oryx are [Large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with modest food needs. They eat a [Herbivorous diet](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet), consisting of diverse fruit, vegetables & roughage.
+Oryx are [Large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with modest food needs. They eat a [Ruminant diet](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet), consisting of vegetables, grasses, ferns & roughage.
 
 Oryx can use the [Boomer Ball](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Boomer-Ball), [Salt Lick](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Salt-lick) and [Scratching Post](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Scratching-Post) enrichment items.
 
