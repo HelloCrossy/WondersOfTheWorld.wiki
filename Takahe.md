@@ -1,6 +1,6 @@
 ### **Spawning and Taming**
 
-The Takahe is a [Rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [Dry Grassland](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#dry-grassland) biomes. They spawn in groups of up to 4. Males are uncommon and have. 20% chance of spawning. The Takahe is not sexually dimorphic.
+The Takahe is a [Rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [Dry Grassland](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#dry-grassland) biomes. They spawn in groups of up to 4. Males are uncommon and have a 20% chance of spawning. The Takahe is not sexually dimorphic.
 
 Takahe are [Fast](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [Neutral](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#defensive) animals
 
