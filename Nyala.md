@@ -2,7 +2,7 @@
 
 Nyala are [Rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [Wet Savannah](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#wet-rainforest) biomes. They spawn in groups of up to 3. Males are rare and have a 1:6 chance of spawning. Nyala are sexually dimorphic.
 
-Nyala are [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [Defensive](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#defensive) animal and will attack if angered.
+Nyala are [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [Territorial](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#territorial) animals.
 
 Nyala can be tamed with [Herbivore Kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#kibble).
 
