@@ -2,7 +2,7 @@
 
 The Serval Is A [Rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [Wet Savannah](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#wet-savannah) biomes. They spawn individually. Males are uncommon and have a 25% chance of spawning. The Serval is not sexually dimorphic.
 
-The Takin is a [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [Aggressive](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#aggressive) animal and will bite if approached!
+The Serval is a [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [Aggressive](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#aggressive) animal and will bite if approached!
 
 The Serval can be tamed with [Carnivore Kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#kibble).
 
