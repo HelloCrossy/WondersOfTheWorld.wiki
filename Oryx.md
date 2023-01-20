@@ -1,6 +1,6 @@
 ### **Spawning and Taming**
 
-Oryx are [Rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [Dry Savannah](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#dry-rainforest) biomes. They spawn in groups of up to 3. Males are rare and have a 1:6 chance of spawning. Oryx are not sexually dimorphic.
+Oryx are [Rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [Dry Savannah](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#dry-rainforest) biomes. They spawn in groups of up to 4. Males are rare and have a 1:6 chance of spawning. Oryx are not sexually dimorphic.
 
 Oryx are [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [Territorial](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#territorial) animal.
 
