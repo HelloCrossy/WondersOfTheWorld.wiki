@@ -4,11 +4,11 @@ The Takahe is a [Rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#ra
 
 Takahe are [Fast](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [Neutral](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#defensive) animals
 
-Lowland Anoa can be tamed with [Insectivore Kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#kibble).
+Takahe can be tamed with [Insectivore Kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#kibble).
 
 ### **Care**
 
-Takahe have 7 hearts (14 points) of health and deals 2 hearts of damage It drops 3 feathers & 2 bones.
+Takahe have 7 hearts (14 points) of health and deal 0 hearts of damage It drops 3 feathers & 2 bones.
 
 Takahe are [Small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with modest food needs. They eat an [Insectivore diet](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet), consisting of ZAWA Ambient Bugs, Bug Box Insects & Spider Eyes.
 
