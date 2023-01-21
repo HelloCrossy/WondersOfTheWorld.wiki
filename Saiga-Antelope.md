@@ -14,7 +14,7 @@ Saiga Antelope are [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-sta
 
 Saiga Antelope can use the [Scented Ball](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Scented-Ball), [Salt Lick](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Salt-lick) and [Scratching Post](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Scratching-Post) enrichment items.
 
-Saiga Antelope are a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with [Fan Palm](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#deep-rainforest). As Large animals they have a [Gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 72,000 ticks (1hr In Game), and give birth to 1 baby that will take 6 minecraft days to [Reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
+Saiga Antelope are a [Low](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with [Fan Palm](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#deep-rainforest). As Large animals they have a [Gestation Time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 72,000 ticks (1hr In Game), and give birth to 1 baby that will take 6 minecraft days to [Reach Adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
 ### **Exhibit Building**
 
