@@ -14,7 +14,7 @@ Sitatunga are [Large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#siz
 
 Sitatunga can use the [Boomer Ball](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Boomer-Ball), [Salt Lick](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Salt-lick) and [Scratching Post](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Scratching-Post) enrichment items.
 
-Sitatunga are a [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with Potatoes. As Large animals they have a [Gestation Time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 72,000 ticks (1hr In Game), and give birth to 1 baby that will take 6 minecraft days to [Reach Adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
+Sitatunga are a [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with [Water Hyacinths](https://github.com/ZAWA-Evolved/ZAWA/wiki/Plants#water-hyacinth). As Large animals they have a [Gestation Time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 72,000 ticks (1hr In Game), and give birth to 1 baby that will take 6 minecraft days to [Reach Adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
 ### **Exhibit Building**
 
