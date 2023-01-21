@@ -14,7 +14,7 @@ Emu are [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) an
 
 Emu can use the [Scratching Post](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Scratching-Post) enrichment item.
 
-Emu are a [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with [Brown Rat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#brown-rat). As medium animals they have a [Gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 56,000 ticks (47 Mins In Game), and give birth to 4 babies that will take 4 2/3 minecraft days to [Reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
+Emu are a [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with [Brown Rat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#brown-rat). As medium animals they have a [Gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 56,000 ticks (47 Mins In Game), and give birth to 3-4 babies that will take 4 2/3 minecraft days to [Reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
 ### **Exhibit Building**
 
