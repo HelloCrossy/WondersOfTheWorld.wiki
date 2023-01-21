@@ -14,7 +14,7 @@ Serval are [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size)
 
 Servals can use the [Scented-Ball](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Scented-Ball) and [Scratching Post](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Scratching-Post) enrichment items.
 
-Servals are a [low](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with Raw Cod. As medium animals they have a [Gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 56,000 ticks (47 Mins In Game), and give birth to 2 babies maximum, that will take 4 2/3 minecraft days to [Reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
+Servals are a [Low](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with Raw Cod. As medium animals they have a [Gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 56,000 ticks (47 Mins In Game), and give birth to 2 babies maximum, that will take 4 2/3 minecraft days to [Reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
 ### **Exhibit Building**
 
