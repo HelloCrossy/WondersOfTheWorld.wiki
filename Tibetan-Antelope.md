@@ -1,6 +1,6 @@
 ### **Spawning and Taming**
 
-Tibetan Antelope are [Uncommon](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [Wet Savannah](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#wet-rainforest) biomes. They spawn in groups of up to 3. Males are rare and have a 1:6 chance of spawning. Tibetan Antelope are not sexually dimorphic.
+Tibetan Antelope are [Uncommon](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [Coastal Taiga](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#coastal-taiga) biomes. They spawn in groups of up to 3. Males are rare and have a 1:6 chance of spawning. Tibetan Antelope are not sexually dimorphic.
 
 Tibetan Antelope are [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [Territorial](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#territorial) animals.
 
