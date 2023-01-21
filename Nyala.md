@@ -1,6 +1,6 @@
 ### **Spawning and Taming**
 
-Nyala are [Rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [Dry Savannah](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#dry-savannah) biomes. They spawn in groups of up to 3. Males are rare and have a 1:6 chance of spawning. Nyala are sexually dimorphic.
+Nyala are [Rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [Dry Savannah](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#dry-savannah) biomes. They spawn in groups of up to 3. Males are rare and have a 1:4 chance of spawning. Nyala are sexually dimorphic.
 
 Nyala are [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [Territorial](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#territorial) animals.
 
