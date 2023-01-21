@@ -14,7 +14,7 @@ Takin are [Large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) a
 
 Takin can use the [Salt Lick](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Salt-Lick), [Boomer-Ball](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Boomer-Ball) and [Scratching Post](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Scratching-Post) enrichment items.
 
-Takin are a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with [Arctic Moss](https://github.com/ZAWA-Evolved/ZAWA/wiki/Plants#arctic-moss). As large animals they have a [Gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 72,000 ticks (1hr In Game), and give birth to 1 baby that will take 6 minecraft days to [Reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
+Takin are a [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with [Arctic Moss](https://github.com/ZAWA-Evolved/ZAWA/wiki/Plants#arctic-moss). As large animals they have a [Gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 72,000 ticks (1hr In Game), and give birth to 1 baby that will take 6 minecraft days to [Reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
 ### **Exhibit Building**
 
