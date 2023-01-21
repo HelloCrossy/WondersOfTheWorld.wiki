@@ -14,7 +14,7 @@ Tibetan Antelope are [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-s
 
 Tibetan Antelope can use the [Scented Ball](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks-#Scented-Ball), [Salt Lick](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Salt-lick) and [Scratching Post](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Scratching-Post) enrichment items.
 
-Tibetan Antelope are a [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with [Fan Palm](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#deep-rainforest). As Large animals they have a [Gestation Time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 72,000 ticks (1hr In Game), and give birth to 1 baby that will take 6 minecraft days to [Reach Adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
+Tibetan Antelope are a [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with Spruce Leaves. As Large animals they have a [Gestation Time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 72,000 ticks (1hr In Game), and give birth to 1 baby that will take 6 minecraft days to [Reach Adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
 ### **Exhibit Building**
 
