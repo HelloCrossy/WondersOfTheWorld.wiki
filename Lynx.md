@@ -10,7 +10,7 @@ The Lynx can be tamed with [Carnivore Kibble](https://github.com/ZAWA-Evolved/ZA
 
 The Lynx has 13 hearts (26 points) of health, can deal 5 hearts of damage, and drop 1 [Medium meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#medium-meat) and 2 bones upon death.
 
-Lynx are [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with modest food needs. They eat a [Small Carnivore diet](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet), consisting of small animals, snall animal meat & eggs .
+Lynx are [Low](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with modest food needs. They eat a [Small Carnivore diet](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet), consisting of small animals, snall animal meat & eggs .
 
 Lynx can use the [Scented-Ball](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Scented-Ball) and [Scratching Post](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Scratching-Post) enrichment items.
 
