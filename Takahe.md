@@ -12,7 +12,7 @@ Takahe have 7 hearts (14 points) of health and deal 0 hearts of damage It drops 
 
 Takahe are [Small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with modest food needs. They eat an [Insectivore diet](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet), consisting of ZAWA Ambient Bugs, Bug Box Insects & Spider Eyes.
 
-The Takahe can use the [Scented Ball](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Scented-Ball), [Hanging Browse](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Hanging-Browse) and [Puzzle Feeder](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Puzzle-Feeder) enrichment items.
+The Takahe can use the [Scented Ball](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Scented-Ball), [Hanging Browse](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Hanging-Browse), Ball Pool and [Puzzle Feeder](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Puzzle-Feeder) enrichment items.
 
 Takahe are a [Low](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with [Earthworms](https://github.com/ZAWA-Evolved/ZAWA/wiki/Bug-Box#insects) As small animals they have a [Gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 40,000 ticks (34 Mins In Game), and give birth to 1-2 babies that will take 3 1/3 minecraft days to [Reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
