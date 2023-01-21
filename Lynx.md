@@ -10,11 +10,11 @@ The Lynx can be tamed with [Carnivore Kibble](https://github.com/ZAWA-Evolved/ZA
 
 The Lynx has 13 hearts (26 points) of health, can deal 5 hearts of damage, and drop 1 [Medium meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#medium-meat) and 2 bones upon death.
 
-Lynx are [Low](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with modest food needs. They eat a [Small Carnivore diet](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet), consisting of small animals, snall animal meat & eggs .
+Lynx are [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with modest food needs. They eat a [Small Carnivore diet](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet), consisting of small animals, snall animal meat & eggs .
 
 Lynx can use the [Scented-Ball](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Scented-Ball) and [Scratching Post](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Scratching-Post) enrichment items.
 
-Lynx are a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with [Raw Rabbit]. As Medium animals they have a [Gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 56,000 ticks (47 mins In Game), and give birth to 3 babies that will take 4 2/3 minecraft days to [Reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
+Lynx are a [Low](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with [Raw Rabbit]. As Medium animals they have a [Gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 56,000 ticks (47 mins In Game), and give birth to 3 babies that will take 4 2/3 minecraft days to [Reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
 ### **Exhibit Building**
 
