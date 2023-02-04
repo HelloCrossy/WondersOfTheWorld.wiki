@@ -2,7 +2,7 @@
 
 Kiwi are [Rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [Wet Forest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#wet-forest) biomes. They spawn in groups of up to 4. Males are rare and have a 1:6 chance of spawning. Kiwi are not sexually dimorphic.
 
-Kiwi are [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [Timid](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#timid) animals.
+Kiwi are [Slow](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed), [Timid](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#timid) animals.
 
 Kiwi can be tamed with [Omnivore Kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#kibble).
 
@@ -12,9 +12,9 @@ Kiwi have 6 hearts (12 points) of health, can deal 0.5 hearts of damage, and dro
 
 kiwi are [Small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with modest food needs. They eat an [Omnivore diet](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet). 
 
-Kiwi can use the [Scented Nall](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#scented-ball), [Hanging Browse](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#hanging-browse), and [Apple Ice Treat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#apple-ice-treat) enrichment items.
+Kiwi can use the [Scented Ball](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#scented-ball), [Hanging Browse](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#hanging-browse), and [Apple Ice Treat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#apple-ice-treat) enrichment items.
 
-Kiwi are a [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with [Fan Palm](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#deep-rainforest). As Small animals they have a [Gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 40,000 ticks (1hr In Game), and lay 1 egg. Their chick will take 3 1/3 minecraft days to [Reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
+Kiwi are a [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with [Fan Palm](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#deep-rainforest). As Small animals they have a [Gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 40,000 ticks and lay 1 egg. Their chick will take 3 1/3 minecraft days to [Reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
 ### **Exhibit Building**
 
