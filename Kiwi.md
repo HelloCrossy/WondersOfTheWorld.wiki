@@ -1,6 +1,6 @@
 ### **Spawning and Taming**
 
-Kiwi are [Rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [Wet Forest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#wet-forest) biomes. They spawn in groups of up to 4. Males are rare and have a 1:6 chance of spawning. Kiwi are not sexually dimorphic.
+Kiwi are [Rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [Wet Forest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#wet-forest) biomes. They spawn in groups of up to 2. Males are slightly rarer than females, with a 1:2 chance of spawning. Kiwi are not sexually dimorphic.
 
 Kiwi are [Slow](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed), [Timid](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#timid) animals.
 
@@ -10,7 +10,7 @@ Kiwi can be tamed with [Omnivore Kibble](https://github.com/ZAWA-Evolved/ZAWA/wi
 
 Kiwi have 6 hearts (12 points) of health, can deal 0.5 hearts of damage, and drop [Small meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#small-meat) and 2 feathers upon death.
 
-kiwi are [Small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with modest food needs. They eat an [Omnivore diet](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet). 
+Kiwi are [Small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with modest food needs. They eat an [Omnivore diet](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet). 
 
 Kiwi can use the [Scented Ball](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#scented-ball), [Hanging Browse](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#hanging-browse), and [Apple Ice Treat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#apple-ice-treat) enrichment items.
 
