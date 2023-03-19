@@ -24,8 +24,8 @@ Arty
 DONORS & OTHER SPECIAL THANKS
 
 Shoresy - Oscar Model & Some Textures
-Frikinzi
-Mnesikos
-Platinum
-Beta Testers
+Frikinzi - Ambient Help
+Mnesikos - General Help, Feedback
+Platinum - Feedback
+Beta Testers - Testing, Feedback
 
