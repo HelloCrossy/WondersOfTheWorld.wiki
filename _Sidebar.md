@@ -15,11 +15,6 @@
 
 ### **[Ambients](https://github.com/ZAWA-Evolved/ZAWA/wiki/Ambient)**
 
-- [Stick Insect](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Stick-Insect)
 - [Discus Fish](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Discus-Fish)
-
-### **[Plants](https://github.com/ZAWA-Evolved/ZAWA/wiki/)**
-
-### **[Blocks](https://github.com/ZAWA-Evolved/ZAWA/wiki/)**
-
-### **[Items](https://github.com/ZAWA-Evolved/ZAWA/wiki/)**
+- [Oscars](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Oscars)
+- [Freshwater Angelfish](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Freshwater-Angelfish)
