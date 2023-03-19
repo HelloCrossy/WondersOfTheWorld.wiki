@@ -25,6 +25,5 @@ Saiga Antelope are a [Low](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-bree
 
  Gender|  Summer| Winter |Baby
 --| -- | -- |-- |
---| -- | -- |-- |
   |   |   |     |
 <br class="Apple-interchange-newline">
