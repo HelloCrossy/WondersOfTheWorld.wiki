@@ -1,31 +1,31 @@
-DEV TEAM
+_**DEV TEAM**_
 
-HelloCrossy67
+**HelloCrossy67**
 - Coding, Dev Management, Modelling, Texturing, Ambients
 
-Kiew
+**Kiew**
 - Modelling, Texturing
 
-chilotic
+**chilotic**
 - Ambients
 
-808s/Sleep
+**808s/Sleep**
 - Modelling, Texturing, Ambients
 
-LleoZCL
+**LleoZCL**
 - Modelling, Texturing
 
-Arty
+**Arty**
 - Assets, Pixel Art
 
-2by2WithNoah
+**2by2WithNoah**
 - Modelling
 
-DONORS & OTHER SPECIAL THANKS
+_**DONORS & OTHER SPECIAL THANKS**_
 
-Shoresy - Oscar Model & Some Textures
-Frikinzi - Ambient Help
-Mnesikos - General Help, Feedback
-Platinum - Feedback
-Beta Testers - Testing, Feedback
+* **Shoresy** - Oscar Model & Some Textures
+* **Frikinzi** - Ambient Help
+* **Mnesikos** - General Help, Feedback
+* **Platinum** - Feedback
+* **Beta Testers** - Testing, Feedback
 
