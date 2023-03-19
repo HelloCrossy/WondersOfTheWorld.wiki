@@ -1,4 +1,3 @@
-[REDACTED]
 ### **Spawning and Taming**
 
 Mouse Deer are [Super Rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [Deep Rainforest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#deep-rainforest) biomes. They spawn alone it in pairs. Males are uncommon and have a 1:6 chance of spawning. The Mouse Deer is not sexually dimorphic.
