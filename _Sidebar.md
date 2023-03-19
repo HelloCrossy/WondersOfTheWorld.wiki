@@ -16,5 +16,5 @@
 ### **[Ambients](https://github.com/ZAWA-Evolved/ZAWA/wiki/Ambient)**
 
 - [Discus Fish](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Discus-Fish)
-- [Oscars](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Oscars)
+- [Oscars](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Oscars)
 - [Freshwater Angelfish](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Freshwater-Angelfish)
