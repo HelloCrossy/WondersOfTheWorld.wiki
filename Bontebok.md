@@ -1,6 +1,6 @@
 ### **Spawning and Taming**
 
-Bontebok are [Rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [Wet Rainforest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#wet-rainforest) biomes. They spawn in groups of up to 3. Males are rare and have a 1:6 chance of spawning. Bontebok are sexually dimorphic.
+Bontebok are [Rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [Dry Grassland](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#dry-grassland) biomes. They spawn in groups of up to 3. Males are rare and have a 1:6 chance of spawning. Bontebok are sexually dimorphic.
 
 Bontebok are [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [Territorial](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#territorial) animals.
 
