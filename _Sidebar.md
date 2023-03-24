@@ -6,7 +6,7 @@
 - [Nyala](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Nyala)
 - [Saiga Antelope](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Saiga-Antelope)
 - [Tibetan Antelope](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Tibetan-Antelope)
-- [Sitatunga](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Sitatunga)
+- [Bontebok](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Sitatunga)
 - [Lynx](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Lynx)
 - [Serval](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Serval)
 - [Takahe](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Takahe)
