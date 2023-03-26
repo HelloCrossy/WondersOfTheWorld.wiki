@@ -25,7 +25,7 @@ _**DONORS & OTHER SPECIAL THANKS**_
 
 * **Shoresy** - Oscar Model & Some Textures
 * **Frikinzi** - Ambient Help
-* **Mnesikos** - General Help, Feedback
-* **Platinum** - Feedback
+* **Mnesikos** - General Help, Feedback, Coding
+* **Platinum, Sophia, alonetraveler, lars, LuzimBR** - Roster Contributions
 * **Beta Testers** - Testing, Feedback
 
