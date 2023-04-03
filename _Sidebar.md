@@ -12,6 +12,8 @@
 - [Takahe](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Takahe)
 - [Emu](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Emu)
 - [Kiwi](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Kiwi)
+- [Bee-Eater](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Bee-Eater)
+- [Vulture](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Vulture)
 
 ### **[Ambients](https://github.com/ZAWA-Evolved/ZAWA/wiki/Ambient)**
 
