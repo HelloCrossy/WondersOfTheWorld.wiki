@@ -16,7 +16,7 @@ _**DEV TEAM**_
 - Modelling, Texturing
 
 **Arty**
-- Assets, Pixel Art
+- Texturing, Assets, Pixel Art
 
 **2by2WithNoah**
 - Modelling
