@@ -8,7 +8,7 @@ Kiwi can be tamed with [Omnivore Kibble](https://github.com/ZAWA-Evolved/ZAWA/wi
 
 ### **Care**
 
-Kiwi have 6 hearts (12 points) of health, can deal 0.5 hearts of damage, and drop [Small meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#small-meat) and 2 feathers upon death.
+Kiwi have 4 hearts (8 points) of health, can deal 0.5 hearts of damage, and drop [Small meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#small-meat) and 2 feathers upon death.
 
 Kiwi are [Tiny](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with modest food needs. They eat an [Omnivore diet](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet). 
 
