@@ -1,8 +1,8 @@
 ### **Spawning and Taming**
 
-Bongo are [Super-Rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [Wet Rainforest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#wet-rainforest) biomes. They spawn individually. Males are uncommon and have a 25% chance of spawning. The Bongo is sexually dimorphic.
+Bongo are [Super-Rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [Deep Rainforest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#deep-rainforest) biomes. They spawn individually. Males are uncommon and have a 25% chance of spawning. The Bongo is sexually dimorphic.
 
-The Bongo is a [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [Territorial](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#territorial) animals.
+The Bongo is a [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [Timid](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#timid) animals.
 The Bongo can be tamed with [Herbivore Kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#kibble).
 
 ### **Care**
@@ -11,7 +11,7 @@ The Bongo has 21 hearts (42 points) of health, can deal 3 hearts of damage, and 
 
 Bongos are [Large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with modest food needs. They eat a [Ruminant diet](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet), consisting of vegetables, grasses, ferns & roughage .
 
-Bongo can use the [Boomer Ball](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Boomer-Ball), [Salt Lick](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Salt-lick) and [Scratching Post](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Scratching-Post) enrichment items.
+Bongo can use the [Sprinkler](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Sprinkler) and [Scratching Post](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Scratching-Post) enrichment items.
 
 Bongo are a [Low](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with Vines. As Large animals they have a [Gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 72,000 ticks (1hr In Game), and give birth to 1 baby that will take 6 minecraft days to [Reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
