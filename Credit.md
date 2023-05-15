@@ -18,9 +18,6 @@ _**DEV TEAM**_
 **Arty**
 - Texturing, Assets, Pixel Art
 
-**2by2WithNoah**
-- Modelling
-
 _**DONORS & OTHER SPECIAL THANKS**_
 
 * **Shoresy** - Oscar Model & Some Textures
