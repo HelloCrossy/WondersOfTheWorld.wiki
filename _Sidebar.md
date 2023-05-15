@@ -4,6 +4,7 @@
 - [Bongo](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Bongo)
 - [Nyala](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Nyala)
 - [Oryx](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Oryx)
+- [Tibetan Antelope](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Tibetan-Antelope)
 
 ### **[Ambients](https://github.com/ZAWA-Evolved/ZAWA/wiki/Ambient)**
 
