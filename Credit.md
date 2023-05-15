@@ -10,10 +10,10 @@ _**DEV TEAM**_
 - Ambients
 
 **808s/Sleep**
-- Modelling, Texturing, Ambients
+- Modelling, Texturing, Ambients, Pixelart
 
 **LleoZCL**
-- Modelling, Texturing
+- Modelling, Texturing, Pixelart
 
 **Arty**
 - Texturing, Assets, Pixel Art
