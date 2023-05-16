@@ -2,7 +2,7 @@
 
 - [Takin](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Takin)
 - [Bongo](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Bongo)
-- [Nyala](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Nyala)
+- [Lowland Nyala](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Lowland-Nyala)
 - [Oryx](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Oryx)
 - [Tibetan Antelope](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Tibetan-Antelope)
 - [Saiga Antelope](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Saiga-Antelope)
