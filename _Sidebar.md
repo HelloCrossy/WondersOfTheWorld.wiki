@@ -7,6 +7,7 @@
 - [Tibetan Antelope](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Tibetan-Antelope)
 - [Saiga Antelope](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Saiga-Antelope)
 - [Serval](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Serval)
+- [Fennec Fox](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Fennec-Fox)
 
 ### **[Ambients](https://github.com/ZAWA-Evolved/ZAWA/wiki/Ambient)**
 
