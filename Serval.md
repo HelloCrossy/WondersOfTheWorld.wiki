@@ -1,6 +1,6 @@
 ### **Spawning and Taming**
 
-The Serval Is A [Rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [Wet Savannah](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#wet-savannah) biomes. They spawn individually. Males are uncommon and have a 25% chance of spawning. The Serval is not sexually dimorphic.
+The Serval Is A [Common](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [Dry Savannah](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#dry-savannah) & [Wet Savannah](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#wet-savannah) biomes. They spawn individually. Males are uncommon and have a 25% chance of spawning. The Serval is not sexually dimorphic.
 
 The Serval is a [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [Aggressive](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#aggressive) animal and will bite if approached!
 
@@ -8,13 +8,13 @@ The Serval can be tamed with [Carnivore Kibble](https://github.com/ZAWA-Evolved/
 
 ### **Care**
 
-The Serval has 13 hearts (26 points) of health, can deal 5 hearts of damage, and drop 3 [Medium meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#medium-meat) & 2 bones upon death.
+The Serval has 8 hearts (16 points) of health, can deal 5 hearts of damage, and drop 1 [Medium meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#medium-meat) & 2 bones upon death.
 
 Serval are [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with tricky food needs. They eat a [Large Carnivore diet](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet), consisting of various large meats!
 
-Servals can use the [Scented-Ball](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Scented-Ball) and [Scratching Post](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Scratching-Post) enrichment items.
+Servals can use the [Puzzle Feeder](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#puzzle-feeder), [Sprinkler](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#sprinkler), [Rope Feeder](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#rope), [Scented Ball](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#scented-ball), [Beef Ice Treat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#beef-ice-treat) and [Hanging Browse](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Hanging-Browse) enrichment items.
 
-Servals are a [Low](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with Raw Cod. As medium animals they have a [Gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 56,000 ticks (47 Mins In Game), and give birth to 2-3 babies, that will take 4 2/3 minecraft days to [Reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
+Servals are a [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with Raw Porkchops. As medium animals they have a [Gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 56,000 ticks (47 Mins In Game), and give birth to 2-3 babies, that will take 4 2/3 minecraft days to [Reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
 ### **Exhibit Building**
 
