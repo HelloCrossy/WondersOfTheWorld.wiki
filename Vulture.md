@@ -4,7 +4,7 @@ Vulture are [Common](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rari
 
 Vultures are [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed), [Aggressive](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#aggressive) animals.
 
-Vulture can be tamed with [Omnivore Kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#kibble).
+Vulture can be tamed with [Carnivore Kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#kibble).
 
 ### **Care**
 
