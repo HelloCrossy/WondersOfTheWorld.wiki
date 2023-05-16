@@ -6,6 +6,7 @@
 - [Oryx](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Oryx)
 - [Tibetan Antelope](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Tibetan-Antelope)
 - [Saiga Antelope](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Saiga-Antelope)
+- [Serval](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Serval)
 
 ### **[Ambients](https://github.com/ZAWA-Evolved/ZAWA/wiki/Ambient)**
 
