@@ -14,7 +14,7 @@ Kiwi are [Tiny](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) ani
 
 Kiwi can use the [Puzzle Feeder](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#puzzle-feeder), [Hanging Browse](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#hanging-browse), [Sprinkler](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#sprinkler), [Rope](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#rope) & [Apple Ice Treat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#apple-ice-treat)  enrichment items.
 
-Kiwi are a [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with [Earthworms](https://github.com/ZAWA-Evolved/ZAWA/wiki/items#earthworms). As tiny animals they have a [Gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 40,000 ticks and lay 1 egg. Their chick will take 3 1/3 minecraft days to [Reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
+Kiwi are a [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with [Earthworms](https://github.com/ZAWA-Evolved/ZAWA/wiki/items#earthworms). As tiny animals they have a [Gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 40,000 ticks and lay up to 2 eggs. Their chick will take 3 1/3 minecraft days to [Reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
 ### **Exhibit Building**
 
