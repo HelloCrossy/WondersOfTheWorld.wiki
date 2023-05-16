@@ -8,7 +8,7 @@ Saiga Antelope can be tamed with [Herbivore Kibble](https://github.com/ZAWA-Evol
 
 ### **Care**
 
-Saiga Antelope have 13 hearts (26 points) of health, can deal 2 hearts of damage, and drop 2 [Medium meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#medium-meat) and 2 leather upon death.
+Saiga Antelope have 8 hearts (16 points) of health, can deal 2 hearts of damage, and drop 2 [Medium meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#medium-meat) and 2 leather upon death.
 
 Saiga Antelope are [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with modest food needs. They eat a [Ruminant diet](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet), consisting of vegetables, grasses, ferns & roughage .
 
