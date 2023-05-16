@@ -9,6 +9,7 @@
 - [Serval](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Serval)
 - [Fennec Fox](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Fennec-Fox)
 - [Emu](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Emu)
+- [Kiwi](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Kiwi)
 
 ### **[Ambients](https://github.com/ZAWA-Evolved/ZAWA/wiki/Ambient)**
 
