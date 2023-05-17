@@ -12,7 +12,7 @@ Tibetan Antelope have 8 hearts (16 points) of health, can deal 3 hearts of damag
 
 Tibetan Antelope are [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with modest food needs. They eat a [Herbivorous diet](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet), consisting of diverse fruit, vegetables & roughage.
 
-Tibetan Antelope can use the [Sprinkler(https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Sprinkler) and [Scratching Post](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Scratching-Post) enrichment items.
+Tibetan Antelope can use the [Sprinkler](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Sprinkler) and [Scratching Post](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Scratching-Post) enrichment items.
 
 Tibetan Antelope are a [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with Arctic Poppies. As Large animals they have a [Gestation Time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 72,000 ticks (1hr In Game), and give birth to 1 baby that will take 6 minecraft days to [Reach Adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
