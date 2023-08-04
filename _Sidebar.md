@@ -11,8 +11,9 @@
 - [Emu](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Emu)
 - [Kiwi](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Kiwi)
 - [South Island Takahe](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/South-Island-Takahe)
-- [Vulture](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Vulture)
+- [New World Vulture](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Vulture)
 - [Turaco](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Turaco)
+- [Tit Bird](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Tit)
 
 ### **[Ambients](https://github.com/ZAWA-Evolved/ZAWA/wiki/Ambient)**
 
