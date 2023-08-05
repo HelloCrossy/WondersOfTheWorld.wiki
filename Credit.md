@@ -1,28 +1,32 @@
-_**DEV TEAM**_
+### **Credits**
 
-**HelloCrossy67**
-- Coding, Dev Management, Modelling, Texturing, Ambients
+Thanks to an amazing group of Devs, helpers, Testers and the community,we have been able to release Wonders Of The World! Here are some of the amazing bunch:
 
-**Kiew**
-- Modelling, Texturing
+**Current Developers**
 
-**chilotic**
-- Ambients
+- Crossy (Owner,Coding, Dev Management, Textures)
+- Sleep (Lead Assets, Models, Textures, Pixelart)
+- Kel (Dev Management, Organisation)
+- Chi (Ambients, Models, Textures, Pixelart)
+- Arty (Models, Textures, Pixelart)
+- Spig (Models, Textures)
 
-**808s/Sleep**
-- Modelling, Texturing, Ambients, Pixelart
+**Past Developers**
 
-**LleoZCL**
-- Modelling, Texturing, Pixelart
+- Kiew 
+- Ferstborn
+- Delorkay
+- 2by2withnoah
+- LleoZCL
 
-**Arty**
-- Texturing, Assets, Pixel Art
+**Special Thanks)
 
-_**DONORS & OTHER SPECIAL THANKS**_
-
-* **Shoresy** - Oscar Model & Some Textures
-* **Frikinzi** - Ambient Help
-* **Mnesikos** - General Help, Feedback, Coding
-* **Platinum, Sophia, alonetraveler, lars, LuzimBR** - Roster Contributions
-* **Beta Testers** - Testing, Feedback
-
+- Sophia
+- Luzim
+- Plat
+- Lars
+- Alone
+- Frikinzi
+- Fisk
+- Shoresy
+- Mila/Mnes
