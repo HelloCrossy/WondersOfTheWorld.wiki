@@ -1,6 +1,10 @@
-Welcome to the Wonders-Of-The-World Wiki Page!
+You have now entered The WOTW Wiki Page... 
 
-Wonders Of the World Is A ZAWA Evolved Addon, for MC 1.16.5
+STAND BY FOR FURTHER INSTRUCTIONS.
 
-WOTW adds 12 animals in 1.0 and 2 Ambients.
+LOADING... LOADING...
+
+Wonders Of The World is a ZAWA Evolved Add-on for Minecraft 1.16
+
+WOTW adds 14 animals in 1.0 and 2 Ambients.
 
