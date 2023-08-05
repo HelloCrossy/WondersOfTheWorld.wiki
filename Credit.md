@@ -19,7 +19,7 @@ Thanks to an amazing group of Devs, helpers, Testers and the community,we have b
 - 2by2withnoah
 - LleoZCL
 
-**Special Thanks)
+**Special Thanks**
 
 - Sophia
 - Luzim
