@@ -6,6 +6,6 @@ LOADING... LOADING...
 
 Wonders Of The World is a ZAWA Evolved Add-on for Minecraft 1.16.5, we have a small team led By Crossy.
 
-WOTW adds 14 animals in 1.0 and 2 Ambients.
+WOTW adds 17 animals in 1.0 and 2 Ambients.
 
 Stay tuned for frequent, smaller to larger updates.
