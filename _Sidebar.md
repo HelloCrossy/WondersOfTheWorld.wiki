@@ -15,7 +15,7 @@
 - [Turaco](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Turaco)
 - [Tit Bird](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Tit)
 - [Mouse Deer](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Mouse-Deer)
-- [Margay](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Margay)
+- [Margay] (https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Margay)
 
 ### **[Ambients](https://github.com/ZAWA-Evolved/ZAWA/wiki/Ambient)**
 
