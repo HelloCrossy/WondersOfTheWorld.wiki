@@ -11,7 +11,7 @@
 - [Emu](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Emu)
 - [Kiwi](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Kiwi)
 - [Eurasian Hoopoe](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Eurasian-Hoopoe)
-- [Laughing Kookaburra](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Laughing Kookaburra)
+- [Laughing Kookaburra](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Laughing-Kookaburra)
 - [New World Vulture](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Vulture)
 - [Turaco](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Turaco)
 - [Spectacled Caiman](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Spectacled-Caiman)
