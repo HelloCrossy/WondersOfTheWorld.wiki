@@ -10,12 +10,13 @@
 - [Fennec Fox](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Fennec-Fox)
 - [Emu](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Emu)
 - [Kiwi](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Kiwi)
-- [South Island Takahe](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/South-Island-Takahe)
+- [Eurasian Hoopoe](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Eurasian-Hoopoe)
+- [Laughing Kookaburra](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Laughing Kookaburra)
 - [New World Vulture](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Vulture)
 - [Turaco](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Turaco)
-- [Tit Bird](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Tit)
+- [Spectacled Caiman](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Spectacled-Caiman)
 - [Mouse Deer](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Mouse-Deer)
-- [Margay] (https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Margay)
+- [Margay](https://github.com/HelloCrossy/Wonders-Of-The-World/wiki/Margay)
 
 ### **[Ambients](https://github.com/ZAWA-Evolved/ZAWA/wiki/Ambient)**
 
