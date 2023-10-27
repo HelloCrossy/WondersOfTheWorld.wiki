@@ -1,6 +1,10 @@
+
+![image](https://github.com/HelloCrossy/WondersOfTheWorld/assets/117866534/133e9f0c-d725-40e2-94ca-b327fce5e92c)
+
+
 ### **Spawning and Taming**
 
-Takin are [Rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [Tundra Alpine](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#tundra-alpine) & [Temperate Alpine](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#temperate-alpine) biomes. They spawn in groups of up to 4. Males are uncommon and have. 25% chance of spawning. The Takin is not sexually dimorphic.
+Takin are [Uncommon](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [Tundra Alpine](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#tundra-alpine) & [Temperate Alpine](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#temperate-alpine) biomes. They spawn in groups of up to 4. Males are uncommon and have a 20% chance of spawning. The Takin is not sexually dimorphic.
 
 The Takin is a [Slow](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [Territorial](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#territorial) animal and is harmless if left alone. However, players who anger these beautiful beasts will be met with a charge!
 
