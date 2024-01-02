@@ -17,7 +17,7 @@ The Takin has 21 hearts (42 points) of health, can deal 3 hearts of damage, and 
 
 Takin are [Large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with modest food needs. They eat a [Herbivorous diet](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet), consisting of fruit, vegetables & roughage.
 
-Takin can use the [Scratching Post](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Scratching-Post), [Sprinkler](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Sprinkler), [Salt Lick](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Salt-Lick)& [Boomer Ball](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Boomer-Ball) enrichment items.
+Takin can use the [Scratching Post](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Scratching-Post), [Scented Ball](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Scented-Ball), [Hanging Browse](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Hanging-Browse), [Leaf Browse](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Leaf-Browse), [Apple Ice Treat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Apple-Ice-Treat), [Salt Lick](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Salt-Lick)& [Boomer Ball](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Boomer-Ball) enrichment items.
 
 Takin are a [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with [Arctic Moss](https://github.com/ZAWA-Evolved/ZAWA/wiki/Plants#arctic-moss). As large animals they have a [Gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 72,000 ticks (1hr In Game), and give birth to 1 baby that will take 6 minecraft days to [Reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
