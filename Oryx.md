@@ -1,7 +1,7 @@
 ## **Oryx**
 ***
 
-
+![image](https://github.com/HelloCrossy/WondersOfTheWorld/assets/117866534/ca86d8ff-acca-4ad3-89a9-ae831325921b)
 
 Oryx are a mysterious antelope located in the arid regions of Africa and Arabian Peninsula.
 
