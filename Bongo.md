@@ -2,7 +2,7 @@
 ***
 
 
-![image](https://github.com/HelloCrossy/WondersOfTheWorld/assets/117866534/89ed1aa4-3121-43d1-8962-d61d04d8703d)
+![image](https://github.com/HelloCrossy/WondersOfTheWorld/assets/117866534/47995e5d-1a97-4f77-a352-ffe0c36133c6)
 
 Bongo are a large sized hoofstock located deep in the rainforests of Africa.
 
