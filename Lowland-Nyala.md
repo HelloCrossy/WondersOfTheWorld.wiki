@@ -1,6 +1,7 @@
 ## **Lowland Nyala**
 ***
 
+![image](https://github.com/HelloCrossy/WondersOfTheWorld/assets/117866534/57d89ece-caf9-491b-854c-beb8b5671781)
 
 Lowland Nyala are posh antelope found in Southern Africa
 
