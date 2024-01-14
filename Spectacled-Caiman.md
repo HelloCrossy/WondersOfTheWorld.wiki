@@ -1,4 +1,4 @@
-## **Takin**
+## **Spectacled Caiman**
 ***
 
 Spectacled Caiman are small sized crocodilian native to South America.
