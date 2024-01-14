@@ -11,7 +11,9 @@ Lowland Nyala are posh antelope found in Southern Africa
 
 Lowland Nyala, or just Nyala, are residents found in the Dry savannahs, appearing at an uncommon frequency.  Males will only make up a fifth of all spawns, but looking for them is extremely easy.  Nyala are majorly sexually dimorphic, with males having blue-grey hides with impressive spiral horns and shaggy lower necks, while females are more dainty, tan in color, and smaller with no horns.
 
-Nyala are always on alert against a hungry predator.  They know when it is time to run, but if they feel like it, they have no problem using their size or horns for good measure.  However, if you don’t give them a reason, you can easily live alongside Nyala.  This makes the taming process easy, altho a tranq rifle should be at hand in the event of an accidental swing at the animal.  They can only be captured using a capture cage
+Nyala are always on alert against a hungry predator.  They know when it is time to run, but if they feel like it, they have no problem using their size or horns for good measure.  However, if you don’t give them a reason, you can easily live alongside Nyala.  This makes the taming process easy, altho a tranq rifle should be at hand in the event of an accidental swing at the animal.  They can only be captured using a capture cage.
+
+Lowland Nyala are tamed with Herbivore Kibble.
 
 ### **Care:**
 ***
