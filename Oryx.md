@@ -1,3 +1,8 @@
+## **Takin**
+***
+
+
+
 Oryx are a mysterious antelope located in the arid regions of Africa and Arabian Peninsula.
 
 ### **Spawning and Taming:**
