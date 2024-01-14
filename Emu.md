@@ -1,3 +1,6 @@
+## **Takin**
+***
+
 ### **Spawning and Taming**
 
 Emu are [Uncommon](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [Dry Grassland](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#dry-grassland), [Dry Savannah](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#dry-savannah) & [Wet Savannah](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#wet-savannah) biomes.They spawn in groups of up to 3. Males and Females are equally likely to spawn. The Emu is not sexually dimorphic.
