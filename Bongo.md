@@ -36,6 +36,6 @@ There are many interpretations of habitats for Bongo, but all follow a similar f
  | Gender| Mountain|Lowland | Baby
 --| -- | -- | --
 Male | -- | --| --
- Female | --| -- | --
+Female | --| -- | --
 
 <br class="Apple-interchange-newline">
