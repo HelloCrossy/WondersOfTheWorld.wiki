@@ -1,6 +1,8 @@
 ## **Turaco**
 ***
 
+![image](https://github.com/HelloCrossy/WondersOfTheWorld/assets/117866534/b52af007-7ce0-495b-8b68-12ad8289599f)
+
 Turaco are small but colorful birds native to the rainforests of Africa.
 
 ### **Spawning and Taming:**
