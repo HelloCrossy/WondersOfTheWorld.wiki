@@ -1,27 +1,32 @@
-## **Takin**
+## **Emu**
 ***
 
-### **Spawning and Taming**
+Emus are large flightless birds native to the badlands of Australia’s outback.
 
-Emu are [Uncommon](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [Dry Grassland](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#dry-grassland), [Dry Savannah](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#dry-savannah) & [Wet Savannah](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#wet-savannah) biomes.They spawn in groups of up to 3. Males and Females are equally likely to spawn. The Emu is not sexually dimorphic.
+### **Spawning and Taming:**
+***
 
-The Emu is a [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [Territorial](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#territorial) animal and is harmless if left alone. However, players who anger these beautiful beasts will be met with a strong peck on the cheek!
+Emu are uncommon spawns across dry grassland, dry savannah and wet savannah biomes.  They’ll spawn in groups of 1 to 3 individuals with equal chances of getting a male or female.
 
-The Emu can be tamed with [Omnivore Kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#kibble).
+Emu, like most ratites, don't like things getting too close.  Most likely this will end in getting slashed by their powerful feet, so tranquilizing is your only option.  They can only be captured using a capture cage.
 
-### **Care**
+Emus are tamed using omnivore kibble.
 
-The Emu has 8 hearts (16 points) of health, can deal 2 hearts of damage, and drop 2 [Medium meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#medium-meat) and 3 feathers upon death.
+### **Care:**
+***
 
-Emu are [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with varied food needs. They eat an [Omnivorous diet](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet), consisting of... well pretty much everything!
+Emu have 21 hearts (42 points) of health, can deal 2 hearts (4 points) of damage, and drop 3 feathers and 2 medium meat upon death.
 
-Emu can use the [Sprinkler](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Sprinkler) & [Apple Ice Treat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Apple-Ice-Treat) enrichment item.
+Emus are large animals with high food needs.  They eat an omnivore diet, consisting of small prey meat, eggs, insects, and shrubbery.
 
-Emu are a [High](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with [Brown Rat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#brown-rat). As medium animals they have a [Gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 56,000 ticks (47 Mins In Game), and give birth to 3-4 babies that will take 4 2/3 minecraft days to [Reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
+Emus can use the boomer ball, hay browse, puzzle feeder, sprinkler, and apple ice treat as enrichment.
 
-### **Exhibit Building**
+Emus are a high fertility species, able to be bred with a brown rat.  They lay a clutch of 1-6 eggs that after hatching reach maturity in 6 days.
 
-(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)
+### **Exhibit Building:**
+***
+
+Emus in zoos are easy to maintain but hard to contain.  They are gifted with an unnatural ability to clear 6 foot fences so take note when designing barriers.  Most habitats have little shrubbery or trees, mostly having grassy or sandy flat land for them to run amuck.  While having a feisty disposition, they can coexist with macropods that live alongside them, such as red kangaroos.  Most of the time people will only house at max 3 in one enclosure. If more, keep an eye in case inter-animal conflict occurs.
 
 <!DOCTYPE html><h2 style="box-sizing: border-box; margin-top: 24px; margin-bottom: 16px; font-size: 1.5em; font-weight: var(--base-text-weight-semibold, 600); line-height: 1.25; padding-bottom: 0.3em; border-bottom: 1px solid var(--color-border-muted); caret-color: rgb(36, 41, 47); color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; text-decoration: none;">Variants</h2><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 16px; caret-color: rgb(36, 41, 47); color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; text-decoration: none;">Emu have 5 variants; The Greater Emu, Bruny Emu, Howe Emu, Moreton  and the Breed only Magnetic Emu</p>
 
