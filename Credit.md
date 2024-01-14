@@ -4,13 +4,14 @@ Thanks to an amazing group of Devs, helpers, Testers and the community,we have b
 
 **Current Developers**
 
-- Crossy (Owner, Coding, Dev Management, Textures, Data Book)
-- Sleep (Lead Assets, Models, Textures, Pixelart)
-- Kel (Dev Management, Organisation)
-- Chi (Ambients, Models, Textures)
-- Arty (Models, Texturers)
-- Spig (Models, Textures)
-- Chunky (Stats, Data Book)
+- HelloCrossy67 (Owner, Coding, Sounds, Ambients)
+- kelshmellow (Developer Management)
+- SpiggitySpag (Lead Assets, Modelling, Texturing)
+- Arty (Modelling, Texturing)
+- heavy808s (Modelling, Texturing, Pixelart)
+- ClimbableChunky (Data Book, Entity Stats)
+- chiise_burger (Ambients)
+- alone/pumpkin (Pixelart)
 
 **Past Developers**
 
