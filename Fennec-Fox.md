@@ -1,3 +1,6 @@
+## **Takin**
+***
+
 ### **Spawning and Taming**
 
 The Fennec Fox Is A [Uncommon](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [Hot Desert](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#hot-desert) biomes. They spawn individually. Males are uncommon and have a 50% chance of spawning. The Fennec Fox is not sexually dimorphic.
