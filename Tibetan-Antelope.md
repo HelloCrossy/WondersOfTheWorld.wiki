@@ -1,3 +1,6 @@
+## **Takin**
+***
+
 ### **Spawning and Taming**
 
 Tibetan Antelope are [Super Rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [Tundra Alpine](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#tundra-alpine) & [Dry Alpine](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#dry-alpine) biomes. They spawn in groups of up to 5. Males are rare and have a 25% chance of spawning. Tibetan Antelope are sexually dimorphic.
