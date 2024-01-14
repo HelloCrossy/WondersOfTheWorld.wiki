@@ -1,6 +1,8 @@
 ## **Kiwi**
 ***
 
+![image](https://github.com/HelloCrossy/WondersOfTheWorld/assets/117866534/517fac0c-fb9b-4301-ae46-3a750e6c02f2)
+
 Kiwis are small flightless birds only endemic to New Zealand.
 
 ### **Spawning and Taming:**
