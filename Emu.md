@@ -1,6 +1,8 @@
 ## **Emu**
 ***
 
+![image](https://github.com/HelloCrossy/WondersOfTheWorld/assets/117866534/906ba38c-8911-465f-99db-b7cd34c90ac4)
+
 Emus are large flightless birds native to the badlands of Australia’s outback.
 
 ### **Spawning and Taming:**
