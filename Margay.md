@@ -1,6 +1,8 @@
 ## **Margay**
 ***
 
+![image](https://github.com/HelloCrossy/WondersOfTheWorld/assets/117866534/0786d0f5-f5b3-4a8e-84ec-ece40039c5b6)
+
 The Margay is a rare elusive cat native to deciduous and coniferous forests of Central and South America.
 
 ### **Spawning and Taming:**
