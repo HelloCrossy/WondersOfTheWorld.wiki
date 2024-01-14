@@ -1,4 +1,4 @@
-## **Takin**
+## **Turaco**
 ***
 
 Turaco are small but colorful birds native to the rainforests of Africa.
