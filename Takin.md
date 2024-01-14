@@ -2,7 +2,7 @@
 ***
 
 
-![image](https://github.com/HelloCrossy/WondersOfTheWorld/assets/117866534/133e9f0c-d725-40e2-94ca-b327fce5e92c)
+![image](https://github.com/HelloCrossy/WondersOfTheWorld/assets/117866534/e09721f7-cf22-4542-bd90-3bd9c976741f)
 
 
 Takin are a unique hoofed animal roaming the Himalayas of Asia.
