@@ -1,6 +1,8 @@
 ## **Fennec Fox**
 ***
 
+![image](https://github.com/HelloCrossy/WondersOfTheWorld/assets/117866534/52e0a14e-5d9b-4545-b8f1-031f239e016e)
+
 Fennec Foxes are an adorable canid who calls the sands of Africa home.
 
 ### **Spawning and Taming:**
