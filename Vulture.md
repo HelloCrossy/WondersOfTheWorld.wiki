@@ -1,6 +1,8 @@
 ## **New World Vulture**
 ***
 
+![image](https://github.com/HelloCrossy/WondersOfTheWorld/assets/117866534/58cbaf27-00a8-449d-a6de-bd60e02147fe)
+
 NW Vultures are members of the vulture family living in the Americas.
 
 ### **Spawning and Taming:**
