@@ -14,7 +14,7 @@ Versions needed:
 
 Minecraft: 1.16.5
 Forge: [36.2.20 (or newer)](https://files.minecraftforge.net/net/minecraftforge/forge/index_1.16.5.html)
-You also need ZAWA: Evolved!( Curseforge page: https://www.curseforge.com/minecraft/mc-mods/zawa-evolved)
+You also need ZAWA: Evolved! (Curseforge page: https://www.curseforge.com/minecraft/mc-mods/zawa-evolved)
 
 Download the latest file and put it in your mods folder! Don't forget ZAWA & other adding!
 
