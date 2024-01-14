@@ -1,6 +1,8 @@
 ## **Spectacled Caiman**
 ***
 
+![image](https://github.com/HelloCrossy/WondersOfTheWorld/assets/117866534/8a834058-6465-4dbe-ab58-1bf359755281)
+
 Spectacled Caiman are small sized crocodilian native to South America.
 
 ### **Spawning and Taming:**
