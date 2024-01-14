@@ -1,24 +1,32 @@
-### **Spawning and Taming**
 
-Bongo are [Super-Rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [Deep Rainforest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#deep-rainforest) biomes. They spawn individually. Males are uncommon and have a 25% chance of spawning. The Bongo is sexually dimorphic.
+![image](https://github.com/HelloCrossy/WondersOfTheWorld/assets/117866534/89ed1aa4-3121-43d1-8962-d61d04d8703d)
 
-The Bongo is a [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [Timid](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#timid) animals.
-The Bongo can be tamed with [Herbivore Kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#kibble).
+Bongo are a large sized hoofstock located deep in the rainforests of Africa.
 
-### **Care**
+### **Spawning and Taming:**
+***
 
-The Bongo has 21 hearts (42 points) of health, can deal 3 hearts of damage, and drop 2 [Large meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#large-meat) and 3 leather upon death.
+Bongos are a gem of the Congo, and likewise  are super rare to discover.  Your best bet is to search in the deep rainforest biomes for them.  Bongos also only spawn alone or in pairs, so large populations are a treasure.  On top of that, males only make up 1/6 of spawns, which makes every bongo calf an irreplaceable memory.
 
-Bongos are [Large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with modest food needs. They eat a [Ruminant diet](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet), consisting of vegetables, grasses, ferns & roughage .
+Despite their large size, Bongo are quite skittish and flee when threatened. This makes taming them a tad easier, but like all animals, caution is best.  Only capture cages are viable for this species
 
-Bongo can use the [Sprinkler](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#Sprinkler) and [Scratching Post](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Scratching-Post) enrichment items.
+Bongos are tamed using herbivore kibble.
 
-Bongo are a [Low](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with Vines. As Large animals they have a [Gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 72,000 ticks (1hr In Game), and give birth to 1 baby that will take 6 minecraft days to [Reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
+### **Care:**
+***
 
-### **Exhibit Building**
+Bongo have 21 hearts (42 points) of health, can deal 3 hearts (6 points) of damage, and drop 3 leather and 2 large meat upon death.
 
-(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)
+Bongos are large animals with high food needs.  They eat a ruminant diet, consisting of browse, grasses, and hay.
 
+Bongo can use the boomer ball, hay browse, leaf browse, puzzle feeder, salt lick, scratching post, sprinkler, and apple ice treat as enrichment.
+
+Bongos are a low fertility species, able to be bred with vines.  Their gestation period is 72000 ticks, resulting in 1 calf that will reach maturity in 6 days.
+
+### **Exhibit Building:**
+***
+
+There are many interpretations of habitats for Bongo, but all follow a similar formula.  The main ingredient is foliage as mainly living deep in the Congo, Bongos feast on the foliage as well as cover from the heat or predation.  Second is space as they are commonly seen in fairly large groups.  Most zoos have as little as 2 or as most as 9 or 10.  Lastly, its other species. Bongo, while mostly being shy, are not opposed to living with other species that they’d see in the wild, including duiker, red river hog, and okapi.  As far as fencing, use standard protocol for a hoofstock and make sure there is a winter indoor area as Bongo cannot tolerate cold weather.
 
 <!DOCTYPE html><h2 style="box-sizing: border-box; margin-top: 24px; margin-bottom: 16px; font-size: 1.5em; font-weight: var(--base-text-weight-semibold, 600); line-height: 1.25; padding-bottom: 0.3em; border-bottom: 1px solid var(--color-border-muted); caret-color: rgb(36, 41, 47); color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; text-decoration: none;">Variants</h2><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 16px; caret-color: rgb(36, 41, 47); color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; text-decoration: none;">There are 2 variants of Bongo </p>
 
