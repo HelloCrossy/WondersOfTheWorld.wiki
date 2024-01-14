@@ -1,6 +1,8 @@
 ## **Mouse Deer**
 ***
 
+![image](https://github.com/HelloCrossy/WondersOfTheWorld/assets/117866534/6d9e5126-10b1-427e-92dc-7087ae57f857)
+
 Mouse Deer, or Chevrotain, are are a family of small deer found throughout East Asia and part of Africa
 
 ### **Spawning and Taming:**
