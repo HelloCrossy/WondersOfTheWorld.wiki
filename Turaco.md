@@ -1,3 +1,6 @@
+## **Takin**
+***
+
 ### **Spawning and Taming**
 
 Turaco are [Rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in  [Temerate Alpine](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#temperate-alpine) & [Wet Forest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#wet-forest) biomes. They spawn in groups of 2-4. Males are more common then females, with a 2:5 chance of spawning. Turaco are not sexually dimorphic.
