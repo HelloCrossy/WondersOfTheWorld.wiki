@@ -1,10 +1,14 @@
-Welcome!
+### **Welcome!**
+***
+
 
 This is the official Wonders Of The World: ZAWA Evolved Add-on wiki! It is maintained by WOTW staff, and should contain accurate information on the mod.
 
 Looking around the wiki, you may find empty or missing pages. This is intended! Information will not be updated until it has made a public release or reveal. :) Enjoy speculating on anything that may be REDACTED!
 
-How to download
+### **How to download**
+***
+
 
 Versions needed:
 
@@ -16,12 +20,16 @@ Download the latest file and put it in your mods folder! Or, you can also import
 
 NEVER download ZAWA from any website that isn't curseforge.com!! Other websites steal mod files and upload them without the author's permission; these files can be corrupted and possibly even give your computer a virus. [Stop mod reposts!](https://stopmodreposts.org/)
 
-Modpacks
+### **Modpacks**
+***
+
 
 You are permitted to add ZAWA: Evolved to your modpack; however, all public modpacks must be through Curseforge. Public redistribution of ZAWA: Evolved is not permitted. Support our team by downloading our mod from Curseforge!
 
 Does your modpack have modded items that you think should be included in ZAWA's animal's diet? Check out our guide on [customizing ZAWA: Evolved](https://github.com/ZAWA-Evolved/ZAWA/wiki/Data-packs)!
 
-ZAWA Q&A
+### **ZAWA Q&A**
+***
+
 
 Have a question? Take a look at our [Q&A discussion post](https://github.com/ZAWA-Evolved/ZAWA/discussions/2) to see if it's already been answered.
