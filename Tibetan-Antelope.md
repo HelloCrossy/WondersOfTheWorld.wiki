@@ -1,6 +1,8 @@
 ## **Tibetan Antelope**
 ***
 
+![image](https://github.com/HelloCrossy/WondersOfTheWorld/assets/117866534/ac90f4eb-c943-43b8-8a4d-40bf12117ffa)
+
 Tibetan Antelope are a beautiful hoofstock roaming the colder flatlands of Asia.
 
 ### **Spawning and Taming:**
