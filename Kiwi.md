@@ -1,3 +1,6 @@
+## **Takin**
+***
+
 ### **Spawning and Taming**
 
 Kiwi are [Rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [Wet Forest](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#wet-forest) biomes. They spawn in groups of up to 2. Males are slightly rarer than females, with a 50% chance of spawning. Kiwi are not sexually dimorphic.
