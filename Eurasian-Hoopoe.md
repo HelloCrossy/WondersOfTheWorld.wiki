@@ -1,6 +1,8 @@
 ## **Eurasian Hoopoe**
 ***
 
+![image](https://github.com/HelloCrossy/WondersOfTheWorld/assets/117866534/059ddee6-4e4d-4d89-9f99-42026d93d1e6)
+
 The Eurasian Hoopoe is a striking orange bird found in Europe, Asia, and central Africa.
 
 ### **Spawning and Taming:**
