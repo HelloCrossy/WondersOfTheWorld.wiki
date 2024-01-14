@@ -1,6 +1,8 @@
 ## **Serval**
 ***
 
+![image](https://github.com/HelloCrossy/WondersOfTheWorld/assets/117866534/af66776f-84ce-4a5a-b245-e7a05cc1fb0f)
+
 Servals are medium cats native to sub-saharan Africa known for their adept ability to hunt birds mid-flight.
 
 ### **Spawning and Taming:**
