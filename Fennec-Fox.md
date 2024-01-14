@@ -1,27 +1,32 @@
-## **Takin**
+## **Fennec Fox**
 ***
 
-### **Spawning and Taming**
+Fennec Foxes are an adorable canid who calls the sands of Africa home.
 
-The Fennec Fox Is A [Uncommon](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [Hot Desert](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-biome#hot-desert) biomes. They spawn individually. Males are uncommon and have a 50% chance of spawning. The Fennec Fox is not sexually dimorphic.
+### **Spawning and Taming:**
+***
 
-The Fennec Fox is a [Fast](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [Timid](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#timid) animal and will run for the hills if approached!
+Even though the hot desert biomes it lives in are harsh, they appear only as an uncommon spawn.  They do like to form small groups, and can be found with 2-4 individuals at once.  Males account for a third of all spawns, so breeding isn't too difficult.
 
-The Fennec Fox can be tamed with [Carnivore Kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#kibble).
+These canids know their size, and seeing something much larger than them usually results in not fighting back.  Their timid nature to the player makes things easy for capture, with the tools available include bare hands, nets, and capture cages.
 
-### **Care**
+Fennec Foxes are tamed using carnivore kibble.
 
-The Fennec Fox has 5 hearts (10 points) of health, can deal 3 hearts of damage, and drop 1 [small meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#small-meat).
+### **Care:**
+***
 
-Fennec Fox are [Small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with tricky food needs. They eat a [Small Carnivore diet](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet), consisting of various smaller meats!
+Fennec Fox have 5 hearts (10 points) of health, can deal 1.5 hearts (3 points) of damage, and drop 1 small meat upon death.
 
-Fennec Foxes can use the [Puzzle Feeder](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#puzzle-feeder), [Sprinkler](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#sprinkler), [Rope Feeder](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#rope), [Scented Ball](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#scented-ball), [Beef Ice Treat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#beef-ice-treat) and [Hanging Browse](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#Hanging-Browse) enrichment items.
+Fennec Foxes are small animals with minimal food needs.  They eat a small carnivore diet, consisting of small prey meat, eggs, and insects.
 
-Fennec Foxes are a [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with Raw Porkchops. As medium animals they have a [Gestation time](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 56,000 ticks (47 Mins In Game), and give birth to 2-3 babies, that will take 4 2/3 minecraft days to [Reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
+Fennec Fox can use the scented ball, heat rock, puzzle feeder, scratching post, sprinkler, and beef ice treat as enrichment.
 
-### **Exhibit Building**
+Fennec Foxes are a medium fertility species, able to be bred with an egg.  Their gestation period is 40000 ticks, resulting in 1-2 kits that will reach maturity in 3 1/3   days.
 
-(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)
+### **Exhibit Building:**
+***
+
+Being one of the smallest canids, their space requirements are very minimal.  Sandy areas are an obvious requisite.  Being curious, having hollow logs and small toys encourages wild behaviors and activity among them.  Make sure their habitat is mostly hot and snow free as fennec foxes are not used to continually cold climates.  Resting spots made in imbedded faux rock displays is an idea to snooze in the afternoon or to hide if stressed out.  Fennecs can be put in small family groups, no more than four individuals usually, but it is recommended to keep at least a pair for social needs.  
 
 <!DOCTYPE html><h2 style="box-sizing: border-box; margin-top: 24px; margin-bottom: 16px; font-size: 1.5em; font-weight: var(--base-text-weight-semibold, 600); line-height: 1.25; padding-bottom: 0.3em; border-bottom: 1px solid var(--color-border-muted); caret-color: rgb(36, 41, 47); color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; text-decoration: none;">Variants</h2><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 16px; caret-color: rgb(36, 41, 47); color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; text-decoration: none;">Fennec Fox have 3 colour variants: Sandy, Dune & Desert.</p>
 
