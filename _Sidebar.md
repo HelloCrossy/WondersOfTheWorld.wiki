@@ -1,6 +1,6 @@
 ## **[Home](https://github.com/ZAWA-Evolved/ZAWA/wiki/Home)**
 
-### ### **[Animals](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animals-listed-by-attributes)**
+### **[Animals](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animals-listed-by-attributes)**
 ***
 
 * [Behavior](https://github.com/ZAWA-Evolved/ZAWA/wiki/Behavior)
@@ -9,7 +9,7 @@
 * [Care](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-care)
 * [Stats](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats)
 
-### ### **[Plants](https://github.com/ZAWA-Evolved/ZAWA/wiki/Plants)**
+### **[Plants](https://github.com/ZAWA-Evolved/ZAWA/wiki/Plants)**
 ***
 
 
@@ -32,7 +32,7 @@
 * [Incubator](https://github.com/ZAWA-Evolved/ZAWA/wiki/Incubator)
 * [Plush](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-plush)
 
-### ### **[Items](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items)**
+### **[Items](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items)**
 ***
 
 * [Animal data book](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-data-book)
@@ -45,4 +45,10 @@
 * [Tranquilizer gun and dart](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#tranquilizer-gun)
 * [Advancements](https://github.com/ZAWA-Evolved/ZAWA/wiki/Advancements)
 
-[Addons](https://github.com/ZAWA-Evolved/ZAWA/wiki/Addons), [Compatible Mods](https://github.com/ZAWA-Evolved/ZAWA/wiki/Compatible-mods), [Configuration](https://github.com/ZAWA-Evolved/ZAWA/wiki/Configuration), and [Data packs](https://github.com/ZAWA-Evolved/ZAWA/wiki/Data-packs)
+### **[Addons](https://github.com/ZAWA-Evolved/ZAWA/wiki/Addons)**
+***
+
+* [Lil Critters](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-data-book)
+* [Essentials](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#animal-drops)
+* [Eco Regions](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#capture-net)
+* [Biological Wonders](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#feeder-items
