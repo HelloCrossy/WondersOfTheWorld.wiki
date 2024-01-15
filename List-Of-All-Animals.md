@@ -1,7 +1,4 @@
-Species variants of animals are listed, but not captive-bred colors.
-***
-
-**1.0 - Horns, Paws & Claws**
+### **1.0 - Horns, Paws & Claws**
 ***
 
 * Takin (4 Species)
@@ -21,7 +18,7 @@ Species variants of animals are listed, but not captive-bred colors.
 * Eurasian Hoopoe
 * Spectacled Caiman
 
-**1.1 Mini Oceania**
+### **1.1 Mini Oceania**
 ***
 
 * Takahe
@@ -34,7 +31,7 @@ Species variants of animals are listed, but not captive-bred colors.
 * `Redacted`
 * `Redacted`
 
-**1.2 - Forests**
+### **1.2 - Forests**
 ***
 
 * Bird Of Paradise*
@@ -48,7 +45,7 @@ Species variants of animals are listed, but not captive-bred colors.
 * Vulture
 * `Redacted`
 
-** 1.3 - Mini South America**
+### **1.3 - Mini South America**
 ***
 
 * `Redacted`
