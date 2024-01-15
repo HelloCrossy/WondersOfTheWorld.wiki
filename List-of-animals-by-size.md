@@ -40,5 +40,5 @@ This is a list of animals by their size attribute.
 ### **Ambient**
 ***
 
-[Discus](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Discus-Fish)
-[Oscar](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Oscars)
+* [Discus](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Discus-Fish)
+* [Oscar](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Oscars)
