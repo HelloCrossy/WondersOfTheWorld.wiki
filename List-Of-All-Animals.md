@@ -1,22 +1,22 @@
 ### **1.0 - Horns, Paws & Claws**
 ***
 
-* Takin (4 Species)
-* Bongo (2 Species)
-* Oryx (5 Species)
-* Lowland Nyala
-* Tibetan Antelope
-* Saiga Antelope 
-* Serval 
-* Fennec Fox
-* Emu
-* Kiwi (5 Species)
-* New World Vulture (7 Species)
-* Turaco (12 Species)
-* Mouse Deer (10 Species)
-* Margay
-* Eurasian Hoopoe
-* Spectacled Caiman
+* [Takin](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Takin) (4 Species)
+* [Bongo](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Bongo) (2 Species)
+* [Oryx ](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Oryx) (5 Species)
+* [Lowland Nyala](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Lowland-Nyala)
+* [Tibetan Antelope](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Tibetan-Antelope)
+* [Saiga Antelope](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Saiga-Antelope)
+* [Serval](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Serval)
+* [Fennec Fox ](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Fennec-Fox)
+* [Emu](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Emu)
+* [Kiwi](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Kiwi) (5 Species)
+* [New World Vulture](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/New-World-Vulture) (7 Species)
+* [Turaco](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Turaco) (9 Species)
+* [Mouse Deer](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Mouse-Deer) (10 Species)
+* [Margay](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Margay)
+* [Hoopoe](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Eurasian-Hoopoe)
+* [Spectacled Caiman](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Spectacled-Caiman)
 
 ### **1.0.5 Mini Oceania**
 ***
@@ -59,8 +59,8 @@
 ### **Ambients**
 ***
 
-* Discus Fish
-* Oscar
+* [Discus Fish](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Discus-Fish)
+* [Oscar](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Oscars)
 * `Redacted`
 * `Redacted`
 * `Redacted`
