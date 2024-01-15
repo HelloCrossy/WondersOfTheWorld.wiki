@@ -3,31 +3,31 @@
 ### **[Animals](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animals-listed-by-attributes)**
 ***
 
-> [Behavior](https://github.com/ZAWA-Evolved/ZAWA/wiki/Behavior)
+[Behavior](https://github.com/ZAWA-Evolved/ZAWA/wiki/Behavior)
 
-> [Breeding](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding)
+[Breeding](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding)
 
-> [Capture](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture)
+[Capture](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture)
 
-> [Care](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-care)
+[Care](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-care)
 
-> [Stats](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats)
+[Stats](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats)
 
 ### **[Plants](https://github.com/ZAWA-Evolved/ZAWA/wiki/Plants)**
 ***
 
 
-> [Aquatic plants](https://github.com/ZAWA-Evolved/ZAWA/wiki/Plants#aquatic-plants)
+[Aquatic plants](https://github.com/ZAWA-Evolved/ZAWA/wiki/Plants#aquatic-plants)
 
-> [Bamboo](https://github.com/ZAWA-Evolved/ZAWA/wiki/Bamboo)
+[Bamboo](https://github.com/ZAWA-Evolved/ZAWA/wiki/Bamboo)
 
-> [Eucalyptus](https://github.com/ZAWA-Evolved/ZAWA/wiki/Eucalyptus-tree)
+[Eucalyptus](https://github.com/ZAWA-Evolved/ZAWA/wiki/Eucalyptus-tree)
 
-> [Prickly pear cactus](https://github.com/ZAWA-Evolved/ZAWA/wiki/Prickly-pear-cactus)
+[Prickly pear cactus](https://github.com/ZAWA-Evolved/ZAWA/wiki/Prickly-pear-cactus)
 
-> [Saltwater plants and coral](https://github.com/ZAWA-Evolved/ZAWA/wiki/Plants#saltwater-and-corals)
+[Saltwater plants and coral](https://github.com/ZAWA-Evolved/ZAWA/wiki/Plants#saltwater-and-corals)
 
-> [Terrestrial plants](https://github.com/ZAWA-Evolved/ZAWA/wiki/Plants#terrestrial-plants)
+[Terrestrial plants](https://github.com/ZAWA-Evolved/ZAWA/wiki/Plants#terrestrial-plants)
 
 ### **[Blocks](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks)**
 ***
