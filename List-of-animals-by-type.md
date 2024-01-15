@@ -3,14 +3,12 @@ This is a list of animals by general, non-scientific type. This list may be usef
 Some animals may appear on multiple lists.
 
 ### **Bears**
-***
-
 Short-tailed, big pawed caniform carnivores.
+***
 
 ### **Birds**
-***
-
 Feathered bipeds.
+***
 
 * Hoopoe
 * Turaco
@@ -19,97 +17,92 @@ Feathered bipeds.
 * Kiwi
 
 ### **Birds of prey**
-***
-
 Birds with sharp pointy bits and judgmental faces.
+***
 
 ### **Canine and doglike animals**
-***
-
 Caniforms and things that look like them.
+***
 
 * Fennec Fox
 
 ### **Ratites**
-***
-
 Prehistoric looking, flightless idiots with wings.
+***
 
 * Emu
 * Kiwi
 
 ### **Deer and cervid animals**
-***
-
 Large herbivores with branching horns.
+***
 
 ### **Feline and catlike animals**
-***
-
 Cat and cat-adjacent critters.
+***
 
 * Margay
 * Serval
 
 ### **Fish**
+Friends with fins.
 ***
 
-Friends with fins.
-
-Discus Fish
-Oscar
-`Redacted`
-`Redacted`
+* Discus Fish
+* Oscar
+* `Redacted`
+* `Redacted`
 
 ### **Invertebrates**
-***
-
 Cute or creepy? It depends on who you ask!
+***
 
 ### **Marsupials**
-***
-
 Pals with pouches.
+***
 
 ### **Megafauna**
-***
-
 Very big.
+***
 
 ### **Parrots**
-***
-
 Birds with hooked beaks and weird feet.
+***
 
 ### **Pinnipeds**
-***
-
 Water bears.
+***
 
 ### **Primates**
-***
-
 Things with thumbs.
+***
 
 ### **Reptiles**
-***
-
 Stuff with scales.
+***
 
 * Spectacled Caiman
 
 ### **Rodents and other small mammals**
+Is it small, furry, and smaller than a bread box?
 ***
 
-Is it small, furry, and smaller than a bread box?
+* Mouse Deer
 
 ### **Ungulates and hoofstock**
+Homies with hooves.
 ***
 
-Homies with hooves.
 
+* Oryx
+* Takin
+* Nyala
+* Mouse Deer
+* Saiga Antelope
+* Bongo
+* Tibetan Antelope
 
 ### **Waterbirds**
+Birds, but wetter.
 ***
 
-Birds, but wetter.
