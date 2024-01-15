@@ -1,9 +1,9 @@
-## **[Home](https://github.com/ZAWA-Evolved/ZAWA/wiki/Home)**
+## **[Home](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Home)**
 
-### **[Animals](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animals-listed-by-attributes)**
+### **[Animals](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-all-animals)**
 ***
 
-* [Animals By Attributes]()
+* [Animals By Attributes](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Animals-by-attributes)
 * [1.0 - Horns, Paws & Claws]()
 * [1.0.5 - Mini Oceania]()
 * [1.1 - Forests]()
