@@ -33,8 +33,8 @@
 ### **[Addons](https://github.com/ZAWA-Evolved/ZAWA/wiki/Addons)**
 ***
 
-* [Credits](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-data-book)
-* [Lil Critters](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-data-book)
-* [Essentials](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#animal-drops)
-* [Eco Regions](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#capture-net)
-* [Biological Wonders](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#feeder-items)
+* [Credits](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Credit)
+* [Lil Critters](https://github.com/Mnesikos/LilCritters/wiki)
+* [Essentials](https://github.com/kmfisk/ZAWAEssentials)
+* [Eco Regions](https://github.com/ArtyArticus/Eco-Regions)
+* [Biological Wonders](https://github.com/HelloCrossy/BiologicalWonders/wiki)
