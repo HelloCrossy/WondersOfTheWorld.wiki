@@ -11,5 +11,5 @@ More specific lists of animals **by attribute** are linked below.
 * [List of animals by diet](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-diet)
 * [List of animals by region]()
 * [List of animals by size](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-size)
-* [List of animals by temperament](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-temperament)
+* [List of animals by temperament](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-temperament)
 * [List of animals by type](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-type)
