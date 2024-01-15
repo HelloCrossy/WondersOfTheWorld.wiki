@@ -3,11 +3,11 @@
 ### **[Animals](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animals-listed-by-attributes)**
 ***
 
-* [Behavior](https://github.com/ZAWA-Evolved/ZAWA/wiki/Behavior)
-* [Breeding](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding)
-* [Capture](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture)
-* [Care](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-care)
-* [Stats](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats)
+* [Animals By Attribute]()
+* [1.0 - Horns, Paws & Claws]()
+* [1.0.5 - Mini Oceania]()
+* [1.1 - ]()
+* [Ambients]()
 
 ### **[Plants](https://github.com/ZAWA-Evolved/ZAWA/wiki/Plants)**
 ***
