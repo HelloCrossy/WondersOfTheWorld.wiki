@@ -9,17 +9,6 @@
 * [1.1 - Forests]()
 * [Ambients]()
 
-### **[Plants](https://github.com/ZAWA-Evolved/ZAWA/wiki/Plants)**
-***
-
-
-* []()
-* []()
-* []()
-* []()
-* []()
-* []()
-
 ### **[Blocks](https://github.com/WondersOfTheWorld/ZAWA/wiki/Blocks)**
 ***
 
