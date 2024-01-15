@@ -1,4 +1,4 @@
-The first full release of ZAWA: Evolved will have over **60 entities, and nearly 200 individual animal species** to collect. It's understandable that players may not know where to start with collecting animals for their zoo.
+The first full release of Wonders Of The World will have over **20 entities, and nearly 55 individual animal species** to collect. It's understandable that players may not know where to start with collecting animals for their zoo.
 
 This wiki has several pages listing all available entities in the mod.
 
