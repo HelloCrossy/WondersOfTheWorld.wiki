@@ -33,6 +33,7 @@
 ### **[Addons](https://github.com/ZAWA-Evolved/ZAWA/wiki/Addons)**
 ***
 
+* [Credits](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-data-book)
 * [Lil Critters](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-data-book)
 * [Essentials](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#animal-drops)
 * [Eco Regions](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#capture-net)
