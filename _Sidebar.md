@@ -3,7 +3,7 @@
 ### **[Animals](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animals-listed-by-attributes)**
 ***
 
-* [Animals By Attribute]()
+* [Animals By Attributes]()
 * [1.0 - Horns, Paws & Claws]()
 * [1.0.5 - Mini Oceania]()
 * [1.1 - Forests]()
