@@ -20,7 +20,7 @@
 * [Saltwater plants and coral](https://github.com/ZAWA-Evolved/ZAWA/wiki/Plants#saltwater-and-corals)
 * [Terrestrial plants](https://github.com/ZAWA-Evolved/ZAWA/wiki/Plants#terrestrial-plants)
 
-### ### **[Blocks](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks)**
+### **[Blocks](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks)**
 ***
 
 * [Animal feeders](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-feeders)
