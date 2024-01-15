@@ -1,23 +1,36 @@
-[Home](https://github.com/ZAWA-Evolved/ZAWA/wiki/Home)
+## **[Home](https://github.com/ZAWA-Evolved/ZAWA/wiki/Home)**
 
-[Animals](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animals-listed-by-attributes)
+### **[Animals](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animals-listed-by-attributes)**
+***
 
-[Behavior](https://github.com/ZAWA-Evolved/ZAWA/wiki/Behavior)
-[Breeding](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding)
-[Capture](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture)
-[Care](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-care)
-[Stats](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats)
-[NPCs](https://github.com/ZAWA-Evolved/ZAWA/wiki/NPCs)
+> [Behavior](https://github.com/ZAWA-Evolved/ZAWA/wiki/Behavior)
 
-[Plants](https://github.com/ZAWA-Evolved/ZAWA/wiki/Plants)
+> [Breeding](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding)
 
-[Aquatic plants](https://github.com/ZAWA-Evolved/ZAWA/wiki/Plants#aquatic-plants)
-[Bamboo](https://github.com/ZAWA-Evolved/ZAWA/wiki/Bamboo)
-[Eucalyptus](https://github.com/ZAWA-Evolved/ZAWA/wiki/Eucalyptus-tree)
-[Prickly pear cactus](https://github.com/ZAWA-Evolved/ZAWA/wiki/Prickly-pear-cactus)
-[Saltwater plants and coral](https://github.com/ZAWA-Evolved/ZAWA/wiki/Plants#saltwater-and-corals)
-[Terrestrial plants](https://github.com/ZAWA-Evolved/ZAWA/wiki/Plants#terrestrial-plants)
-[Blocks](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks)
+> [Capture](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture)
+
+> [Care](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-care)
+
+> [Stats](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats)
+
+### **[Plants](https://github.com/ZAWA-Evolved/ZAWA/wiki/Plants)**
+***
+
+
+> [Aquatic plants](https://github.com/ZAWA-Evolved/ZAWA/wiki/Plants#aquatic-plants)
+
+> [Bamboo](https://github.com/ZAWA-Evolved/ZAWA/wiki/Bamboo)
+
+> [Eucalyptus](https://github.com/ZAWA-Evolved/ZAWA/wiki/Eucalyptus-tree)
+
+> [Prickly pear cactus](https://github.com/ZAWA-Evolved/ZAWA/wiki/Prickly-pear-cactus)
+
+> [Saltwater plants and coral](https://github.com/ZAWA-Evolved/ZAWA/wiki/Plants#saltwater-and-corals)
+
+> [Terrestrial plants](https://github.com/ZAWA-Evolved/ZAWA/wiki/Plants#terrestrial-plants)
+
+### **[Blocks](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks)**
+***
 
 [Animal feeders](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-feeders)
 [Bars](https://github.com/ZAWA-Evolved/ZAWA/wiki/Bars)
@@ -27,7 +40,9 @@
 [Enrichment blocks](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#enrichment-blocks)
 [Incubator](https://github.com/ZAWA-Evolved/ZAWA/wiki/Incubator)
 [Plush](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-plush)
-[Items](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items)
+
+### **[Items](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items)**
+***
 
 [Animal data book](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-data-book)
 [Animal drops](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#animal-drops)
