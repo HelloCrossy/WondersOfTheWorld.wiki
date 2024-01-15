@@ -4,7 +4,7 @@ Species variants of animals are listed, but not captive-bred colors.
 **1.0 - Horns, Paws & Claws**
 ***
 
-* - Takin (4 Species)
+* Takin (4 Species)
 * Bongo (2 Species)
 * Oryx (5 Species)
 * Lowland Nyala
