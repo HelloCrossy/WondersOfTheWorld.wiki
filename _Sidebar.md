@@ -3,15 +3,11 @@
 ### **[Animals](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animals-listed-by-attributes)**
 ***
 
-[Behavior](https://github.com/ZAWA-Evolved/ZAWA/wiki/Behavior)
-
-[Breeding](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding)
-
-[Capture](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture)
-
-[Care](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-care)
-
-[Stats](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats)
+* [Behavior](https://github.com/ZAWA-Evolved/ZAWA/wiki/Behavior)
+* [Breeding](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding)
+* [Capture](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture)
+* [Care](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-care)
+* [Stats](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats)
 
 ### **[Plants](https://github.com/ZAWA-Evolved/ZAWA/wiki/Plants)**
 ***
