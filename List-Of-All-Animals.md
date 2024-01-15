@@ -18,7 +18,7 @@
 * Eurasian Hoopoe
 * Spectacled Caiman
 
-### **1.1 Mini Oceania**
+### **1.0.5 Mini Oceania**
 ***
 
 * Takahe
