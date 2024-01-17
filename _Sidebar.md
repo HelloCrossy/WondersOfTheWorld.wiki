@@ -12,7 +12,7 @@
 ### **[Blocks](https://github.com/WondersOfTheWorld/ZAWA/wiki/Blocks)**
 ***
 
-* [Fences]()
+* [Plants]()
 * [Faux Stone]()
 * [Decoration Blocks]()
 * [Behind The Scenes]()
