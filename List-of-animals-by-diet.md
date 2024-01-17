@@ -74,6 +74,6 @@ Small carnivore is used by Birds Of Prey, many Reptiles and small mammals.
 Animals that use the small carnivore diet are hypercarnivores, and can only eat raw meat from small prey. Feeding small carnivores is generally easier than Large Carnivores) and can easily be achieved by farming Brown Rats.
 As of version 1.0.0, there are 3 animals that eat a small carnivore diet.
 
-* Small Carnivore
+* Margay
 * Serval
 * Fennec Fox 
