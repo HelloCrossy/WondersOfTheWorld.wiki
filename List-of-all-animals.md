@@ -2,8 +2,8 @@
 ***
 
 * [Takin](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Takin) (4 Species)
-* [Bongo](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Bongo) (2 Species)
-* [Oryx ](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Oryx) (5 Species)
+* [Bongo](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Bongo) (Western Lowland, Eastern Mountain)
+* [Oryx ](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Oryx) (Gemsbok, Beisa, Scimitar Horned, Arabian, Fringe Eared)
 * [Lowland Nyala](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Lowland-Nyala)
 * [Tibetan Antelope](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Tibetan-Antelope)
 * [Saiga Antelope](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Saiga-Antelope)
@@ -11,7 +11,7 @@
 * [Fennec Fox ](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Fennec-Fox)
 * [Emu](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Emu)
 * [Kiwi](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Kiwi) (5 Species)
-* [New World Vulture](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/New-World-Vulture) (7 Species)
+* [New World Vulture](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/New-World-Vulture) (King, American Black, Turkey, Greater Yellow Faced, Lesser Yellow Faced, Andean Condor, California Condor)
 * [Turaco](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Turaco) (9 Species)
 * [Mouse Deer](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Mouse-Deer) (10 Species)
 * [Margay](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Margay)
