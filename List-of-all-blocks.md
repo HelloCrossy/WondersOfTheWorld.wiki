@@ -2,7 +2,7 @@ The first full release of Wonders Of The World will have a whole host of blocks 
 
 This wiki has several pages listing all available blocks & plants in the mod.
 
-[List of all animals in Wonders Of The World](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-all-animals)
+* [List of all animals in Wonders Of The World](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-all-animals)
 More specific lists of animals by attribute are linked below.
 
 * [List of animals by biome](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/_new)
