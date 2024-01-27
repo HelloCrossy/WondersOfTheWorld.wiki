@@ -17,13 +17,8 @@
 * [Hoopoe](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Eurasian-Hoopoe)
 * [Spectacled Caiman](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Spectacled-Caiman)
 
-### **1.1 Sponsors**
+### **1.1 Eurasia**
 ***
-
-* Terrapin
-* Hamster
-* Blue Tounged Skink
-* African Water Buffalo
 
 ### **Ambients**
 ***
