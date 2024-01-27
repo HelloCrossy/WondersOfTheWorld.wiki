@@ -9,16 +9,6 @@
 * [1.1 - Forests](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-all-animals#12---forests)
 * [Ambients](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-Of-All-Animals#ambients)
 
-### **[Blocks](https://github.com/WondersOfTheWorld/ZAWA/wiki/Blocks)**
-***
-
-* [Plants]()
-* [Faux Stone]()
-* [Decoration Blocks]()
-* [Behind The Scenes]()
-* [Enrichment]()
-* [Plushies]()
-
 ### **[Addons](https://github.com/ZAWA-Evolved/ZAWA/wiki/Addons)**
 ***
 
