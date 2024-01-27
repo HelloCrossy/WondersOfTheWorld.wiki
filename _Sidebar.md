@@ -8,12 +8,3 @@
 * [1.0.5 - Mini Oceania](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-all-animals#105-mini-oceania)
 * [1.1 - Forests](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-all-animals#12---forests)
 * [Ambients](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-Of-All-Animals#ambients)
-
-### **[Addons](https://github.com/ZAWA-Evolved/ZAWA/wiki/Addons)**
-***
-
-* [Credits](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Credit)
-* [Lil Critters](https://github.com/Mnesikos/LilCritters/wiki)
-* [Essentials](https://github.com/kmfisk/ZAWAEssentials)
-* [Eco Regions](https://github.com/ArtyArticus/Eco-Regions)
-* [Biological Wonders](https://github.com/HelloCrossy/BiologicalWonders/wiki)
