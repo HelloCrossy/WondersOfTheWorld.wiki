@@ -16,5 +16,5 @@
 * [Turaco](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Turaco)
 * [Mouse Deer](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Mouse-Deer)
 * [Margay](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Margay)
-* [Eurasian Hoopoe](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Eurasian Hoopoe)
-* [Spectacled Caiman](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Spectacled Caiman)
+* [Eurasian Hoopoe](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Eurasian-Hoopoe)
+* [Spectacled Caiman](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Spectacled-Caiman)
