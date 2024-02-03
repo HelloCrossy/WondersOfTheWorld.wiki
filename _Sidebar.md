@@ -13,7 +13,6 @@
 * [Fennec Fox](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Fennec-Fox)
 * [Emu](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Emu)
 * [Kiwi](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Kiwi)
-* [Turaco](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Turaco)
 * [Mouse Deer](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Mouse-Deer)
 * [Margay](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Margay)
 * [Eurasian Hoopoe](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Eurasian-Hoopoe)
