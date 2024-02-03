@@ -11,7 +11,6 @@
 * [Fennec Fox ](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Fennec-Fox)
 * [Emu](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Emu)
 * [Kiwi](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Kiwi) (5 Species)
-* [Turaco](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Turaco) (9 Species)
 * [Mouse Deer](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Mouse-Deer) (10 Species)
 * [Margay](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Margay)
 * [Hoopoe](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Eurasian-Hoopoe)
