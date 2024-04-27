@@ -5,7 +5,6 @@
 
 * [Takin](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Takin)
 * [Bongo](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Bongo)
-* [Oryx](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Oryx)
 * [Lowland Nyala](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Lowland-Nyala)
 * [Tibetan Antelope](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Tibetan-Antelope)
 * [Saiga Antelope](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Saiga-Antelope)
@@ -16,4 +15,3 @@
 * [Mouse Deer](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Mouse-Deer)
 * [Margay](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Margay)
 * [Eurasian Hoopoe](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Eurasian-Hoopoe)
-* [Spectacled Caiman](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Spectacled-Caiman)
