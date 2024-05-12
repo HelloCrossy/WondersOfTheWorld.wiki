@@ -1,21 +1,19 @@
-## **[Home](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Home)**
+### **[[Home]]**
 
-### **[Animals](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Animals-Listed-By-Attributes)**
-***
-
-* [Takin](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Takin)
-* [Bongo](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Bongo)
-* [Lowland Nyala](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Lowland-Nyala)
-* [Tibetan Antelope](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Tibetan-Antelope)
-* [Saiga Antelope](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Saiga-Antelope)
-* [Serval](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Serval)
-* [Fennec Fox](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Fennec-Fox)
-* [Emu](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Emu)
-* [Kiwi](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Kiwi)
-* [Mouse Deer](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Mouse-Deer)
-* [Margay](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Margay)
-* [Eurasian Hoopoe](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Eurasian-Hoopoe)
+### **[[Animals|List-of-all-animals]]**
 
 
-***
+### **[[NPCs]]**
 
+### [[Plants]]
+
+
+### [[Blocks]]
+
+
+### [[Items]]
+
+
+### [[Advancements]]
+
+#### [[Addons]], [[Compatible Mods]], [[Configuration]], and [[Data packs]]
