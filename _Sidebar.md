@@ -3,8 +3,6 @@
 ### **[[Animals|List-of-all-animals]]**
 
 
-### **[[NPCs]]**
-
 ### [[Plants]]
 
 
