@@ -1,26 +1,43 @@
-### **1.0 - Horns, Paws & Claws**
-***
+| WOTW Roster | With over **20 entities, and nearly 100 individual animal species** to collect! |
+| --- | --- |
+| <img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/14616e09-465b-49b6-9aa1-3d0fcf5e90a8" width="400px"> | There are several pages listing all available animals in the mod, sorted **by attribute**:<br><br>• [[List of animals by biome]]<br>• [[List of animals by conservation status]]<br>• [[List of animals by region]]<br>• [[List of animals by size]]<br>• [[List of animals by temperament]]<br>• [[List of animals by type]]<br><br>You can also view a list of animals sorted by [[diets]]! |
 
-* [Takin](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Takin) (Mishmi, Bhutan, Golden, Sichuan)
-* [Bongo](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Bongo) (Western Lowland, Eastern Mountain)
-* [Oryx ](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Oryx) (Gemsbok, Beisa, Scimitar Horned, Arabian, Fringe Eared)
-* [Lowland Nyala](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Lowland-Nyala)
-* [Tibetan Antelope](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Tibetan-Antelope)
-* [Saiga Antelope](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Saiga-Antelope)
-* [Serval](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Serval)
-* [Fennec Fox ](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Fennec-Fox)
-* [Emu](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Emu)
-* [Kiwi](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Kiwi) (5 Species)
-* [Mouse Deer](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Mouse-Deer) (10 Species)
-* [Margay](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Margay)
-* [Hoopoe](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Eurasian-Hoopoe)
-* [Spectacled Caiman](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Spectacled-Caiman)
+## Wonders Of The World Roster
 
-### **1.1 Eurasia**
-***
+Species variants of animals are listed, but not captive-bred colors.
 
-### **Ambients**
-***
+Release 1 (r1)
 
-* [Discus Fish](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Discus-Fish)
-* [Oscar](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Oscars)
+* [[Takin]]*
+* [[Bongo]]*
+* [[Lowland Nyala]]
+* [[Tibetan Antelope]]
+* [[Saiga Antelope]]
+* [[Serval]]
+* [[Fennec Fox]]
+* [[Emu]]
+* [[Kiwi]]*
+* [[Mouse Deer]]*
+* [[Margay]]
+* [[Eurasian Hoopoe]]
+* [[Sloth Bear]]
+* [[Eurasian Hamster]]
+* [[Kookaburra]]*
+* **REDACTED**
+* **REDACTED**
+* **REDACTED**
+* [[Spectacled Caiman]]
+* [[Guanaco]]
+* **REDACTED**
+* [[Bird Of Paradise]]
+* **REDACTED**
+* **REDACTED**
+* **REDACTED**
+* **REDACTED**
+* **REDACTED**
+* **REDACTED**
+* Warthog
+* [[Oryx*]]
+* **REDACTED**
+
+### Ambients
