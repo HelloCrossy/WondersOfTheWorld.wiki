@@ -7,8 +7,6 @@
 - [[1.3 - REDACTED]]
 - [[Ambients]]
 
-### **[[NPCs]]**
-
 ### [[Plants]]
 - [[Aquatic plants|Plants#aquatic-plants]]
 - [[Bamboo]]
