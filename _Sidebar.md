@@ -5,7 +5,7 @@
 - [[1.1 - Sponsor Boogaloo]]
 - [[1.2 - REDACTED]]
 - [[1.3 - REDACTED]]
-- [[Ambients]]
+- [Ambients](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-all-animals#ambients)
 
 ### [[Blocks]]
 - [[Plush|Animal-plush]]
