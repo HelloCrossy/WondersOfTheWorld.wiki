@@ -7,14 +7,6 @@
 - [[1.3 - REDACTED]]
 - [[Ambients]]
 
-### [[Plants]]
-- [[Aquatic plants|Plants#aquatic-plants]]
-- [[Bamboo]]
-- [[Eucalyptus|Eucalyptus-tree]]
-- [[Prickly pear cactus]]
-- [[Saltwater plants and coral|Plants#saltwater-and-corals]]
-- [[Terrestrial plants|Plants#terrestrial-plants]]
-
 ### [[Blocks]]
 - [[Plush|Animal-plush]]
 
