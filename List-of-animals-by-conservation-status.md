@@ -11,8 +11,6 @@ It's important to remember that other countries and territories may have differe
 
 
 * Mishmi Takin (Burdorcas taxicolor taxicolor)
-* Beisa Oryx (Oryx beisa)
-* Scimitar Horned Oryx (Oryx dammah)
 * Phillipine Mouse Deer (Tragulus nigricans)
 
 ### **Vulnerable**
@@ -25,8 +23,6 @@ It's important to remember that other countries and territories may have differe
 * Golden Takin (Burdorcas taxicolor bedfordi)
 * Sichuan Takin (Burdorcas taxicolor tibetana)
 * Bhutan Takin (Burdorcas taxicolor whitei)
-* Fringe Eared Oryx (Oryx callotis)
-* Arabian Oryx (Oryx leucoryx)
 
 ### **Near Threatened**
 ***
@@ -35,7 +31,6 @@ It's important to remember that other countries and territories may have differe
 * Saiga Antelope (Saiga tatarica)
 * Western Lowland Bongo (Tragelaphus eurycerus
 * Tibetan Antelope (Panthlops hodgsonii)
-* Fischer's Turaco (Tauraco fisheri)
 * Margay (Leopardus wiedii)
 
 ### **Least Concern**
@@ -44,15 +39,6 @@ It's important to remember that other countries and territories may have differe
 * Serval (Leptailurus serval)
 * Emu (Dromaius novaehollandiae)
 * Fennec Fox (Vulpes zerda)
-* Gemsbok (Oryx gazella)
-* Guinea Turaco (Tauraco persa)
-* Lady Ross' Turaco (Tuaraco rossae)
-* Red Crested Turaco (Tuaraco erythrolophus)
-* White Crested Turaco (Tuaraco leucolophus)
-* White Cheeked Turaco (Menelikornis leucotic)
-* Purple Crested Turaco (Gallirex porphyreolophus)
-* Livingstone Turaco (Tauraco livingstonii)
-* Violet Turaco (Musophaga violacea)
 * Lowland Nyala (Tragelaphus angasii)
 * Greater Mouse Deer (Tragulus napu)
 * Indian Spotted Mouse Deer (Moschiola indicia)
