@@ -18,13 +18,17 @@
 ### Platinum
 **Plat** is a modeller and texturer. He is known especially for his [Primates](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-type#primates) & [Hoofstock](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-type#ungulates-and-hoofstock).
 
+### Chiise_burger
+**Chi** is a modeller and texturer. He is a veteran team member and is known especially for his [Ambients](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-type#fish).
+
+### Pumpkinedpatch
+
+**Pumpkin** is an artist, they work on Pixelart for the add-on and item textures.
+
 # Retired team members
 
 ### Kiew
 **Kiew** was a modeller and texturer for WOTW, as-well as a Co-Owner alongside Crossy. Kiew is now an artist at Frikinzi's Fauna!
-
-### Chi
-**Chi** was an artist, modeller & texturer. He still contributes to WOTW, however is now lead assets at another upcoming ZAWA add-on. Chi is primarily responsible for the Ambient Fish.
 
 
 # Contributors
