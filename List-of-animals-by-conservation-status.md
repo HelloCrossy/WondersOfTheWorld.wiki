@@ -3,12 +3,12 @@ This is a list of animals by their real-life conservation status.
 It's important to remember that other countries and territories may have different criteria and rankings for species. The classifications in the [animal data book](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-data-book), as well as the ones on this page, are based on the IUCN's [red list](https://www.iucnredlist.org/) system, which are generally the most accurate.
 
 ### **Critically Endangered**
-***
+
 
 * Eastern Mountain Bongo (Tragelaphus isaaci)
 
 ### **Endangered**
-***
+
 
 * Mishmi Takin (Burdorcas taxicolor taxicolor)
 * Beisa Oryx (Oryx beisa)
@@ -16,7 +16,7 @@ It's important to remember that other countries and territories may have differe
 * Phillipine Mouse Deer (Tragulus nigricans)
 
 ### **Vulnerable**
-***
+
 
 * North Island Brown Kiwi (Apteryx mantelli)
 * Southern Brown Kiwi (Apteryx australis)
@@ -39,7 +39,7 @@ It's important to remember that other countries and territories may have differe
 * Margay (Leopardus wiedii)
 
 ### **Least Concern**
-***
+
 
 * Serval (Leptailurus serval)
 * Emu (Dromaius novaehollandiae)
@@ -63,7 +63,6 @@ It's important to remember that other countries and territories may have differe
 * Discus (Symphysodon discus)
 
 ### **Data Deficient**
-***
 
 * Javan Mouse Deer (Tragulus javanicus)
 * Vietnamese Mouse Deer (Tragulus versicolor)
