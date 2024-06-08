@@ -4,18 +4,15 @@ It's important to remember that other countries and territories may have differe
 
 ### **Critically Endangered**
 
-
 * Eastern Mountain Bongo (Tragelaphus isaaci)
 * Eurasian Hamster
 
 ### **Endangered**
 
-
 * Mishmi Takin (Burdorcas taxicolor taxicolor)
 * Phillipine Mouse Deer (Tragulus nigricans)
 
 ### **Vulnerable**
-
 
 * North Island Brown Kiwi (Apteryx mantelli)
 * Southern Brown Kiwi (Apteryx australis)
@@ -26,7 +23,6 @@ It's important to remember that other countries and territories may have differe
 * Bhutan Takin (Burdorcas taxicolor whitei)
 
 ### **Near Threatened**
-***
 
 * Little Spotted Kiwi (Apteryx owenii)
 * Saiga Antelope (Saiga tatarica)
@@ -35,7 +31,6 @@ It's important to remember that other countries and territories may have differe
 * Margay (Leopardus wiedii)
 
 ### **Least Concern**
-
 
 * Serval (Leptailurus serval)
 * Emu (Dromaius novaehollandiae)
