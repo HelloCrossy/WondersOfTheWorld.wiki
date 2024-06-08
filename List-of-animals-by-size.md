@@ -8,6 +8,7 @@ This is a list of animals by their size attribute.
 * [Bongo](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Bongo)
 * [Takin](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Takin)
 * [Lowland Nyala](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Lowland-Nyala)
+* [Oryx](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Oryx)
 
 ### **Medium**
 
