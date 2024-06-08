@@ -6,12 +6,5 @@
 ### [[Plants]]
 
 
-### [[Blocks]]
-
-
 ### [[Items]]
 
-
-### [[Advancements]]
-
-#### [[Addons]], [[Compatible Mods]], [[Configuration]], and [[Data packs]]
