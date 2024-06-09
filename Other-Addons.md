@@ -1,3 +1,5 @@
+###  Alongside Wonders Of The World, there are plenty of other released and upcoming add-ons to check out!
+
  | Add-on Name| Creator|Status |Species Added | Description
 --| -- | -- | --| --
 [Lil' Critters](https://github.com/Mnesikos/LilCritters/wiki) | Mnesikos |RELEASED v2| --| This add-on focuses on adding [parrot](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-type#parrots) species, as well as enrichment and decor.
