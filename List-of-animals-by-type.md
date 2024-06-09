@@ -8,9 +8,9 @@ Short-tailed, big pawed caniform carnivores.
 ### **Birds**
 Feathered bipeds.
 
-* Hoopoe
-* Emu
-* Kiwi
+* [[Eurasian Hoopoe]]
+* [[Emu]]
+* [[Kiwi]]
 
 ### **Birds of prey**
 Birds with sharp pointy bits and judgmental faces.
@@ -18,13 +18,13 @@ Birds with sharp pointy bits and judgmental faces.
 ### **Canine and doglike animals**
 Caniforms and things that look like them.
 
-* Fennec Fox
+* [[Fennec Fox]]
 
 ### **Ratites**
 Prehistoric looking, flightless idiots with wings.
 
-* Emu
-* Kiwi
+* [[Emu]]
+* [[Kiwi]]
 
 ### **Deer and cervid animals**
 Large herbivores with branching horns.
@@ -32,14 +32,14 @@ Large herbivores with branching horns.
 ### **Feline and catlike animals**
 Cat and cat-adjacent critters.
 
-* Margay
-* Serval
+* [[Margay]]
+* [[Serval]]
 
 ### **Fish**
 Friends with fins.
 
-* Discus Fish
-* Oscar
+* [[Discus Fish]]
+* [[Oscar]]
 
 ### **Invertebrates**
 Cute or creepy? It depends on who you ask!
@@ -62,25 +62,25 @@ Things with thumbs.
 ### **Reptiles**
 Stuff with scales.
 
-* Spectacled Caiman
+* [[Spectacled Caiman]]
 
 ### **Rodents and other small mammals**
 Is it small, furry, and smaller than a bread box?
 
-* Mouse Deer
-* Eurasian Hamster
+* [[Eurasian Hamster]]
 
 ### **Ungulates and hoofstock**
 Homies with hooves.
 
 
-* Oryx
-* Takin
-* Nyala
-* Saiga Antelope
-* Bongo
-* Tibetan Antelope
-* Guanaco
+* [[Oryx]]
+* [[Takin]]
+* [[Lowland Nyala]]
+* [[Saiga Antelope]]
+* [[Bongo]]
+* [[Mouse Deer]]
+* [[Tibetan Antelope]]
+* [[Guanaco]]
 
 ### **Waterbirds**
 Birds, but wetter.
