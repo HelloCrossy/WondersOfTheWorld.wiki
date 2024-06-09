@@ -25,6 +25,7 @@
 - Sichuan Takin (Tibet)
 - Golden Takin (Qinling Mountains (China))
 - Oscar (South America, Invasive in Asia, Australia, USA)
+- Eurasian Hoopoe (Europe, Asia, Central Africa)
 - Eurasian Hamster ( Belgium & Alsace to Russia and Kazakhstan)
 
 # Australia
