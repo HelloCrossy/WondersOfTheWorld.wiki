@@ -20,7 +20,7 @@ Release 1 (r1)
 * [[Mouse Deer]]*
 * [[Margay]]
 * [[Eurasian Hoopoe]]
-* [[Sloth Bear]]
+* **REDACTED**
 * [[Eurasian Hamster]]
 * **REDACTED**
 * **REDACTED**
