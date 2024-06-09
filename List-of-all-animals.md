@@ -37,7 +37,7 @@ Release 1 (r1)
 * **REDACTED**
 * **REDACTED**
 * **REDACTED**
-* [[Oryx*]]
+* [[Oryx]]*
 * **REDACTED**
 
 ### Ambients
