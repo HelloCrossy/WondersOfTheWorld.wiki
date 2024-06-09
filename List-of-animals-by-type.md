@@ -39,7 +39,7 @@ Cat and cat-adjacent critters.
 Friends with fins.
 
 * [[Discus Fish]]
-* [[Oscar]]
+* [[Oscars]]
 
 ### **Invertebrates**
 Cute or creepy? It depends on who you ask!
