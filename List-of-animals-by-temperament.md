@@ -6,33 +6,32 @@ This is a list of animals by temperament.
 ***
 
 * [Kiwi](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Kiwi)
-* [Bongo](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Bongo)
-* [Fennec Fox ](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Fennec-Fox)
-* [Turaco](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Turaco)
 * [Mouse Deer](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Mouse-Deer)
+* [Hoopoe](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Eurasian-Hoopoe)
+* [Eurasian Hamster](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Eurasian-Hamster)
 
 ### **Neutral**
 ***
 
+* [Tibetan Antelope](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Tibetan-Antelope)
 * [Saiga Antelope](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Saiga-Antelope)
-* [Hoopoe](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Eurasian-Hoopoe)
+* [Fennec Fox ](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Fennec-Fox)
 
 ### **Defensive**
 ***
 
-* [Oryx ](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Oryx)
 * [Lowland Nyala](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Lowland-Nyala)
-* [Margay](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Margay)
+* [Bongo](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Bongo)
+* [Takin](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Takin)
 
 ### **Territorial**
 ***
 
 * [Serval](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Serval)
-* [New World Vulture](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/New-World-Vulture)
-* [Spectacled Caiman](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Spectacled-Caiman)
 * [Emu](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Emu)
-* [Takin](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Takin)
-* [Tibetan Antelope](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Tibetan-Antelope)
+* [Margay](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Margay)
+* [Guanaco](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Guanaco)
+* [Spectacled Caiman](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Spectacled-Caiman)
 
 ### **Aggressive**
 ***
