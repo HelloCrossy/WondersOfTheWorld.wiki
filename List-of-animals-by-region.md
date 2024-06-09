@@ -25,6 +25,7 @@
 - Sichuan Takin (Tibet)
 - Golden Takin (Qinling Mountains (China))
 - Oscar (South America, Invasive in Asia, Australia, USA)
+- Eurasian Hamster ( Belgium & Alsace to Russia and Kazakhstan)
 
 # Australia
 - Emu (Mainland Australia)
@@ -37,11 +38,14 @@
 
 # Europe
 - Eurasian Hoopoe (Europe, Asia, Central Africa)
+- Eurasian Hamster ( Belgium & Alsace to Russia and Kazakhstan)
 
 # South America
 - Margay (From Northern Mexico to Southern Brazil / Northern Uruguay)
 - Oscar (South America, Invasive in Asia, Australia, USA)
 - Discus (Amazon River Basin)
+- Spectacled Caiman (Yucatan peninsula to Southern Amazon)
+- Guanaco (Andean mountains & Argentina)
 
 # North America
 - Oscar (South America, Invasive in Asia, Australia, USA)
