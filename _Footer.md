@@ -1,1 +1,1 @@
-Wonders Of The World!                                     1.0                                    Horns, Paws & Claws
+Wonders Of The World                                     Version 1.0                                    https://discord.gg/cgS84k2QGZ
