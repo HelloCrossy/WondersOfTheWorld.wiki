@@ -5,7 +5,7 @@ It's important to remember that other countries and territories may have differe
 ### **Critically Endangered**
 
 * Eastern Mountain Bongo (Tragelaphus isaaci)
-* Eurasian Hamster
+* Eurasian Hamster( Cricetus cricetus)
 
 ### **Endangered**
 
@@ -43,8 +43,8 @@ It's important to remember that other countries and territories may have differe
 * Water Mouse Deer (Hyemoschus aquaticus)
 * Yellow Striped Mouse Deer (Moschiola kathygre)
 * Discus (Symphysodon discus)
-* Spectacled Caiman
-* Guanaco
+* Spectacled Caiman (Caiman crocidilus)
+* Guanaco (Lama guanicoe)
 
 ### **Data Deficient**
 
