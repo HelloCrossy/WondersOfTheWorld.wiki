@@ -9,10 +9,8 @@
 - [[Plush|Animal-plush]]
 
 ### [[Items]]
-- [[Raw Discus]]
-- [[Raw Oscar]]
-- [[Bucket Of Discus]]
-- [[Bucket Of Oscar]]
+- [[Animal drops|Items#animal-drops]]
+- [[Ambient Buckets|Items#feeder-items]]
 
 ### [[Advancements]]
 
