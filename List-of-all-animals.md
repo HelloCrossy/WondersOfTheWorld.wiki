@@ -8,16 +8,16 @@ Species variants of animals are listed, but not captive-bred colors.
 
 Release 1 (r1)
 
-* [[Takin]]*
-* [[Bongo]]*
+* [[Takin]](Mishmi, Bhutan, Golden, Sichuan)
+* [[Bongo]](Western Lowland, Eastern Mountain)
 * [[Lowland Nyala]]
 * [[Tibetan Antelope]]
 * [[Saiga Antelope]]
 * [[Serval]]
 * [[Fennec Fox]]
 * [[Emu]]
-* [[Kiwi]]*
-* [[Mouse Deer]]*
+* [[Kiwi]](Western Lowland, Eastern Mountain)
+* [[Mouse Deer]](Water, Indian Spotted, Sri Lankan, Yellow Striped, Javan, Lesser, Greater, Philippine, Vietnam, Williamson's)
 * [[Margay]]
 * [[Eurasian Hoopoe]]
 * **REDACTED**
