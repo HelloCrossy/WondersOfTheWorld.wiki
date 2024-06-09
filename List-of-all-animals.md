@@ -22,21 +22,21 @@ Release 1 (r1)
 * [[Eurasian Hoopoe]]
 * [[Sloth Bear]]
 * [[Eurasian Hamster]]
-* [[Kookaburra]]*
+* **REDACTED**
 * **REDACTED**
 * **REDACTED**
 * **REDACTED**
 * [[Spectacled Caiman]]
 * [[Guanaco]]
 * **REDACTED**
-* [[Bird Of Paradise]]
 * **REDACTED**
 * **REDACTED**
 * **REDACTED**
 * **REDACTED**
 * **REDACTED**
 * **REDACTED**
-* Warthog
+* **REDACTED**
+* **REDACTED**
 * [[Oryx*]]
 * **REDACTED**
 
