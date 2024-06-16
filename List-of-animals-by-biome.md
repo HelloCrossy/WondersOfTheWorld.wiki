@@ -17,7 +17,7 @@ This is a list of animals by ZAWA's habitat ranges, including the biome list for
   >  **minecraft: mountains, snowy mountains, mountain edge, gravelly mountains, modified gravelly mountains** // byg: alps, bluff peaks // bop: alps,  highland,  highland crag,  highland moor
 * [[Takin]]
 * [[Tibetan Antelope]]
-
+* [[Pallas Cat]]
 
 # Desert
 ### Coastal desert
@@ -31,6 +31,7 @@ This is a list of animals by ZAWA's habitat ranges, including the biome list for
 # Forest
 ### Dry forest
   > **minecraft: savanna plateau, shattered savanna plateau, forest, wooded hills, birch forest, birch forest hills, flower forest** // byg: ancient forest, aspen forest, boreal forest, cherry blossom forest, deciduous forest, enchanted forest, jacaranda forest, orchard, red oak forest, seasonal deciduous forest, redwood clearing, enchanted forest hills, cherry blossom clearing, aspen clearing, deciduous clearing, seasonal deciduous clearing, aspen forest hills, deciduous forest hills, red oak forest hills, seasonal deciduous forest hills, wooded grassland plateau, wooded meadow, araucaria savanna // bop: redwood forest edge,  orchard,  grove,  seasonal forest,  seasonal orchard,  seasonal pumpkin patch,  woodland
+* [[Sloth Bear]]
 
 ### Temperate forest
   > **minecraft: forest, wooded hills, birch forest, birch forest hills, wooded mountains, flower forest, bamboo jungle, bamboo jungle hills** // byg: ancient forest, aspen forest, boreal forest, cherry blossom forest, deciduous forest, enchanted forest, jacaranda forest, orchard, red oak forest, seasonal deciduous forest, redwood clearing, enchanted forest hills, cherry blossom clearing, aspen clearing, deciduous clearing, seasonal deciduous clearing, guiana clearing, jacaranda clearing, aspen forest hills, deciduous forest hills, red oak forest hills, seasonal deciduous forest hills, wooded grassland plateau, wooded meadow, araucaria savanna, pointed stone forest, guiana springs, crag gardens // bop: redwood forest edge,  orchard,  bamboo blossom grove,  cherry blossom grove,  grove,  mystic grove,  seasonal forest,  seasonal orchard,  seasonal pumpkin patch,  woodland
@@ -39,6 +40,7 @@ This is a list of animals by ZAWA's habitat ranges, including the biome list for
   > **minecraft: dark forest, dark forest hills** // byg: orchard, northern forest, wooded meadow, bayou, glowshroom bayou, mangrove marshes // bop: ominous woods,  ominous mire,  orchard,  bamboo blossom grove,  cherry blossom grove,  lavender forest,  mystic grove,  rainbow hills,  rainforest,  bamboo blossom grove,  cherry blossom grove,  meadow,  meadow forest,  mystic grove,  ominous woods,  ominous mire,  rainbow hills,  shroomy wetland,  wetland,  wetland forest
 * [[Kiwi]]
 * [[Mouse Deer]]
+* [[Kookaburra]]
 
 # Fresh water
 ### Fast fresh water
@@ -73,6 +75,8 @@ This is a list of animals by ZAWA's habitat ranges, including the biome list for
   > **minecraft: jungle, jungle hills, modified jungle, modified jungle edge, bamboo jungle, bamboo jungle hills** // byg: crag gardens, tropical fungal forest, tropical rainforest, fungal patch, tropical fungal rainforest hills, tropical rainforest hills // bop: tropic beach,  fungal field,  fungal jungle,  rainforest cliffs,  rainforest floodplain,  tropics
 * [[Margay]]
 * [[Bongo]]
+* [[Tamarin]]
+* [[Manakin]]
 
 ### Dry rainforest
   > **minecraft: plains, sunflower plains, jungle edge, modified jungle edge, bamboo jungle, bamboo jungle hills** // byg: allium fields, amaranth fields, autumnal valley, grassland plateau, grove, enchanted grove, meadow, orchard, prairie, flowering grove, flowering enchanted grove, wooded grassland plateau, flowering meadow, wooded meadow, rose fields, crag gardens, guiana clearing, jacaranda clearing, guiana springs // bop: golden prairie,  grassland clover patch,  lavender field,  shrubland hills,  tropic beach,  fungal field,  fungal jungle,  rainforest floodplain,  tropics
@@ -81,6 +85,7 @@ This is a list of animals by ZAWA's habitat ranges, including the biome list for
   > **minecraft: jungle, jungle hills, modified jungle, swamp, swamp hills** // byg: guiana shield, tropical fungal forest, tropical rainforest, fungal patch, jacaranda forest hills, tropical fungal rainforest hills, tropical rainforest hills, bayou, cold swamplands, cypress swamplands, glowshroom bayou, mangrove marshes, vibrant swamplands, coral mangroves, bog, marshlands // bop: rainforest,  rainforest cliffs, bayou mangrove,  bayou,  deep bayou,  dense marsh,  highland moor,  marsh,  rainforest floodplain,  shroomy wetland,  wetland,  wetland forest
 * [[Mouse Deer]]
 * [[Spectacled Caiman]]
+* [[Manakin]]
 
 # Savanna
 ### Dry savanna
@@ -88,6 +93,7 @@ This is a list of animals by ZAWA's habitat ranges, including the biome list for
 * [[Saiga Antelope]]
 * [[Emu]]
 * [[Serval]]
+* [[Caracal]]
 
 ### Wet savanna
   > **minecraft: savanna, savanna plateau** // byg: red desert dunes, oasis, red rock lowlands, red rock highlands // bop: volcanic plains,  bayou mangrove,  bayou,  deep bayou,  lush desert,  lush savanna,  wooded scrubland
