@@ -11,6 +11,8 @@ To feed eucalyptus specialists, the player will have to find and farm [[eucalypt
 Frugivore animals eat fruit, seeds, and grain products. With most early or mid-game farms, zookeepers can feed them using crop seed byproducts. Most animals that use the diet are small birds and primates that have minimal care needs, and can be a good start for new builders.  
 Zookeepers can also grow [[prickly pear|Plants#Prickly-pear-cactus]], which, when harvested with shears, yields edible fruit for animals and players.
 
+* [[Manakin]]
+
 # Herbivore
 **Herbivore** is for generalist plant eaters: herbivorous animals can eat leaves, fruit, tubers, saplings, and most other plants and plant products. They are fairly easy to feed, and are the least picky of the herbivore diets.
 * [[Takin]]
@@ -18,15 +20,18 @@ Zookeepers can also grow [[prickly pear|Plants#Prickly-pear-cactus]], which, whe
 * [[Tibetan Antelope]]
 * [Saiga Antelope]]
 * [[Mouse Deer]]
+* [[Guanaco]]
 
 # Insectivore
 **Insectiviore** is for animals that eat arthropods. Insectivores can eat the item forms of Ambient insects, but the most efficient way to feed them is to farm insects using a set of multiple [[bug boxes|Blocks#Bug-box]].
 * [[Kiwi]]
 * [[Eurasian Hoopoe]]
+* [[Sloth Bear]]
 
 # Large carnivore
 **Large carnivore** is primarily by big cats and canids. 
 Animals that use the large carnivore diet are hypercarnivores, and can only eat raw meat from large prey animals. Feeding many large carnivore animals without a large farm can be difficult.
+* [[Spectacled Caiman]]
 
 # Nectivore
 **Nectivore** is for specialists that subsist exclusively on flower nectar and similar products.  
@@ -37,6 +42,9 @@ Nectivore currently goes unused by ZAWA native animals, but is an option that ex
 Omnivores can eat nearly every food item in the game, but do not get as much food value out of them as more specialized animals do. For example, while [large carnivore](#Large-carnivore) animals get 3.5 shanks (7 points) from raw beef, omnivores only get 2 shanks (4 points).
 * [[Fennec Fox]]
 * [[Emu]]
+* [[Eurasian Hamster]]
+* [[Kookaburra]]
+* [[Tamarin]]
 
 # Piscivore
 **Piscivore** is used by all toothed cetaceans, such as the Orca, as well as large full-roster fish.  
@@ -61,3 +69,5 @@ Scavenger currently goes unused by ZAWA native animals, but is an option that ex
 Animals that use the small carnivore diet are hypercarnivores, and can only eat raw meat from small prey. Feeding small carnivores is generally easier than [large carnivores](#Large-carnivore) and can easily be achieved by farming [[brown rats|brown-rat]].
 * [[Serval]]
 * [[Margay]]
+* [[Pallas Cat]]
+* [[Caracal]]
