@@ -5,12 +5,16 @@ It's important to remember that other countries and territories may have differe
 ### **Critically Endangered**
 
 * Eastern Mountain Bongo (Tragelaphus isaaci)
-* Eurasian Hamster( Cricetus cricetus)
+* Eurasian hamster (Cricetus cricetus)
+* Araripe Manakin (Antilophia bokermanni)
+* Cotton-Top Tamarin (Antilophia bokermanni)
 
 ### **Endangered**
 
 * Mishmi Takin (Burdorcas taxicolor taxicolor)
 * Phillipine Mouse Deer (Tragulus nigricans)
+* Pied Tamarin (Saguinus bicolor)
+* White-Footed Tamarin (Saguinus leucopus)
 
 ### **Vulnerable**
 
@@ -21,6 +25,10 @@ It's important to remember that other countries and territories may have differe
 * Golden Takin (Burdorcas taxicolor bedfordi)
 * Sichuan Takin (Burdorcas taxicolor tibetana)
 * Bhutan Takin (Burdorcas taxicolor whitei)
+* Sloth Bear (Melursus ursinus)
+* Eastern Black-Handed Tamarin (Saguinus ursulus)
+* Golden Lion Tamarin (Leontopithecus rosalia)
+* Golden-Headed Lion Tamarin (Leontopithecus chrysomelas)
 
 ### **Near Threatened**
 
@@ -43,8 +51,27 @@ It's important to remember that other countries and territories may have differe
 * Water Mouse Deer (Hyemoschus aquaticus)
 * Yellow Striped Mouse Deer (Moschiola kathygre)
 * Discus (Symphysodon discus)
-* Spectacled Caiman (Caiman crocidilus)
+* Pallas' Cat (Otocolobus manul)
+* Spectacled Caiman (Caiman crocodilus)
 * Guanaco (Lama guanicoe)
+* Caracal (Caracal caracal)
+* Rufous-Bellied Kookaburra (Dacelo gaudichaud)
+* Blue-Wing Kookaburra (Dacelo leachii)
+* Laughing Kookaburra (Dacelo novaeguineae)
+* Shovel-Billed Kookaburra (Dacelo rex)
+* Spangled Kookaburra (Dacelo tyro)
+* Blue-Backed Manakin (Chiroxiphia pareola)
+* Blue-Capped Manakin (Lepidothrix coronata)
+* Gold-Headed Manakin (Ceratopipra erythrocephala)
+* Red-Headed Manakin (Ceratopipra rubrocapilla)
+* White-Bearded Manakin (Manacus manacus)
+* White-Collared Manakin (Manacus candei)
+* White-Crowned Manakin (Pseudopipra pipra)
+* Band-Tailed Manakin (Pipra fasciicauda)
+* Golden-Collared Manakin (Manacus vitellinus)
+* Emperor Tamarin (Saguinus imperator)
+* Red-Handed Tamarin (Saguinus midas) 
+
 
 ### **Data Deficient**
 
