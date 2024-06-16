@@ -50,11 +50,11 @@
 - Eurasian Hamster (Belgium & Alsace to Russia and Kazakhstan)
 
 # South America
-- Margay (From Northern Mexico to Southern Brazil / Northern Uruguay)
-- Oscar (South America, Invasive in Asia, Australia, USA)
-- Discus (Amazon River Basin)
-- Spectacled Caiman (Yucatan peninsula to Southern Amazon)
-- Guanaco (Andean mountains & Argentina)
+* Margay (From Northern Mexico to Southern Brazil / Northern Uruguay)
+* Oscar (South America, Invasive in Asia, Australia, USA)
+* Discus (Amazon River Basin)
+* Spectacled Caiman (Yucatan peninsula to Southern Amazon)
+* Guanaco (Andean mountains & Argentina)
 * Cotton-Top Tamarin (North Western Colombia)
 * Pied Tamarin (Around the city of Manaus (North Western Brazil))
 * White-Footed Tamarin (North Western Colombia)
