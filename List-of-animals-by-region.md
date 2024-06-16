@@ -1,11 +1,12 @@
 # Africa
 - Lowland Bongo (sub-Saharan Africa) 
-- Mountain Bongo (Aberdare Mountains (Central Kenya))
+- Mountain Bongo (Aberdare Mountains (Central Kenya)
 - Fennec fox (Sahara Desert)
 - Lowland Nyala (Southern Mozambique, Eastern South Africa)
 - Serval (sub-Saharan Africa)
 - Eurasian Hoopoe (Europe, Asia, Central Africa)
 - Water Chevrotain (Congo Rainforest)
+- Caracal (Across Africa. parts of Türkiye, Arabian peninsula, Pakistan & India)
 
 # Asia
 - Indian Mouse deer( India, Southern Nepal)
@@ -27,6 +28,8 @@
 - Oscar (South America, Invasive in Asia, Australia, USA)
 - Eurasian Hoopoe (Europe, Asia, Central Africa)
 - Eurasian Hamster ( Belgium & Alsace to Russia and Kazakhstan)
+- Pallas' Cat (From Iran to South Eastern Russia)
+- Sloth Bear (India)
 
 # Australia
 - Emu (Mainland Australia)
@@ -35,11 +38,16 @@
 - Okarito Kiwi (Ōkārito forest (New Zealand)
 - Southern Brown Kiwi (South island (New Zealand)
 - Little Spotted Kiwi (Hen island, Tiritiri Matangi & Motuihe islands, Red Mercury island, Kapiti island, Long island, Karori Sanctuary (New Zealand)
+- Rufous-Bellied Kookaburra (New Guinea)
+- Blue-Wing Kookaburra (Northern Australia & Southern New Guinea)
+- Laughing Kookaburra (Eastern Australia, Introduced into Western Australia, Tasmania and New Zealand)
+- Shovel-Billed Kookaburra (New Guinea)
+- Spangled Kookaburra (Aru Islands & Southern New Guinea)
 - Oscar (South America, Invasive in Asia, Australia, USA)
 
 # Europe
 - Eurasian Hoopoe (Europe, Asia, Central Africa)
-- Eurasian Hamster ( Belgium & Alsace to Russia and Kazakhstan)
+- Eurasian Hamster (Belgium & Alsace to Russia and Kazakhstan)
 
 # South America
 - Margay (From Northern Mexico to Southern Brazil / Northern Uruguay)
@@ -47,6 +55,24 @@
 - Discus (Amazon River Basin)
 - Spectacled Caiman (Yucatan peninsula to Southern Amazon)
 - Guanaco (Andean mountains & Argentina)
+* Cotton-Top Tamarin (North Western Colombia)
+* Pied Tamarin (Around the city of Manaus (North Western Brazil))
+* White-Footed Tamarin (North Western Colombia)
+* Eastern Black-Handed Tamarin (Eastern Brazil)
+* Golden Lion Tamarin (Poço das Antas Biological Reserve & Fazenda União Biological Reserve (Southern Brazil))
+* Golden-Headed Lion Tamarin (Bahia (Eastern Brazil))
+* Emperor Tamarin (Acre & Amazonas (Brazil) to eastern Peru and northern Bolivia)
+* Red-Handed Tamarin (Northern Brazil, French guiana, Guyana & Suriname)
+* Araripe Manakin (Chapada do Araripe (Northern Brazil))
+* Blue-Backed Manakin (Across Northern South America)
+* Blue-Capped Manakin (North Western South America)
+* Gold-Headed Manakin (Northern South America)
+* Red-Headed Manakin (Brazil)
+* White-Bearded Manakin (Across Northen South America)
+* White-Collared Manakin (Southern Mexico to Costa Rica)
+* White-Crowned Manakin (Costa Rica, Peru & Brazil)
+* Band-Tailed Manakin (Central South America
+* Golden-Collared Manakin (North Western Colombia & Southern Panama)
 
 # North America
 - Oscar (South America, Invasive in Asia, Australia, USA)
