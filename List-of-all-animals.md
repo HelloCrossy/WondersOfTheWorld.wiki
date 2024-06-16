@@ -25,7 +25,8 @@ Release 1 (r1)
 * **REDACTED**
 * **REDACTED**
 * **REDACTED**
-* **REDACTED**
+* [[Caracal]]
+* [[Manakin]] (Araripe, Blue-backed, Blue-capped, Golden-headed, Red-headed White-bearded, White-collared, White-crowned, Band-tailed, Golden-collared)
 * [[Spectacled Caiman]]
 * [[Guanaco]]
 * **REDACTED**
