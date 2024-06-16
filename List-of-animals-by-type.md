@@ -5,10 +5,14 @@ Some animals may appear on multiple lists.
 ### **Bears**
 Short-tailed, big pawed caniform carnivores.
 
+* [[Sloth Bear]]
+
 ### **Birds**
 Feathered bipeds.
 
 * [[Eurasian Hoopoe]]
+* [[Kookaburra]]
+* [[Manakin]]
 * [[Emu]]
 * [[Kiwi]]
 
@@ -34,6 +38,8 @@ Cat and cat-adjacent critters.
 
 * [[Margay]]
 * [[Serval]]
+* [[Caracal]]
+* [[Pallas Cat]]
 
 ### **Fish**
 Friends with fins.
@@ -58,6 +64,8 @@ Water bears.
 
 ### **Primates**
 Things with thumbs.
+
+* [[Tamarin]]
 
 ### **Reptiles**
 Stuff with scales.
