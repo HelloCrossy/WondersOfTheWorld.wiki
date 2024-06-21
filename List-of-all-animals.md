@@ -16,7 +16,7 @@ Release 1 (r1)
 * [[Serval]]
 * [[Fennec Fox]]
 * [[Emu]]
-* [[Kiwi]] (Western Lowland, Eastern Mountain)
+* [[Kiwi]] (Southern Brown, Northern Brown, Okarito, Greater Spotted, Lesser Spotted, Manakura)
 * [[Mouse Deer]] (Water, Indian Spotted, Sri Lankan, Yellow Striped, Javan, Lesser, Greater, Philippine, Vietnam, Williamson's)
 * [[Margay]]
 * [[Eurasian Hoopoe]]
