@@ -20,14 +20,15 @@ Release 1 (r1)
 * [[Mouse Deer]] (Water, Indian Spotted, Sri Lankan, Yellow Striped, Javan, Lesser, Greater, Philippine, Vietnam, Williamson's)
 * [[Margay]]
 * [[Eurasian Hoopoe]]
-* **REDACTED**
+* [[Sloth Bear]]
 * [[Eurasian Hamster]]
 * **REDACTED**
-* **REDACTED**
-* **REDACTED**
+* [[Pallas Cat]]
+* [[Tamarin]]
 * [[Caracal]]
 * [[Manakin]] (Araripe, Blue-backed, Blue-capped, Golden-headed, Red-headed White-bearded, White-collared, White-crowned, Band-tailed, Golden-collared)
 * [[Spectacled Caiman]]
+* [[Squirrel Monkey]]
 * [[Guanaco]]
 * **REDACTED**
 * **REDACTED**
