@@ -43,3 +43,7 @@ Release 1 (r1)
 * **REDACTED**
 
 ### Ambients
+* [[Discus Fish]]
+* [[Oscar]]
+* [[Tetra]]
+* [[Flowerhorn Cichlid]]
