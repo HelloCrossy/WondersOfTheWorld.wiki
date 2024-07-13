@@ -38,11 +38,6 @@
 - Okarito Kiwi (Ōkārito forest (New Zealand)
 - Southern Brown Kiwi (South island (New Zealand)
 - Little Spotted Kiwi (Hen island, Tiritiri Matangi & Motuihe islands, Red Mercury island, Kapiti island, Long island, Karori Sanctuary (New Zealand)
-- Rufous-Bellied Kookaburra (New Guinea)
-- Blue-Wing Kookaburra (Northern Australia & Southern New Guinea)
-- Laughing Kookaburra (Eastern Australia, Introduced into Western Australia, Tasmania and New Zealand)
-- Shovel-Billed Kookaburra (New Guinea)
-- Spangled Kookaburra (Aru Islands & Southern New Guinea)
 - Oscar (South America, Invasive in Asia, Australia, USA)
 
 # Europe
