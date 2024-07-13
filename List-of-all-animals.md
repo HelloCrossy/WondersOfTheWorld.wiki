@@ -22,7 +22,6 @@ Release 1 (r1)
 * [[Eurasian Hoopoe]]
 * [[Sloth Bear]]
 * [[Eurasian Hamster]]
-* **REDACTED**
 * [[Pallas Cat]]
 * [[Tamarin]]
 * [[Caracal]]
@@ -30,6 +29,8 @@ Release 1 (r1)
 * [[Spectacled Caiman]]
 * [[Squirrel Monkey]]
 * [[Guanaco]]
+* **REDACTED**
+* **REDACTED**
 * **REDACTED**
 * **REDACTED**
 * **REDACTED**
