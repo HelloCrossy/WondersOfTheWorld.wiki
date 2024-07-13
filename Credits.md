@@ -12,9 +12,6 @@
 ### SpiggitySpag
 **Spig** is a modeller and texturer. He is known for his [Waterbirds](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-type#waterbirds), [Birds Of Prey](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-type#birds-of-prey) & [General Bird](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-type#birds) models.
 
-### ClimbableChunky
-**Chunky** is a concept writer, a stat writer and a wiki editor. Chunky is responsible for keeping Crossy in order.
-
 ### Platinum
 **Plat** is a modeller and texturer. He is known especially for his [Primates](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-type#primates) & [Hoofstock](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-type#ungulates-and-hoofstock).
 
