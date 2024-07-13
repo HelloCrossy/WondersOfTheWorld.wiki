@@ -43,3 +43,5 @@ This is a list of animals by their size attribute.
 
 * [Discus](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Discus-Fish)
 * [Oscar](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Oscars)
+* [Tetra](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Tetra)
+* [Flowerhorn Cichlid](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Flowerhorn-Cichlid)
