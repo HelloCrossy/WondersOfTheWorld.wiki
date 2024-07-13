@@ -22,6 +22,9 @@
 
 **Pumpkin** is an artist, they work on Pixelart for the add-on and item textures.
 
+### LleoZCL
+**Lleo** is a modeller.
+
 # Retired team members
 
 ### Kiew
@@ -29,9 +32,6 @@
 
 
 # Contributors
-
-### LleoZCL
-**Lleo** is a modeller.
 
 ### Mnesikos
 **Mnes** is a modeller & coder. She is amazing and is a key reason the add-on released.
