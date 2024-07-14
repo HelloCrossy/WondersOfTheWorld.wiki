@@ -11,6 +11,38 @@
 >Some decorative blocks, like fences and lamps, may have additional functions, just not ones immediately affecting zoo animals.
 
 
+## Building and amenities
+
+### [[Cracked Stone]]
+-
+-
+-
+-
+-
+-
+
+### [[Breeze Block]]
+-
+-
+-
+-
+
+### [[Defined Breeze Block]]
+-
+-
+-
+-
+
+### [[Red Brick]]
+-
+-
+-
+-
+
+### [[Fine Dirt]]
+### [[Fine Sand]]
+### [[Dry Cobblestone]]
+
 ## Gift shop and fun decorations
 
 ### [[Animal plush]]
@@ -19,7 +51,3 @@
 * Bongo Plush
 * Takin Plush
 * Kiwi Plush
-* Serval Plush
-* Fennec Fox Plush
-* Eurasian Hamster Plush
-* Pallas Cat Plush
