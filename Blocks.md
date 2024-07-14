@@ -14,30 +14,30 @@
 ## Building and amenities
 
 ### [[Cracked Stone]]
--
--
--
--
--
--
+- Cracked Stone
+- Light Cracked Stone
+- Mossy Cracked Stone
+- Mesa Cracked Stone
+- Desert Cracked Stone
+- Arctic Cracked Stone
 
 ### [[Breeze Block]]
--
--
--
--
+- Breeze Block
+- Breeze Block Stairs
+- Breeze Block Slab
+- Breeze Block Wall
 
 ### [[Defined Breeze Block]]
--
--
--
--
+- Defined Breeze Block 
+- Defined Breeze Block Stairs
+- Defined Breeze Block Slab
+- Defined Breeze Block Wall
 
 ### [[Red Brick]]
--
--
--
--
+- Red Brick
+- Red Brick Stairs
+- Red Brick Slab
+- Red Brick Wall
 
 ### [[Fine Dirt]]
 ### [[Fine Sand]]
