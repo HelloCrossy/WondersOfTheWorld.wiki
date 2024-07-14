@@ -2,7 +2,7 @@
 
 Other than decoration, the regular animal plushies can be worn on your head! They are crafted with a combination of wool and any bamboo item.
 
-As of version 1.1, there are 9 animal plushies available. Crafting every animal plush available in the game earns the player the **These Will Increase In Value!** [Advancement](https://github.com/ZAWA-Evolved/ZAWA/wiki/Advancements).
+As of version 1.0, there are 5 animal plushies available. Crafting every animal plush available in the game earns the player the **These Will Increase In Value!** [Advancement](https://github.com/ZAWA-Evolved/ZAWA/wiki/Advancements).
 
 
 ## Emu
