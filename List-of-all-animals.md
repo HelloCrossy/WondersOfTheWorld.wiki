@@ -23,7 +23,7 @@ Release 1 (r1)
 * [[Sloth Bear]]
 * [[Eurasian Hamster]]
 * [[Pallas Cat]]
-* [[Tamarin]]
+* [[Tamarin]] (Cotton Top, Emperor, Red Handed, Pied, Eastern Black Handed, White Footed, Golden Lion, Golden Headed Lion, Black Lion, Blackfaced Lion, Moustached, Geoffrey's)
 * [[Caracal]]
 * [[Manakin]] (Araripe, Blue-backed, Blue-capped, Golden-headed, Red-headed White-bearded, White-collared, White-crowned, Band-tailed, Golden-collared)
 * [[Spectacled Caiman]]
