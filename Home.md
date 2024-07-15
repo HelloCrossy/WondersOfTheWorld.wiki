@@ -11,4 +11,4 @@ Versions needed:
 
 Wonders Of The World's Curseforge page: <https://www.curseforge.com/minecraft/mc-mods/wonders-of-the-world-zawa-addon>
 
-NEVER download ZAWA from any website that isn't curseforge.com!! Other websites steal mod files and upload them without the author's permission; these files can be corrupted and possibly even give your computer a virus. [Stop mod reposts!](https://stopmodreposts.org/)
+NEVER download ZAWA its addons from any website that isn't curseforge.com!! Other websites steal mod files and upload them without the author's permission; these files can be corrupted and possibly even give your computer a virus. [Stop mod reposts!](https://stopmodreposts.org/)
