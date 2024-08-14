@@ -1,7 +1,7 @@
 # Team members
 
 ### HelloCrossy67
-**Crossy** is the owner, coder and animator for Wonders Of The World. He started the original add-on and has continued to lead the team to a (delayed) release!
+**Crossy** is the owner, coder and animator for Wonders Of The World. He started the original add-on and has continued to lead the team to multiple releases!
 
 ### ArtyArticus
 **Arty** is an artist, modeller, texturer and lead assets. Arty is a key presence in the ZAWA community, and is known especially for his [Canines](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-type#canine-and-doglike-animals), [Hoofstock](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-type#ungulates-and-hoofstock) & [Xenarthran mammals](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-type#xenarthran-mammals). He also created, and maintains, the [Eco Regions](https://github.com/ArtyArticus/Eco-Regions) addon, and is a team member of ZAWA & other addons.
