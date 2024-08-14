@@ -3,7 +3,7 @@
 # **[[Animals|List-of-all-animals]]**
 - [[1.0 - Horns Paws & Claws]]
 - [[1.1 - Sponsor Boogaloo]]
-- [[1.1.5 - Sous Chef Special]]
+- [[2.0 - The Second Release]]
 - [Ambients](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-all-animals#ambients)
 
 ### [[Blocks]]
