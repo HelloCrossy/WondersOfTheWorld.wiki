@@ -2,7 +2,11 @@
 
 
 ## Spawning and taming
+Tibetan Antelope are [[super rare|Animal-stats#rarity]] spawns in [[cold grasslands|List-of-animals-by-biome#cold grasslands]] biomes. They always spawn in groups of 3-4 animals. They have a 1:3 sex ratio.
 
+The tibetan antelope is a [[fast|Animal-stats#speed]] speed, [[neutral|Animal-stats#temperment]] animal; will retaliate against players who attack them. They also react aggressively towards players in the vicinity of their offspring.
+
+Tibetan Antelope can be tamed with [[herbivore kibble|Animal-stats#kibble]].
 
 ## Care
 
