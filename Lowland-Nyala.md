@@ -2,11 +2,11 @@
 
 
 ## Spawning and taming
-Lowland Nyala are [[uuncommon|Animal-stats#rarity]] spawns in [[wet savanna|List-of-animals-by-biome#wet savanna]] biomes. They always spawn in groups of 4-5 animals. They have a 1:4 sex ratio.
+Lowland nyala are [[uuncommon|Animal-stats#rarity]] spawns in [[wet savanna|List-of-animals-by-biome#wet savanna]] biomes. They always spawn in groups of 4-5 animals. They have a 1:4 sex ratio.
 
-The Lowland Nyala is a [[medium|Animal-stats#speed]] speed, [[defensive|Animal-stats#temperment]] animal; will retaliate against players who attack them. They also react aggressively towards players in the vicinity of their offspring.
+The Lowland nyala is a [[medium|Animal-stats#speed]] speed, [[defensive|Animal-stats#temperment]] animal; will retaliate against players who attack them. They also react aggressively towards players in the vicinity of their offspring.
 
-Lowland Nyala can be tamed with [[herbivore kibble|Animal-stats#kibble]].
+Lowland nyala can be tamed with [[herbivore kibble|Animal-stats#kibble]].
 
 ## Care
 
