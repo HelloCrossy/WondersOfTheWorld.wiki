@@ -4,7 +4,7 @@
 ## Spawning and taming
 Bongo are [[super rare|Animal-stats#rarity]] spawns in [[deep rainforest|List-of-animals-by-biome#deep rainforest]] biomes. They always spawn in groups of 1-2 animals. They have a 1:3 sex ratio.
 
-The bongo is a [[fast|Animal-stats#speed]] speed, [[defensive|Animal-stats#temperment]] animal; will retaliate against players who attack them. They also react aggressively towards players in the vicinity of their offspring.
+The Bongo is a [[fast|Animal-stats#speed]] speed, [[defensive|Animal-stats#temperment]] animal; will retaliate against players who attack them. They also react aggressively towards players in the vicinity of their offspring.
 
 Bongo can be tamed with [[herbivore kibble|Animal-stats#kibble]].
 
