@@ -11,8 +11,8 @@ Release 1 (r1)
 * [[Takin]] (Mishmi, Bhutan, Golden, Sichuan)
 * [[Bongo]] (Western Lowland, Eastern Mountain)
 * [[Lowland Nyala]]
-* [[Tibetan Antelope]]
 * [[Saiga Antelope]]
+* [[Tibetan Antelope]]
 * [[Serval]]
 * [[Fennec Fox]]
 * [[Emu]]
