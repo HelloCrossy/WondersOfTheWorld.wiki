@@ -2,6 +2,13 @@
 
 
 ## Spawning and taming
+Mouse deer are a [[super rare|Animal-stats#rarity]] spawn in [[wet forest|List-of-animals-by-biome#wet forest]] biomes. They spawn individually or in pairs. Male and females have a gender ratio of 1:2, and are not sexually dimorphic.
+
+The mouse deer is a [[medium speed|Animal-stats#speed]], [[timid|Animal-stats#BEHAVIOR]] animal.
+
+Mouse deer are one of the least difficult animals to capture. Once found, they can be picked up and moved with ease by the player without any tranquilizing or extra items.
+
+Mouse deer can be tamed with [[herbivore kibble|Animal-stats#kibble]]. 
 
 
 ## Care
