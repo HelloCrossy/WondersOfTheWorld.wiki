@@ -37,9 +37,6 @@ Release 1 (r1)
 * **REDACTED**
 * **REDACTED**
 * **REDACTED**
-* **REDACTED**
-* **REDACTED**
-* **REDACTED**
 * [[Oryx]] (Beisa, Gemsbok, Arabian, Scimitar Horned, Fringe-Eared)
 * **REDACTED**
 
@@ -48,3 +45,5 @@ Release 1 (r1)
 * [[Oscar]]
 * [[Tetra]]
 * [[Flowerhorn Cichlid]]
+* **REDACTED**
+* **REDACTED**
