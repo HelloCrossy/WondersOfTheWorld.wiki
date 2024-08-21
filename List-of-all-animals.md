@@ -6,7 +6,7 @@
 
 Species variants of animals are listed, but not captive-bred colors.
 
-Release 1 (r1)
+Release 1 (1.0 & 1.1)
 
 * [[Takin]] (Mishmi, Bhutan, Golden, Sichuan)
 * [[Western Lowland Bongo]] 
@@ -29,7 +29,8 @@ Release 1 (r1)
 * [[Spectacled Caiman]]
 * [[Squirrel Monkey]]
 * [[Guanaco]]
-* **REDACTED**
+
+Release 2 (2.0+)
 * **REDACTED**
 * **REDACTED**
 * **REDACTED**
@@ -38,7 +39,6 @@ Release 1 (r1)
 * **REDACTED**
 * **REDACTED**
 * [[Oryx]] (Beisa, Gemsbok, Arabian, Scimitar Horned, Fringe-Eared)
-* **REDACTED**
 
 ### Ambients
 * [[Discus Fish]]
