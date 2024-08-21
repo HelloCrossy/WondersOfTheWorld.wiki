@@ -9,7 +9,7 @@ Species variants of animals are listed, but not captive-bred colors.
 Release 1 (r1)
 
 * [[Takin]] (Mishmi, Bhutan, Golden, Sichuan)
-* [[Bongo]] (Western Lowland, Eastern Mountain)
+* [[Western Lowland Bongo]] 
 * [[Lowland Nyala]]
 * [[Saiga Antelope]]
 * [[Tibetan Antelope]]
