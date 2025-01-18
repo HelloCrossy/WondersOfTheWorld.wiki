@@ -2,6 +2,11 @@
 
 
 ## Spawning and taming
+Pallas Cats are [[rare|Animal-stats#rarity]] spawns in [[tundra alpine|List-of-animals-by-biome#tundra alpine]] biomes. They spawn individually. Males and females are equally likely to spawn.
+
+Pallas Cats are a [[medium|Animal-stats#speed]] speed, [[territorial|Animal-stats#territorial]] animal and will charge at players to try and spook them away. Once out of range, Pallas Cats will ignore players and return to their regular behavior.
+
+Pallas Cats can be tamed with [[carnivore kibble|Animal-stats#kibble]].
 
 
 ## Care
