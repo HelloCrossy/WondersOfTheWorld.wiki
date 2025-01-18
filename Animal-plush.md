@@ -14,7 +14,7 @@ One emu plush can be crafted with
 | Bamboo +<br>Black Wool +<br>Brown Wool +<br>White Wool | ![wild dog plush](https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/b1cdf5fe-ed75-43a5-bffd-27c6d965e84a) |
 
 ## Bongo
-This plush is the soft, cuddly counterpart of the [[Bongo]].
+This plush is the soft, cuddly counterpart of the [[Western Lowland Bongo]].
 
 One bongo plush can be crafted with
 | Ingredients | Crafting Recipe |
