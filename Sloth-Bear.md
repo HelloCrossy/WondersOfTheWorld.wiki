@@ -4,7 +4,9 @@
 ## Spawning and taming
 Sloth Bear are [[super rare|Animal-stats#rarity]] spawns in [[dry forest|List-of-animals-by-biome#ry forest]] biomes. They always spawn individually. Males & females have an equal chance of spawning.
 
-The Sloth Bear is a [[slow|Animal-stats#speed]] speed, [[agressive|Animal-stats#temperment]] animal; will retaliate against players who attack them. They also react aggressively towards players in the vicinity of their offspring.
+The Sloth Bear is a [[slow|Animal-stats#speed]] speed, [[agressive|Animal-stats#temperment]] animal; will retaliate against players who get too close. They also react aggressively towards players in the vicinity of their offspring.
+
+Keepers should be sure to bring a [[tranquilizer gun|Animal-capture#tranquilizer-gun]] and darts to subdue these quick, aggressive predators. Sloth bears can be captured and transported with either [[capture nets|Animal-capture#capture-net]] or [[capture cages|Animal-capture#capture-cage]]. 
 
 Sloth Bears can be tamed with [[carnivore kibble|Animal-stats#kibble]].
 
