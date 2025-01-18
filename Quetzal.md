@@ -6,7 +6,7 @@ Quetzal are [[super rare|Animal-stats#rarity]] spawns in [[wet rainforest|List-o
 
 Quetzals are a [[medium|Animal-stats#speed]] speed, [[timid|Animal-stats#temperment]] animal, meaning they are wary of the player and will flee from them on sight until cornered or captured. 
 
-Quetzal can be tamed with [[Herbivore kibble|Animal-stats#kibble]].
+Quetzal can be tamed with [[herbivore kibble|Animal-stats#kibble]].
 
 ## Care
 
