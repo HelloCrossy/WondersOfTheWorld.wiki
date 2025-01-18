@@ -2,6 +2,11 @@
 
 
 ## Spawning and taming
+Sloth Bear are [[super rare|Animal-stats#rarity]] spawns in [[dry forest|List-of-animals-by-biome#ry forest]] biomes. They always spawn individually. Males & females have an equal chance of spawning.
+
+The Sloth Bear is a [[slow|Animal-stats#speed]] speed, [[agressive|Animal-stats#temperment]] animal; will retaliate against players who attack them. They also react aggressively towards players in the vicinity of their offspring.
+
+Sloth Bears can be tamed with [[carnivore kibble|Animal-stats#kibble]].
 
 
 ## Care
