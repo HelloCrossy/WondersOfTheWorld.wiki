@@ -2,11 +2,11 @@
 
 
 ## Spawning and taming
-Squirrel Monkeys are [[uncommon|Animal-stats#rarity]] spawns in [[wet rainforest |List-of-animals-by-biome#wet rainforest]] biomes. They  spawn in groups of 4-5. Males & females have an equal chance of spawning.
+Quetzal are [[super rare|Animal-stats#rarity]] spawns in [[wet rainforest|List-of-animals-by-biome#wet rainforest]] biomes. They spawn in groups of 1-2 animals. Males & females have an equal chance of spawning.
 
-Squirrel Monkeys are a [[fast|Animal-stats#speed]], [[neutral|Animal-stats#temperament]] animal, meaning they are aware of the player, but generally unbothered by their presence unless their young are attacked. 
+Quetzals are a [[medium|Animal-stats#speed]] speed, [[timid|Animal-stats#temperment]] animal, meaning they are wary of the player and will flee from them on sight until cornered or captured. 
 
-Squirrel Monkeys can be tamed with [[omnivore kibble|Animal-stats#omnivore kibble]].
+Quetzal can be tamed with [[Herbivore kibble|Animal-stats#kibble]].
 
 ## Care
 
