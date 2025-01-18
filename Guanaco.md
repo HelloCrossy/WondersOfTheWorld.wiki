@@ -8,7 +8,6 @@ Guanaco are a [[medium|Animal-stats#speed]] speed, [[territorial|Animal-stats#te
 
 Guanaco can be tamed with [[herbivore kibble|Animal-stats#kibble]].
 
-
 ## Care
 
 
