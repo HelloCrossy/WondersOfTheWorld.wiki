@@ -4,7 +4,7 @@
 ## Spawning and taming
 Pygmy Hippopotamus are [[rare|Animal-stats#rarity]] spawns in [[deep rainforest|List-of-animals-by-biome#deep rainforest]] biomes. They spawn individually. Males and females have a 1:2 spawn ratio.
 
-Pygmy Hippo are a [[slow|Animal-stats#speed]] speed, [[territorial|Animal-stats#territorial]] animal and will charge at players to try and spook them away. Once out of range, Pygmy Hippos will ignore players and return to their regular behavior.
+Pygmy Hippo are a [[slow|Animal-stats#speed]] speed, [[territorial|Animal-stats#territorial]] animal and will charge at players to try and spook them away. Once out of range, they will ignore players and return to their regular behavior.
 
 Pygmy Hippos can be tamed with [[herbivore kibble|Animal-stats#kibble]].
 
