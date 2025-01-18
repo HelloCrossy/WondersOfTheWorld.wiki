@@ -6,7 +6,7 @@ Tamarins are [[uncommon|Animal-stats#rarity]] spawns in [[wet rainforest |List-o
 
 Tamarins are a [[fast|Animal-stats#speed]], [[neutral|Animal-stats#temperament]] animal, meaning they are aware of the player, but generally unbothered by their presence unless their young are attacked. 
 
-Tamarins can be tamed with [[omnivore kibble|Animal-stats#carnivore kibble]].
+Tamarins can be tamed with [[omnivore kibble|Animal-stats#omnivore kibble]].
 
 ## Care
 
