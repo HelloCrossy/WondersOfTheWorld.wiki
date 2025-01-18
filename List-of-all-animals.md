@@ -31,14 +31,11 @@ Release 1 (1.0 & 1.1)
 * [[Guanaco]]
 
 Release 2 (2.0+)
-* **REDACTED**
-* **REDACTED**
-* **REDACTED**
-* **REDACTED**
-* **REDACTED**
-* **REDACTED**
-* **REDACTED**
-* [[Oryx]] (Beisa, Gemsbok, Arabian, Scimitar Horned, Fringe-Eared)
+- [[Warthog]]
+- [[Pygmy Hippo]]
+- [[Quetzal]] (Crested, Golden-Headed, Pavonine, Resplendent, White-Tipped)
+- [[Hammerkop]]
+- [[Killifish]]
 
 ### Ambients
 * [[Discus Fish]]
