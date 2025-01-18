@@ -2,6 +2,12 @@
 
 
 ## Spawning and taming
+Warthog are [[uncommon|Animal-stats#rarity]] spawns in [[wet savanna|List-of-animals-by-biome#wet savanna]] biomes. They spawn in groups of 1-2. Males and females have a 1:3 spawn ratio.
+
+Warthog are a [[fast|Animal-stats#speed]] speed, [[territorial|Animal-stats#territorial]] animal and will charge at players to try and spook them away. Once out of range, Warthogs will ignore players and return to their regular behavior.
+
+Warthogs can be tamed with [[omnivore kibble|Animal-stats#kibble]].
+
 
 
 ## Care
