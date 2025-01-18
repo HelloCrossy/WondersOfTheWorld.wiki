@@ -35,12 +35,11 @@ Release 2 (2.0+)
 - [[Pygmy Hippo]]
 - [[Quetzal]] (Crested, Golden-Headed, Pavonine, Resplendent, White-Tipped)
 - [[Hammerkop]]
-- [[Killifish]]
 
 ### Ambients
 * [[Discus Fish]]
 * [[Oscar]]
 * [[Tetra]]
 * [[Flowerhorn Cichlid]]
-* **REDACTED**
-* **REDACTED**
+* [[Killifish]]
+
