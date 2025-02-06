@@ -9,7 +9,13 @@ The Takin is a [[slow|Animal-stats#speed]] speed, [[defensive|Animal-stats#tempe
 Takin can be tamed with [[herbivore kibble|Animal-stats#kibble]].
 
 ## Care
+Takin have 16 hearts (32 points) of health, can deal 2 hearts (4 points) of damage, and drop 1 [[large meat|Items#large meat]] and 2 leather upon death. 
 
+Takin are [[large|animal-stats#Size]] animals with a sizable hunger bar. They eat a [[herbivore|Diets#Herbivore]] diet.
+
+Takin can use [[scratching post|Blocks#Scratching-post]], [[salt lick|Blocks#Salt-lick]], and [[apple ice treat|Blocks#Ice-treat]] enrichment items.
+
+Takin are a [[medium|Animal-breeding]] fertility species, and can be bred with **hay bales**. As large-sized animals they have a [[gestation time|Animal-breeding#gestation]] of 72000 ticks, and give birth to 1 calf that will take 6 minecraft days to [[reach adulthood|Animal-breeding#growth-times]].
 
 ## Exhibit building
 (note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)
