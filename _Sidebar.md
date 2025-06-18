@@ -8,6 +8,9 @@
 
 ### [[Blocks]]
 - [[Plush|Animal-plush]]
+- Cracked Stone
+- Bricks
+- Other
 
 ### [[Items]]
 - [[Animal drops|Items#animal-drops]]
