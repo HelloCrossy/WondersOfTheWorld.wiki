@@ -8,7 +8,7 @@ The Takin is a [slow](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#spe
 
 Giant pandas can be captured and transported with [capture cages](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#capture-cage).
 
-Takin can be tamed with [Herbivore Kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Kibble).
+Takin can be tamed with [herbivore kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Kibble).
 
 ## Care
 Takin have 16 hearts (32 points) of health, can deal 2 hearts (4 points) of damage, and drop 1 [[large meat|Items#large meat]] and 2 leather upon death. 
