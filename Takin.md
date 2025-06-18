@@ -33,11 +33,11 @@ Takin have 4 species variants represented in WOTW: The Golden takin, Sichuan tak
 
 <table style="table-layout:fixed;">
   <tr>
-    <th width="22%">Golden</th>
-    <th width="22%">Sichuan</th>
-    <th width="17%">Mishmi</th>
-    <th width="22%">Bhutan</th>
-    <th width="17%">Baby</th>
+    <th width="21%">Golden</th>
+    <th width="21%">Sichuan</th>
+    <th width="21%">Mishmi</th>
+    <th width="21%">Bhutan</th>
+    <th width="16%">Baby</th>
   </tr>
   <tr>
     <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/9752d98e-f409-4a80-97ac-d9457d042798"></td>
