@@ -1,4 +1,3 @@
-
 _(image by: )_
 
 
@@ -9,9 +8,9 @@ Takin are [rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) 
 
 The Takin is a [slow](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [defensive](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal; will retaliate against players who attack them. They also react aggressively towards players in the vicinity of their offspring.
 
-Giant pandas can be captured and transported with [capture cages](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#capture-cage).
+Takin can be captured and transported with [capture cages](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#capture-cage).
 
-Takin can be tamed with [herbivore kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Kibble).
+The Takin can be tamed with [herbivore kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Kibble).
 
 ## Care
 Takin have 16 hearts (32 points) of health, can deal 2 hearts (4 points) of damage, and drop 1 [[large meat|Items#large meat]] and 2 leather upon death. 
