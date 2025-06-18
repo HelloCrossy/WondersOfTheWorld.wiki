@@ -10,12 +10,12 @@
 **Sleep** is an artist, modeller & texturer. He is a veteran team member, and is known especially for his [Reptiles](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-type#reptiles) & [Hoofstock](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-type#ungulates-and-hoofstock).
 
 ### SpiggitySpag
-**Spig** is a modeller and texturer. He is known for his [Waterbirds](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-type#waterbirds), [Birds Of Prey](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-type#birds-of-prey) & [General Bird](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-type#birds) models.
+**Spig** is a modeller and texturer. He is known for his [Waterbirds](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-type#waterbirds), [Birds Of Prey](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-type#birds-of-prey) & [General Bird](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-type#birds) models, and is a team member of ZAWA & other addons.
 
 ### Platinum
 **Plat** is a modeller and texturer. He is known especially for his [Primates](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-type#primates) & [Hoofstock](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-type#ungulates-and-hoofstock).
 
-### Chiise_burger
+### Chilotic
 **Chi** is a modeller and texturer. He is a veteran team member and is known especially for his [Ambients](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-type#fish).
 
 ### Pumpkinedpatch
