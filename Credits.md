@@ -28,16 +28,16 @@
 # Retired team members
 
 ### Kiew
-**Kiew** was a modeller and texturer for WOTW, as-well as a Co-Owner alongside Crossy. Kiew is now an artist at Frikinzi's Fauna!
+**Kiew** was a modeller and texturer for WOTW, as-well as a Co-Owner alongside Crossy. Kiew is now an artist at [Frikinzi's Fauna](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Credits#mnesikos)!
 
 
 # Contributors
 
 ### Mnesikos
-**Mnes** is a modeller & coder. She is amazing and is a key reason the add-on released.
+**Mnes** is a modeller & coder. She is amazing and is a key reason the add-on released. Mnesikos is lead coder for the main [ZAWA Evolved](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Credits#mnesikos) mod and is known for her amazing skills with felines!
 
 ### fisk
-**fisk** is an artist and animator. He is amazing and is a key reason the add-on released. 
+**fisk** is an artist and animator. He is amazing and is a key reason the add-on released. Fisk is the main artist for the main [ZAWA Evolved](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Credits#mnesikos) mod and is known for his distinct and stunning art style.
 
 ### Shoresy
 **Shoresy** is a modeller and WOTW's sponsor.
