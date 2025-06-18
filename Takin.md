@@ -1,5 +1,8 @@
-**<p align="center">While this animal has been revealed, it hasn't been added in-game yet. Hang tight, it's coming!<p align="center">**
 
+_(image by: )_
+
+
+The **Takin** is a [large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [ungulate](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#ungulates-and-hoofstock) native to [[East Asia|List-of-animals-by-region#asia]].
 
 ## Spawning and taming
 Takin are [rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [[temperate alpine|List-of-animals-by-biome#temperate alpine]] biomes. They always spawn in groups of 2-4 animals. They have a 1:2 sex ratio.
@@ -24,3 +27,23 @@ Takin are a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) 
 
 
 ## Variants
+Takin have 4 species variants represented in WOTW: The Golden takin, Sichuan takin, Mishmi takin and Bhutan takin. All species variants can be found in the wild.
+
+<!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
+
+<table style="table-layout:fixed;">
+  <tr>
+    <th width="22%">Golden</th>
+    <th width="22%">Sichuan</th>
+    <th width="17%">Mishmi</th>
+    <th width="22%">Bhutan</th>
+    <th width="17%">Baby</th>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/9752d98e-f409-4a80-97ac-d9457d042798"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/15132dd8-d8a3-49cd-8dd0-a15bf3a786c8"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/6e78aebe-9330-477d-adf8-bfaa1774f829"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/85313243-2a16-4364-a823-3d457a02306e"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/6f7c1b2d-422b-4d65-a2a5-3d5603ce84a3"></td>
+  </tr>
+</table>
