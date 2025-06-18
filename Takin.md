@@ -2,11 +2,13 @@
 
 
 ## Spawning and taming
-Takin are [[rare|Animal-stats#rarity]] spawns in [[temperate alpine|List-of-animals-by-biome#temperate alpine]] biomes. They always spawn in groups of 2-4 animals. They have a 1:2 sex ratio.
+Takin are [rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [[temperate alpine|List-of-animals-by-biome#temperate alpine]] biomes. They always spawn in groups of 2-4 animals. They have a 1:2 sex ratio.
 
-The Takin is a [[slow|Animal-stats#speed]] speed, [[defensive|Animal-stats#temperment]] animal; will retaliate against players who attack them. They also react aggressively towards players in the vicinity of their offspring.
+The Takin is a [slow](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [defensive](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal; will retaliate against players who attack them. They also react aggressively towards players in the vicinity of their offspring.
 
-Takin can be tamed with [[herbivore kibble|Animal-stats#kibble]].
+Giant pandas can be captured and transported with [capture cages](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#capture-cage).
+
+Takin can be tamed with [Herbivore Kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Kibble).
 
 ## Care
 Takin have 16 hearts (32 points) of health, can deal 2 hearts (4 points) of damage, and drop 1 [[large meat|Items#large meat]] and 2 leather upon death. 
