@@ -66,4 +66,30 @@ There are 12 species variants of African lake cichlid, although only 8 (electric
     <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/bde44af4-e610-4acc-b71c-56110f80210b"></td>
     <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/bb3c32e1-cc92-4e9a-bac6-b5bc335b36e3"></td>
   </tr>
+
+  <tr>
+    <th width="25%">Red blotch zebra</th>
+    <th width="25%">Yellow peacock</th>
+    <th width="25%">German red peacock</th>
+    <th width="25%">Blue tiger peacock</th>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/e735969e-f431-4a74-9c77-0d7c08184d39"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/1c5846df-e29c-4c3f-9d23-fe6719cc11e8"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/bde44af4-e610-4acc-b71c-56110f80210b"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/bb3c32e1-cc92-4e9a-bac6-b5bc335b36e3"></td>
+  </tr>
+
+  <tr>
+    <th width="25%">Red blotch zebra</th>
+    <th width="25%">Yellow peacock</th>
+    <th width="25%">German red peacock</th>
+    <th width="25%">Blue tiger peacock</th>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/e735969e-f431-4a74-9c77-0d7c08184d39"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/1c5846df-e29c-4c3f-9d23-fe6719cc11e8"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/bde44af4-e610-4acc-b71c-56110f80210b"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/bb3c32e1-cc92-4e9a-bac6-b5bc335b36e3"></td>
+  </tr>
 </table>
