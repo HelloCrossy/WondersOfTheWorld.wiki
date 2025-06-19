@@ -23,7 +23,7 @@ Eating one raw oscar restores 2 hunger.
 
 ## Variants
 ## Variants
-There are 12 species variants of African lake cichlid, although only 8 (electric yellow cichlid, red zebra cichlid, demason cichlid, maingano cichlid, dogtooth cichlid, pemba flame cichlid, flameback cichlid, and duboisi cichlid) will spawn in your world. The remaining 4 (red blotch zebra cichlid, yellow peacock cichlid, german red peacock cichlid, and blue tiger peacock cichlid) are captive-bred only variants that will not spawn in the wild.
+There are 12 species variants of Oscar.
 
 <!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
 
