@@ -16,7 +16,7 @@ Oscar can be bred with [termites](https://github.com/ZAWA-Evolved/ZAWA/wiki/Term
 
 
 ## Usage
-**Oscar** is a food item obtained from Oscar when killed, and is part of several [[diets]] to feed tamed animals.
+**Raw Oscar** is a food item obtained from Oscar when killed, and is part of several [[diets]] to feed tamed animals.
 ### Food
 Eating one raw oscar restores 2 hunger.
 
