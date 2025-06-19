@@ -1,6 +1,5 @@
 _(image by: )_
 
-
 The **Caracal** is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [feline](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#felines) native to [[Africa|List-of-animals-by-region#africa]].
 
 ## Spawning and taming
