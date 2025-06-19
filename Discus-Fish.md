@@ -16,7 +16,7 @@ Discus fish can be bred with [earthworms](https://github.com/ZAWA-Evolved/ZAWA/w
 
 
 ## Usage
-**Discus fish** is a food item obtained from Discus fish when killed, and is part of several [[diets]] to feed tamed animals.
+**Raw Discus fish** is a food item obtained from Discus fish when killed, and is part of several [[diets]] to feed tamed animals.
 ### Food
 Eating one raw discus fish restores 2 hunger.
 
