@@ -5,9 +5,6 @@
 ### Buck Of All Trades
 **Buck Of All Trades** is achieved when the player successfully tames all antelope species.
 
-### Laughing Stock
-**Laughing Stock** is achieved when the player first captures a kookaburra.
-
 ### It's A Reward.
 **It's A Reward.** is achieved when the player first captures an elusive bongo.
 
@@ -18,11 +15,11 @@
 ### MY LEG!!!
 **MY LEG!!!** is achieved when the player dies to a spectacled caiman.
 
-### Look Dad, its a tiger!
-**Look Dad, its a tiger!** is achieved when the player takes damage from a margay.
+### Look Dad, its a leopard!
+**Look Dad, its a leopard!** is achieved when the player takes damage from a margay.
 
-### Loosing Battle
-**Loosing Battle** is achieved when the player takes damage from an emu.
+### Losing Battle
+**Losing Battle** is achieved when the player takes damage from an emu.
 
 # Breeding
 ### Unripe
