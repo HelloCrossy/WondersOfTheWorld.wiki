@@ -1,18 +1,47 @@
-**<p align="center">While this animal has been revealed, it hasn't been added in-game yet. Hang tight, it's coming!<p align="center">**
+_(image by: )_
+
+The **Hammerkop** is a [small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [bird](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#bird) native to [[Africa|List-of-animals-by-region#africa]].
 
 
 ## Spawning and taming
-Hammerkop are [[uncommon|Animal-stats#rarity]] spawns in [[wet savanna|List-of-animals-by-biome#wet savanna]] biomes. They  spawn in groups of 2-3. Males & females have a 1:2 spawn ratio.
+Hammerkop are an [uncommon](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [[wet savanna|List-of-animals-by-biome#wet-savanna]] biomes. They spawn in groups of 2-3. They have a sex ratio of 1:2.
 
-Hammerkop are a [[medium|Animal-stats#speed]] speed, [[neutral|Animal-stats#temperament]] animal, meaning they are aware of the player, but generally unbothered by their presence unless their young are attacked. 
+The Hammerkop is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [neutral](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal.
 
-Hammerkop can be tamed with [[piscivore kibble|Animal-stats#omnivore kibble]].
+Hammerkop are one of the least difficult animals to capture. Once found, they can be picked up and moved with ease by the player without any tranquilizing or extra items.
+
+The Hammerkop can be tamed with [piscivore kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Kibble). 
 
 ## Care
+Hammerkop have 4 hearts (8 points) of health, can deal 0.5 heart (1 points) of damage, and drop 1 [small meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Small-Meat) and 2 feathers upon death. 
 
+The Hammerkop is a [small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animal with modest food needs. They eat an [[piscivore|Diets#piscivore]] diet, consisting of fish.
+
+Hammerkop can use [[perching-block|Blocks#perching-block]], [[branch|Blocks#branch]], [[pineapple pinata|Blocks#pineapple-pinata]] and [[sprinkler|Blocks#Sprinkler]] enrichment items.
+
+The Hammerkop is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with [african lake cichlid](https://github.com/ZAWA-Evolved/ZAWA/wiki/Africa-lake-cichlid). As small-sized animals they have a [gestation period](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 40000 ticks, and lay 3-4 eggs. Their chicks will take 3 1/3 minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
 ## Exhibit building
 (note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)
 
 
 ## Variants
+Hammerkop have 3 natural variants: Starmix, Skittles and Starburst. These are in-game color variants, not real subspecies.
+
+<!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
+
+<table style="table-layout:fixed;">
+  <tr>
+    <th width="25%">Starmix</th>
+    <th width="25%">Skittles</th>
+    <th width="25%">Starburst</th>
+    <th width="25%">Baby</th>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/9752d98e-f409-4a80-97ac-d9457d042798"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/15132dd8-d8a3-49cd-8dd0-a15bf3a786c8"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/6e78aebe-9330-477d-adf8-bfaa1774f829"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/85313243-2a16-4364-a823-3d457a02306e"></td>
+ 
+  </tr>
+</table>
