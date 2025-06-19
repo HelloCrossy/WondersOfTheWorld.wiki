@@ -1,20 +1,50 @@
-**<p align="center">While this animal has been revealed, it hasn't been added in-game yet. Hang tight, it's coming!<p align="center">**
+_(image by: )_
 
+
+The **Caracal** is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [feline](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#felines) native to [[Africa|List-of-animals-by-region#africa]].
 
 ## Spawning and taming
-Caracal are [[rare|Animal-stats#rarity]] spawns in [[dry savanna|List-of-animals-by-biome#dry savanna]] biomes. They spawn individually. Males and females have a 1:2 spawn ratio.
+Caracal are an [rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [[dry savanna biomes|List-of-animals-by-biome#dry savanna]]. They spawn alone. They have a 1:2 sex ratio and are not sexually dimorphic.
 
-Caracals are a [[medium|Animal-stats#speed]] speed, [[territorial|Animal-stats#territorial]] animal and will charge at players to try and spook them away. Once out of range, Caracals will ignore players and return to their regular behavior.
+Caracal are [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [territorial](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animals and are harmless if left alone. However, players who get too close to them will become easy prey to these deadly felines.
 
-Caracals can be tamed with [[carnivore kibble|Animal-stats#kibble]].
+Keepers should be sure to bring a [tranquiliser gun](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#tranquilizer-gun) and darts to subdue these quick, territorial predators. Caracal can be captured and transported with either [capture nets](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#capture-net) or [capture cages](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#capture-cage).
 
-
+Caracal can be tamed with [carnivore kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Kibble).
 
 ## Care
+Caracal have 6 hearts (12 points) of health, can deal 1.5 heart (3 points) of damage, and drop 1 [medium meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Medium-Meat) and 1 leather upon death. 
 
+The Caracal is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animal with moderate food needs. They eat a [[small carnivore|Diets#Small-carnivore]] diet, consisting of small animal prey.
+
+Caracal can use [[scented ball|Blocks#Scented-ball]], [[sprinkler|Blocks#Sprinkler]], [[heat rock|Blocks#heat-rock]] and [[beef ice treat|Blocks#Ice-treat]] enrichment items.
+
+The Caracal is a [low](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with [medium meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Medium-Meat). As medium-sized animals they have a [gestation period](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 56000 ticks, and give birth to 1-3 kittens that will take 4 2/3 minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
 ## Exhibit building
 (note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)
 
 
 ## Variants
+Caracal have 3 natural variants: Punch, Booze and Moonshine. Tequila, a mostly white variant, is breed-only and does not spawn naturally.
+
+<!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
+
+<table style="table-layout:fixed;">
+  <tr>
+    <th width="20%">Punch</th>
+    <th width="20%">Booze</th>
+    <th width="20%">Moonshine</th>
+    <th width="20%">Tequila</th>
+    <th width="20%">Baby</th>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/7722ace2-46e9-41dc-b56e-f091d472c102"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/20699dba-afc5-4eba-8d14-8cfe4c6d802b"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/4085269c-e81f-48fb-b1a5-3c8638dbe68e"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/4ad30110-7a4a-44d4-8746-8ca1ba7001c4"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/9bcd1cc6-5a42-4958-8104-2cba69c7b007"></td>
+  </tr>
+</table>
+
+The Caracal was sponsored by CinnamonGames.
