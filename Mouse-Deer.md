@@ -26,18 +26,20 @@ The Mouse deer is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-br
 
 
 ## Variants
-The Mouse deer has 10 species variants.
+Mouse deer have 10 species variants represented in WOTW: The Water chevrotain, Indian-spotted mouse deer, Sri Lankan mouse deer, Yellow-striped mouse deer, Javan mouse deer, Lesser mouse deer, Greater mouse deer, Philippine mouse deer, Vietnam mouse deer and Williamson's mouse deer. All species variants can be found in the wild.
 
+
+Water, Indian Spotted, Sri Lankan, Yellow Striped, Javan, Lesser, Greater, Philippine, Vietnam, Williamson's
 
 <!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
 
 <table style="table-layout:fixed;">
   <tr>
-    <th width="20%">Chocolate Chip Cookie</th>
-    <th width="20%">Macaron</th>
-    <th width="20%">Shortbread</th>
-    <th width="20%">Jaffa Cake</th>
-    <th width="20%">Sugar Cookie</th>
+    <th width="20%">Water</th>
+    <th width="20%">Indian-spotted</th>
+    <th width="20%">Sri Lankan</th>
+    <th width="20%">Yellow-striped</th>
+    <th width="20%">Javan</th>
   </tr>
   <tr>
     <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/7722ace2-46e9-41dc-b56e-f091d472c102"></td>
@@ -48,11 +50,11 @@ The Mouse deer has 10 species variants.
   </tr>
 
   <tr>
-    <th width="20%">Albino</th>
-    <th width="20%">Melanistic</th>
-    <th width="20%">Baby</th>
-    <th width="20%">Baby</th>
-   <th width="20%">Baby</th>
+    <th width="20%">Lesser</th>
+    <th width="20%">Greater</th>
+    <th width="20%">Philippine</th>
+    <th width="20%">Vietnam</th>
+   <th width="20%">Williamson's</th>
   </tr>
   <tr>
     <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/1597d14a-7b90-4d93-83dc-2b5ffa1ac455"></td>
