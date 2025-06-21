@@ -28,9 +28,6 @@ The Mouse deer is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-br
 ## Variants
 Mouse deer have 10 species variants represented in WOTW: The Water chevrotain, Indian-spotted mouse deer, Sri Lankan mouse deer, Yellow-striped mouse deer, Javan mouse deer, Lesser mouse deer, Greater mouse deer, Philippine mouse deer, Vietnam mouse deer and Williamson's mouse deer. All species variants can be found in the wild.
 
-
-Water, Indian Spotted, Sri Lankan, Yellow Striped, Javan, Lesser, Greater, Philippine, Vietnam, Williamson's
-
 <!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
 
 <table style="table-layout:fixed;">
