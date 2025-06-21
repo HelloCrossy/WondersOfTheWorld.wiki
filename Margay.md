@@ -19,7 +19,7 @@ The Margay is a [small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#s
 
 Margay can use [[scented ball|Blocks#Scented-ball]], [[scratching post|Blocks#scratching-post]], [[ball-pit|Blocks#ball-pit]] and [[beef ice treat|Blocks#Ice-treat]] enrichment items.
 
-The Margay is a [low](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with [small meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Small-Meat). As medium-sized animals they have a [gestation period](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 40000 ticks, and give birth to 1-2 kittens that will take 3 1/3 minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
+The Margay is a [low](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with [small meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Small-Meat). As small-sized animals they have a [gestation period](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 40000 ticks, and give birth to 1-2 kittens that will take 3 1/3 minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
 ## Exhibit building
 (note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)
