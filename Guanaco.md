@@ -26,20 +26,22 @@ Guanaco are a [high](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) 
 
 
 ## Variants
-Guanaco have 3 natural variants:. All variants spawn naturally.
+Guanaco have 4 natural variants: Cacsilensis, Voglii, Huanacus and Guanicoe. All variants spawn naturally.
 
 <!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
 
 <table style="table-layout:fixed;">
   <tr>
-    <th width="25%">Golden</th>
-    <th width="25%">Sichuan</th>
-    <th width="25%">Mishmi</th>
-    <th width="25%">Baby</th>
+    <th width="20%">Cacsilensis</th>
+    <th width="20%">Voglii</th>
+    <th width="20%">Huanacus</th>
+    <th width="20%">Guanicoe</th>
+    <th width="20%">Baby</th>
   </tr>
   <tr>
     <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/9752d98e-f409-4a80-97ac-d9457d042798"></td>
     <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/15132dd8-d8a3-49cd-8dd0-a15bf3a786c8"></td>
+<td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/15132dd8-d8a3-49cd-8dd0-a15bf3a786c8"></td>
     <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/15132dd8-d8a3-49cd-8dd0-a15bf3a786c8"></td>
     <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/6f7c1b2d-422b-4d65-a2a5-3d5603ce84a3"></td>
   </tr>
