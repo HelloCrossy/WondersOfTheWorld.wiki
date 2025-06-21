@@ -4,7 +4,7 @@ _(image by: )_
 The **Western lowland bongo** is a [large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [ungulate](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#ungulates-and-hoofstock) native to [[Africa|List-of-animals-by-region#africa]].
 
 ## Spawning and taming
-Bongo are [super rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [[deep rainforest|List-of-animals-by-biome#deep rainforest]] biomes. They always spawn in groups of 1-2 animals. They have a 1:3 sex ratio.
+Bongo are [super rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [[deep rainforest|List-of-animals-by-biome#deep rainforest]] biomes. They always spawn in groups of 1-2 animals. They have a 1:3 sex ratio and are sexually dimorphic.
 
 The Bongo is a [fast](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [defensive](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal; will retaliate against players who attack them. They also react aggressively towards players in the vicinity of their offspring.
 
