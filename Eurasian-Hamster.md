@@ -26,17 +26,17 @@ The Eurasian hamster is a [high](https://github.com/ZAWA-Evolved/ZAWA/wiki/Anima
 
 
 ## Variants
-Eurasian hamster have 1 natural variant:. are breed-only and does not spawn naturally.
+Eurasian hamster has 1 natural variant: Soil, Sand, Podzol, Hay, Beech, Aspen, Coco and Paper variants, are breed-only and do not spawn naturally.
 
 <!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
 
 <table style="table-layout:fixed;">
   <tr>
-    <th width="20%">Chocolate Chip Cookie</th>
-    <th width="20%">Macaron</th>
-    <th width="20%">Shortbread</th>
-    <th width="20%">Jaffa Cake</th>
-    <th width="20%">Sugar Cookie</th>
+    <th width="20%">Soil</th>
+    <th width="20%">Sand</th>
+    <th width="20%">Podzol</th>
+    <th width="20%">Hay</th>
+    <th width="20%">Beech</th>
   </tr>
   <tr>
     <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/7722ace2-46e9-41dc-b56e-f091d472c102"></td>
@@ -47,9 +47,9 @@ Eurasian hamster have 1 natural variant:. are breed-only and does not spawn natu
   </tr>
 
   <tr>
-    <th width="20%">Albino</th>
-    <th width="20%">Melanistic</th>
-    <th width="20%">Baby</th>
+    <th width="20%">Aspen</th>
+    <th width="20%">Coco</th>
+    <th width="20%">Paper</th>
     <th width="20%">Baby</th>
   </tr>
   <tr>
