@@ -1,28 +1,62 @@
 _(image by: )_
 
 
-The **Mouse Deer** is a [small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [ungulate](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#ungulates-and-hoofstock) native to [[Southeast Asia|List-of-animals-by-region#asia]].
+The **Eurasian hamster** is a [tiny](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [rodent](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#rodent) native to [[Eurasia|List-of-animals-by-region#europe]].
 
 ## Spawning and taming
-Mouse deer are a [super rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity)v spawn in [[wet forest|List-of-animals-by-biome#wet forest]] biomes. They spawn individually or in pairs. Male and females have a gender ratio of 1:2, and are not sexually dimorphic.
+Eurasian hamster are a [common](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [dry grassland|List-of-animals-by-biome#dry-grassland]] biomes. They spawn in groups of 2-4. Male and females are equally likely to spawn, and are not sexually dimorphic.
 
-The mouse deer is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [timid](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal.
+The Eurasian hamster is a [fast](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [timid](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal.
 
-Mouse deer are one of the least difficult animals to capture. Once found, they can be picked up and moved with ease by the player without any tranquilizing or extra items.
+Eurasian hamster are one of the least difficult animals to capture. Once found, they can be picked up and moved with ease by the player without any tranquilizing or extra items.
 
-The Mouse deer can be tamed with [herbivore kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Kibble). 
+The Eurasian hamster can be tamed with [omnivore kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Kibble). 
 
 ## Care
-Mouse deer have 4 hearts (10 points) of health, can deal 0.5 heart (1 points) of damage, and drop 1 [small meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Small-Meat) upon death. 
+Eurasian hamster have 3 hearts (6 points) of health, can deal 0.5 heart (1 points) of damage, and drop 1 [small meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Small-Meat) upon death. 
 
-The Mouse deer is a [small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animal with modest food needs. They eat a [[herbivore|Diets#herbivore]] diet, consisting of diverse fruit, vegetables and roughage.
+The Eurasian hamster is a [tiny](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animal with pint-sized food needs. With the exception of animal byproducts and some toxic fruits, omnivorous animals can eat almost every food in the game, including cooked meat and prepared foods.
 
-Mouse deer can use [[salt lick|Blocks#Salt-lick]] and [[apple ice treat|Blocks#Ice-treat]] enrichment items.
+Eurasian hamster can use [[ball pit|Blocks#ball-pit]], [[heat rock|Blocks#heat-rock]] and [[apple ice treat|Blocks#Ice-treat]] enrichment items.
 
-The Mouse deer is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with [legumes](https://github.com/ZAWA-Evolved/ZAWA/wiki/Plants#legume). As medium-sized animals they have a [gestation period](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 40000 ticks, and give birth to 1 calf that will take 3 1/3 minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
+The Eurasian hamster is a [high](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with **wheat seeds**. As tiny-sized animals they have a [gestation period](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 24000 ticks, and give birth to 3-5 babies that will take 2 minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
 ## Exhibit building
 (note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)
 
 
 ## Variants
+Eurasian hamster have 1 natural variant:. are breed-only and does not spawn naturally.
+
+
+<!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
+
+<table style="table-layout:fixed;">
+  <tr>
+    <th width="20%">Chocolate Chip Cookie</th>
+    <th width="20%">Macaron</th>
+    <th width="20%">Shortbread</th>
+    <th width="20%">Jaffa Cake</th>
+    <th width="20%">Sugar Cookie</th>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/7722ace2-46e9-41dc-b56e-f091d472c102"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/20699dba-afc5-4eba-8d14-8cfe4c6d802b"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/4085269c-e81f-48fb-b1a5-3c8638dbe68e"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/4ad30110-7a4a-44d4-8746-8ca1ba7001c4"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/9bcd1cc6-5a42-4958-8104-2cba69c7b007"></td>
+  </tr>
+
+  <tr>
+    <th width="20%">Albino</th>
+    <th width="20%">Melanistic</th>
+    <th width="20%">Baby</th>
+    <th width="20%">Baby</th>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/1597d14a-7b90-4d93-83dc-2b5ffa1ac455"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/270412d7-a852-4fca-a7e2-5a3ed3003d79"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/719fd5d5-9e5a-4bb7-bf82-4b4d5c84f501"></td>
+ <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/719fd5d5-9e5a-4bb7-bf82-4b4d5c84f501"></td>
+  </tr>
+</table>
