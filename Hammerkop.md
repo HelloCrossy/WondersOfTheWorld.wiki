@@ -45,3 +45,5 @@ Hammerkop have 3 natural variants: Starmix, Skittles and Starburst. These are in
  
   </tr>
 </table>
+
+The Hammerkop was sponsored by Gizmo.
