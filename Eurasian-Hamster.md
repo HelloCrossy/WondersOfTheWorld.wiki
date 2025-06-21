@@ -28,7 +28,6 @@ The Eurasian hamster is a [high](https://github.com/ZAWA-Evolved/ZAWA/wiki/Anima
 ## Variants
 Eurasian hamster have 1 natural variant:. are breed-only and does not spawn naturally.
 
-
 <!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
 
 <table style="table-layout:fixed;">
