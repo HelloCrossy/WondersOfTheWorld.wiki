@@ -1,21 +1,46 @@
-**<p align="center">While this animal has been revealed, it hasn't been added in-game yet. Hang tight, it's coming!<p align="center">**
+_(image by: )_
 
+
+The **Sloth bear** is a [large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [bear](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#bear) native to [[East Asia|List-of-animals-by-region#asia]].
 
 ## Spawning and taming
-Sloth Bear are [[super rare|Animal-stats#rarity]] spawns in [[dry forest|List-of-animals-by-biome#ry forest]] biomes. They always spawn individually. Males & females have an equal chance of spawning.
+Sloth bear are [super rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [[dry forest|List-of-animals-by-biome#dry forest]] biomes. They always spawn individually. They have a 1:2 sex ratio.
 
-The Sloth Bear is a [[slow|Animal-stats#speed]] speed, [[agressive|Animal-stats#temperment]] animal; will retaliate against players who get too close. They also react aggressively towards players in the vicinity of their offspring.
+The Sloth bear is a [slow](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [aggressive](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animals and will attempt to prey on the player. They pursue prey until it is dead, and will actively chase a player until they can no longer reach them.
 
-Keepers should be sure to bring a [[tranquilizer gun|Animal-capture#tranquilizer-gun]] and darts to subdue these quick, aggressive predators. Sloth bears can be captured and transported with either [[capture nets|Animal-capture#capture-net]] or [[capture cages|Animal-capture#capture-cage]]. 
+Keepers should be sure to bring a [[tranquilizer gun|Animal-capture#tranquilizer-gun]] and darts to subdue these large, aggressive predators. Sloth bear can be captured and transported with [[capture cages|Animal-capture#capture-cage]]. 
 
-Sloth Bears can be tamed with [[carnivore kibble|Animal-stats#kibble]].
-
+The Sloth bear can be tamed with [omnivore kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Kibble).
 
 ## Care
+Sloth bear have 10 hearts (20 points) of health, can deal 3.5 hearts (7 points) of damage, and drop 1 [large meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Large-Meat) and 2 leather upon death. 
 
+The Sloth bear is a [large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animal with a sizable hunger bar. They eat a [[omnivore|Diets#carnivore]] diet, consisting of fresh large animal prey.
+
+Sloth bear can use [[boomer ball|Blocks#boomer-ball]], [[puzzle feeder|Blocks#puzzle-feeder]], [[salt lick|Blocks#Salt-lick]], [[sprinkler|Blocks#Sprinkler]], and [[beef ice treat|Blocks#Ice-treat]] enrichment items.
+
+The Sloth bear is a [low](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with [termites](https://github.com/ZAWA-Evolved/ZAWA/wiki/Termites). As large-sized animals they have a [gestation period](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 72000 ticks, and give birth to 1-2 cubs that will take 6 minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
 ## Exhibit building
 (note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)
 
 
 ## Variants
+Sloth bear have 2 natural variants:. and one breed only.
+
+<!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
+
+<table style="table-layout:fixed;">
+  <tr>
+    <th width="20%">Chocolate Chip Cookie</th>
+    <th width="20%">Macaron</th>
+    <th width="20%">Shortbread</th>
+    <th width="20%">Jaffa Cake</th>>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/7722ace2-46e9-41dc-b56e-f091d472c102"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/20699dba-afc5-4eba-8d14-8cfe4c6d802b"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/4085269c-e81f-48fb-b1a5-3c8638dbe68e"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/4ad30110-7a4a-44d4-8746-8ca1ba7001c4"></td>
+  </tr>
+</table>
