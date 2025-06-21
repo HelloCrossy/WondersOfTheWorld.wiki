@@ -4,7 +4,7 @@ _(image by: )_
 The **Mouse Deer** is a [small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [ungulate](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#ungulates-and-hoofstock) native to [[Southeast Asia|List-of-animals-by-region#asia]].
 
 ## Spawning and taming
-Mouse deer are a [super rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity)v spawn in [[wet forest|List-of-animals-by-biome#wet forest]] biomes. They spawn individually or in pairs. Male and females have a gender ratio of 1:2, and are not sexually dimorphic.
+Mouse deer are a [super rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [[wet forest|List-of-animals-by-biome#wet forest]] biomes. They spawn individually or in pairs. Male and females have a gender ratio of 1:2, and are not sexually dimorphic.
 
 The mouse deer is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [timid](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal.
 
@@ -26,3 +26,39 @@ The Mouse deer is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-br
 
 
 ## Variants
+The Mouse deer has 10 species variants.
+
+
+<!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
+
+<table style="table-layout:fixed;">
+  <tr>
+    <th width="20%">Chocolate Chip Cookie</th>
+    <th width="20%">Macaron</th>
+    <th width="20%">Shortbread</th>
+    <th width="20%">Jaffa Cake</th>
+    <th width="20%">Sugar Cookie</th>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/7722ace2-46e9-41dc-b56e-f091d472c102"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/20699dba-afc5-4eba-8d14-8cfe4c6d802b"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/4085269c-e81f-48fb-b1a5-3c8638dbe68e"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/4ad30110-7a4a-44d4-8746-8ca1ba7001c4"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/9bcd1cc6-5a42-4958-8104-2cba69c7b007"></td>
+  </tr>
+
+  <tr>
+    <th width="20%">Albino</th>
+    <th width="20%">Melanistic</th>
+    <th width="20%">Baby</th>
+    <th width="20%">Baby</th>
+   <th width="20%">Baby</th>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/1597d14a-7b90-4d93-83dc-2b5ffa1ac455"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/270412d7-a852-4fca-a7e2-5a3ed3003d79"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/719fd5d5-9e5a-4bb7-bf82-4b4d5c84f501"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/719fd5d5-9e5a-4bb7-bf82-4b4d5c84f501"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/719fd5d5-9e5a-4bb7-bf82-4b4d5c84f501"></td>
+  </tr>
+</table>
