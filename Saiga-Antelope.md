@@ -4,7 +4,7 @@ _(image by: )_
 The **Saiga antelope** is a [large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [ungulate](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#ungulates-and-hoofstock) native to [[East Asia|List-of-animals-by-region#asia]].
 
 ## Spawning and taming
-Saiga antelope are [rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [[temperate alpine|List-of-animals-by-biome#temperate alpine]] & [[cold grasslands|List-of-animals-by-biome#cold grasslands]] biomes. They always spawn in groups of 2-4 animals. They have a 1:3 sex ratio.
+Saiga antelope are [rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [[temperate alpine|List-of-animals-by-biome#temperate alpine]] & [[cold grasslands|List-of-animals-by-biome#cold grasslands]] biomes. They always spawn in groups of 2-4 animals. They have a 1:3 sex ratio and are sexually dimorphic.
 
 The Saiga antelope is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [neutral](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal; they are aware of the player, but generally unbothered by their presence unless their offspring are attacked.
 
