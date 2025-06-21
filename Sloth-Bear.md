@@ -35,7 +35,7 @@ Sloth bear have 2 natural variants:. and one breed only.
     <th width="20%">Chocolate Chip Cookie</th>
     <th width="20%">Macaron</th>
     <th width="20%">Shortbread</th>
-    <th width="20%">Jaffa Cake</th>>
+    <th width="20%">Jaffa Cake</th>
   </tr>
   <tr>
     <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/7722ace2-46e9-41dc-b56e-f091d472c102"></td>
