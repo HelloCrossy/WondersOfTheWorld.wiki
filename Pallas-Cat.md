@@ -47,4 +47,4 @@ Pallas Cat have 3 natural variants: Gandalf, Radagast and Saruman. Alatar, a mos
   </tr>
 </table>
 
-The Pallas Cat was sponsored by ThePidgeyPerson.
+_The Pallas Cat was sponsored by ThePidgeyPerson._
