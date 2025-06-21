@@ -4,7 +4,7 @@ _(image by: )_
 The **Emu** is a [large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [ratite](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#ratites) native to [[Australia|List-of-animals-by-region#australia]].
 
 ## Spawning and taming
-Emu are an [uncommon](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [[dry savanna biomes|List-of-animals-by-biome#dry savanna]] & [[wet savanna biomes|List-of-animals-by-biome#wet savanna]]. They spawn in groups of 3-5 and males & females are equally as likely to spawn.
+Emu are an [uncommon](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [[dry savanna biomes|List-of-animals-by-biome#dry savanna]] & [[wet savanna biomes|List-of-animals-by-biome#wet savanna]]. They spawn in groups of 3-5.Males & females are equally as likely to spawn and are not sexually dimorphic.
 
 Emu are [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [territorial](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animals and are harmless if left alone. However, players who get too close to them will become easy prey to these deadly felines.
 
@@ -15,7 +15,7 @@ The Emu can be tamed with [omnivore kibble](https://github.com/ZAWA-Evolved/ZAWA
 ## Care
 Emu have 14 hearts (28 points) of health, can deal 2.5 hearts (5 points) of damage, and drop 1 [large meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Large-Meat) and 2 feathers upon death. 
 
-The Emu is a [large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animal with a sizable hunger bar. They eat an [[omnivore|Diets#omnivore]] diet. With the exception of animal byproducts and some toxic fruits, omnivorous animals can eat almost every food in the game, including cooked meat and prepared foods.
+The Emu is a [large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animal with a sizeable hunger bar. They eat an [[omnivore|Diets#omnivore]] diet. With the exception of animal byproducts and some toxic fruits, omnivorous animals can eat almost every food in the game, including cooked meat and prepared foods.
 
 Emu can use [[boomer ball|Blocks#boomer-ball]], [[sprinkler|Blocks#Sprinkler]], and [[apple ice treat|Blocks#Ice-treat]] enrichment items.
 
