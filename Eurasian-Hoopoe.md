@@ -5,7 +5,7 @@ The **Eurasian hoopoe** is a [small](https://github.com/ZAWA-Evolved/ZAWA/wiki/A
 
 
 ## Spawning and taming
-Eurasian Hoopoe are a [common](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [[dry grassland|List-of-animals-by-biome#dry grassland]] & [[wet rainforest|List-of-animals-by-biome#wet rainforest]] biomes. They spawn in groups of 3-5. Male and females are equally as likely to spawn.
+Eurasian Hoopoe are a [common](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [[dry grassland|List-of-animals-by-biome#dry grassland]] & [[wet rainforest|List-of-animals-by-biome#wet rainforest]] biomes. They spawn in groups of 3-5. Male and females are equally as likely to spawn and are not sexually dimorphic.
 
 The eurasian hoopoe is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [timid](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal.
 
