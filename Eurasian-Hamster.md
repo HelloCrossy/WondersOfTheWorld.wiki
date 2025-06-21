@@ -59,3 +59,5 @@ Eurasian hamster have 1 natural variant:. are breed-only and does not spawn natu
  <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/719fd5d5-9e5a-4bb7-bf82-4b4d5c84f501"></td>
   </tr>
 </table>
+
+The Eurasian Hamster was sponsored by ThePidgeyPerson.
