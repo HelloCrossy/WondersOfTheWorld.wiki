@@ -8,7 +8,7 @@ Sloth bear are [super rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-sta
 
 The Sloth bear is a [slow](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [aggressive](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animals and will attempt to prey on the player. They pursue prey until it is dead, and will actively chase a player until they can no longer reach them.
 
-Keepers should be sure to bring a [[tranquilizer gun|Animal-capture#tranquilizer-gun]] and darts to subdue these large, aggressive predators. Sloth bear can be captured and transported with [[capture cages|Animal-capture#capture-cage]]. 
+Keepers should be sure to bring a [tranquiliser gun](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#tranquilizer-gun) and darts to subdue these large, aggressive predators. Sloth bear can be captured and transported with [[capture cages](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#capture-cage). 
 
 The Sloth bear can be tamed with [omnivore kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Kibble).
 
