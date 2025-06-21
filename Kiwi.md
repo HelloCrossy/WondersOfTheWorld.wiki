@@ -3,44 +3,54 @@ _(image by: )_
 The **Kiwi** is a [small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [bird](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#bird) native to [[Australia|List-of-animals-by-region#australia]].
 
 ## Spawning and taming
-Eurasian Hoopoe are a [common](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [[dry grassland|List-of-animals-by-biome#dry grassland]] & [[wet rainforest|List-of-animals-by-biome#wet rainforest]] biomes. They spawn in groups of 3-5. Male and females are equally as likely to spawn and are not sexually dimorphic.
+Kiwi are a [super rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [[temperate forest|List-of-animals-by-biome#temperate-forest]] (all) & [[wet forest|List-of-animals-by-biome#wet-forest]] (northern brown, greater spotted, southern brown) biomes. They spawn individually. Male and females are equally as likely to spawn and are not sexually dimorphic.
 
-The eurasian hoopoe is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [timid](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal.
+The Kiwi is a [fast](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [timid](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal.
 
-Eurasian hoopoe are one of the least difficult animals to capture. Once found, they can be picked up and moved with ease by the player without any tranquilizing or extra items.
+Kiwi are one of the least difficult animals to capture. Once found, they can be picked up and moved with ease by the player without any tranquilizing or extra items.
 
-The Eurasian hoopoe can be tamed with [omnivore kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Kibble). 
+The Kiwi can be tamed with [insectivore kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Kibble). 
 
 ## Care
-Eurasian hoopoe have 3 hearts (6 points) of health, can deal 0.5 heart (1 points) of damage, and drop 1 [small meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Small-Meat) and 2 feathers upon death. 
+Kiwi have 4 hearts (8 points) of health, can deal 0.5 heart (1 points) of damage, and drop 1 [small meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Small-Meat) and 1 feather upon death. 
 
-The Eurasian hoopoe is a [small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animal with modest food needs. They eat an [[insectivore|Diets#insectivore]] diet, consisting of insects.
+The Kiwi is a [small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animal with modest food needs. They eat an [[insectivore|Diets#insectivore]] diet, consisting of insects.
 
-Eurasian hoopoe can use [[perching-block|Blocks#perching-block]], [[branch|Blocks#branch]], [[pineapple pinata|Blocks#pineapple-pinata]] and [[sprinkler|Blocks#Sprinkler]] enrichment items.
+Kiwi can use [[puzzle feeder|Blocks#puzzle-feeder]] and [[sprinkler|Blocks#Sprinkler]] enrichment items.
 
-The Eurasian hoopoe is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with [earthworms](https://github.com/ZAWA-Evolved/ZAWA/wiki/Earthworms). As small-sized animals they have a [gestation period](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 40000 ticks, and lay 1-4 eggs. Their chicks will take 3 1/3 minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
+The Kiwi is a [low](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with [mealworms](https://github.com/ZAWA-Evolved/ZAWA/wiki/mealworms). As small-sized animals they have a [gestation period](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 40000 ticks, and lay 1 egg. Their chicks will take 3 1/3 minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
 ## Exhibit building
 (note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)
 
 
 ## Variants
-Eurasian hoopoe have 3 natural variants: Starmix, Skittles and Starburst. These are in-game color variants, not real subspecies.
+Kiwi have 5 species variants represented in WOTW: The southern brown kiwi, northern brown kiwi, oktario kiwi, greater spotted kiwi and lesser spotted kiwi. All species variants can be found in the wild. Manukura, a mostly white variant, is breed-only and does not spawn naturally.
 
 <!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
 
 <table style="table-layout:fixed;">
   <tr>
-    <th width="25%">Starmix</th>
-    <th width="25%">Skittles</th>
-    <th width="25%">Starburst</th>
-    <th width="25%">Baby</th>
+    <th width="20%">Southern Brown</th>
+    <th width="20%">Northern Brown</th>
+    <th width="20%">Oktario</th>
+    <th width="20%">Greater Spotted</th>
   </tr>
   <tr>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/9752d98e-f409-4a80-97ac-d9457d042798"></td>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/15132dd8-d8a3-49cd-8dd0-a15bf3a786c8"></td>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/6e78aebe-9330-477d-adf8-bfaa1774f829"></td>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/85313243-2a16-4364-a823-3d457a02306e"></td>
- 
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/20699dba-afc5-4eba-8d14-8cfe4c6d802b"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/4085269c-e81f-48fb-b1a5-3c8638dbe68e"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/4ad30110-7a4a-44d4-8746-8ca1ba7001c4"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/9bcd1cc6-5a42-4958-8104-2cba69c7b007"></td>
   </tr>
-</table>v
+
+  <tr>
+    <th width="20%">Lesser Spotted</th>
+    <th width="20%">Manukura</th>
+    <th width="20%">Baby</th>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/270412d7-a852-4fca-a7e2-5a3ed3003d79"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/719fd5d5-9e5a-4bb7-bf82-4b4d5c84f501"></td>
+ <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/719fd5d5-9e5a-4bb7-bf82-4b4d5c84f501"></td>
+  </tr>
+</table>
