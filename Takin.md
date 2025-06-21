@@ -4,7 +4,7 @@ _(image by: )_
 The **Takin** is a [large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [ungulate](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#ungulates-and-hoofstock) native to [[East Asia|List-of-animals-by-region#asia]].
 
 ## Spawning and taming
-Takin are [rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [[temperate alpine|List-of-animals-by-biome#temperate alpine]] biomes. They always spawn in groups of 2-4 animals. They have a 1:2 sex ratio.
+Takin are [rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [[temperate alpine|List-of-animals-by-biome#temperate alpine]] biomes. They always spawn in groups of 2-4 animals. They have a 1:2 sex ratio and are not sexually dimorphic.
 
 The Takin is a [slow](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [defensive](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal; will retaliate against players who attack them. They also react aggressively towards players in the vicinity of their offspring.
 
@@ -15,7 +15,7 @@ The Takin can be tamed with [herbivore kibble](https://github.com/ZAWA-Evolved/Z
 ## Care
 Takin have 16 hearts (32 points) of health, can deal 2 hearts (4 points) of damage, and drop 1 [large meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Large-Meat) and 2 leather upon death. 
 
-Takin are [large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with a sizable hunger bar. They eat a [[herbivore|Diets#Herbivore]] diet, consisting of diverse fruit, vegetables and roughage.
+Takin are [large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with a sizeable hunger bar. They eat a [[herbivore|Diets#Herbivore]] diet, consisting of diverse fruit, vegetables and roughage.
 
 Takin can use [[scratching post|Blocks#Scratching-post]], [[salt lick|Blocks#Salt-lick]], and [[apple ice treat|Blocks#Ice-treat]] enrichment items.
 
