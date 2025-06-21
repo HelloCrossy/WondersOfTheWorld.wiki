@@ -26,7 +26,7 @@ The Pallas cat is a [low](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breed
 
 
 ## Variants
-Pallas Cat have 4 natural variants: Papaya, Mango, Pineapple and Lychee. Kiwi, a mostly white variant and Nectarine, a spotless variant, are breed-only and do not spawn naturally.
+Pallas Cat have 3 natural variants: Papaya, Mango, Pineapple and Lychee. Kiwi, a mostly black variant is breed-only and does not spawn naturally.
 
 <!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
 
@@ -47,13 +47,5 @@ Pallas Cat have 4 natural variants: Papaya, Mango, Pineapple and Lychee. Kiwi, a
 
   </tr>
 
-  <tr>
-    <th width="15%">Nectarine</th>
-    <th width="10%">Baby</th>
-  </tr>
-  <tr>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/1597d14a-7b90-4d93-83dc-2b5ffa1ac455"></td>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/270412d7-a852-4fca-a7e2-5a3ed3003d79"></td>
  
-  </tr>
 </table>
