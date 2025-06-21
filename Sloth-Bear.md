@@ -26,16 +26,16 @@ The Sloth bear is a [low](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breed
 
 
 ## Variants
-Sloth bear have 2 natural variants:. and one breed only.
+Sloth bear have 2 natural variants: Baloo and Paddington. Pooh, a mostly white variant, is breed-only and does not spawn naturally.
 
 <!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
 
 <table style="table-layout:fixed;">
   <tr>
-    <th width="20%">Chocolate Chip Cookie</th>
-    <th width="20%">Macaron</th>
-    <th width="20%">Shortbread</th>
-    <th width="20%">Jaffa Cake</th>
+    <th width="20%">Baloo</th>
+    <th width="20%">Paddington</th>
+    <th width="20%">Pooh</th>
+    <th width="20%">Baby</th>
   </tr>
   <tr>
     <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/7722ace2-46e9-41dc-b56e-f091d472c102"></td>
