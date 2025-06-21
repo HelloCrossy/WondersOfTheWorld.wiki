@@ -60,4 +60,4 @@ Eurasian hamster has 1 natural variant: Soil, Sand, Podzol, Hay, Beech, Aspen, C
   </tr>
 </table>
 
-The Eurasian Hamster was sponsored by ThePidgeyPerson.
+_The Eurasian Hamster was sponsored by ThePidgeyPerson._
