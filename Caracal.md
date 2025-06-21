@@ -46,4 +46,4 @@ Caracal have 3 natural variants: Punch, Booze and Moonshine. Tequila, a mostly w
   </tr>
 </table>
 
-The Caracal was sponsored by CinnamonGames.
+_The Caracal was sponsored by CinnamonGames._
