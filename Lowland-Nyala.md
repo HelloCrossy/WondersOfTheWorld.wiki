@@ -4,7 +4,7 @@ _(image by: )_
 The **Lowland nyala** is a [large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [ungulate](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#ungulates-and-hoofstock) native to [[Africa|List-of-animals-by-region#africa]].
 
 ## Spawning and taming
-Nyala are [uncommon](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [[wet savanna|List-of-animals-by-biome#wet savanna]] biomes. They always spawn in groups of 4-5 animals. They have a 1:4 sex ratio.
+Nyala are [uncommon](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [[wet savanna|List-of-animals-by-biome#wet savanna]] biomes. They always spawn in groups of 4-5 animals. They have a 1:4 sex ratio and are sexually dimorphic.
 
 The Nyala is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [defensive](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal; will retaliate against players who attack them. They also react aggressively towards players in the vicinity of their offspring.
 
@@ -15,7 +15,7 @@ The Nyala can be tamed with [herbivore kibble](https://github.com/ZAWA-Evolved/Z
 ## Care
 Nyala have 16 hearts (32 points) of health, can deal 2.5 hearts (5 points) of damage, and drop 2 [large meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Large-Meat) and 2 leather upon death. 
 
-The Nyala is a [large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animal with a sizable hunger bar. They eat a [[herbivore|Diets#Herbivore]] diet, consisting of diverse fruit, vegetables and roughage.
+The Nyala is a [large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animal with a sizeable hunger bar. They eat a [[herbivore|Diets#Herbivore]] diet, consisting of diverse fruit, vegetables and roughage.
 
 Nyala can use [[scratching post|Blocks#Scratching-post]], [[salt lick|Blocks#Salt-lick]], [[sprinkler|Blocks#Sprinkler]], and [[apple ice treat|Blocks#Ice-treat]] enrichment items.
 
