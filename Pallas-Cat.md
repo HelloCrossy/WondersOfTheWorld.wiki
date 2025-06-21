@@ -44,8 +44,7 @@ Pallas Cat have 3 natural variants: Papaya, Mango, Pineapple and Lychee. Kiwi, a
     <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/871bfa25-d874-4a07-abc4-2e9f8fd7b5bf"></td>
     <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/647b57fc-3685-4414-acd3-150961d36147"></td>
     <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/f92685c3-720c-49ca-a5f7-0374d82c93ce"></td>
-
   </tr>
-
- 
 </table>
+
+The Pallas Cat was sponsored by ThePidgeyPerson.
