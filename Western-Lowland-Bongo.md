@@ -15,7 +15,7 @@ The Bongo can be tamed with [herbivore kibble](https://github.com/ZAWA-Evolved/Z
 ## Care
 Bongo have 16 hearts (32 points) of health, can deal 2 hearts (4 points) of damage, and drop 1 [large meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Large-Meat) and 1 leather upon death. 
 
-The Bongo is a [large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animal with a sizable hunger bar. They eat a [[herbivore|Diets#Herbivore]] diet, consisting of diverse fruit, vegetables and roughage.
+The Bongo is a [large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animal with a sizeable hunger bar. They eat a [[herbivore|Diets#Herbivore]] diet, consisting of diverse fruit, vegetables and roughage.
 
 Bongo can use can use [[scratching post|Blocks#Scratching-post]], [[salt lick|Blocks#Salt-lick]], [[sprinkler|Blocks#Sprinkler]], and [[apple ice treat|Blocks#Ice-treat]] enrichment items.
 
