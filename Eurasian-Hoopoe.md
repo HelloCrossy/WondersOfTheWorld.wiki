@@ -11,7 +11,7 @@ The eurasian hoopoe is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Anim
 
 Eurasian hoopoe are one of the least difficult animals to capture. Once found, they can be picked up and moved with ease by the player without any tranquilizing or extra items.
 
-The Eurasian hoopoe can be tamed with [omnivore kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Kibble). 
+The Eurasian hoopoe can be tamed with [insectivore kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Kibble). 
 
 ## Care
 Eurasian hoopoe have 3 hearts (6 points) of health, can deal 0.5 heart (1 points) of damage, and drop 1 [small meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Small-Meat) and 2 feathers upon death. 
