@@ -26,17 +26,17 @@ The Pallas cat is a [low](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breed
 
 
 ## Variants
-Pallas Cat have 3 natural variants: Papaya, Mango, Pineapple and Lychee. Kiwi, a mostly black variant is breed-only and does not spawn naturally.
+Pallas Cat have 3 natural variants: Gandalf, Radagast and Saruman. Alatar, a mostly black variant is breed-only and does not spawn naturally.
 
 <!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
 
 <table style="table-layout:fixed;">
   <tr>
-    <th width="15%">Papaya</th>
-    <th width="15%">Mango</th>
-    <th width="15%">Pineapple</th>
-    <th width="15%">Lychee</th>
-    <th width="15%">Kiwi</th>
+    <th width="15%">Gandalf</th>
+    <th width="15%">Radagast</th>
+    <th width="15%">Saruman</th>
+    <th width="15%">Alatar</th>
+    <th width="15%">Baby</th>
   </tr>
   <tr>
     <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/8fbbaa86-cdad-4a61-a53b-dba37cbb8d8e"></td>
