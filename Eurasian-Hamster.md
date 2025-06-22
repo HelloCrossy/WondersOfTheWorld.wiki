@@ -1,6 +1,5 @@
 _(image by: )_
 
-
 The **Eurasian hamster** is a [tiny](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [rodent](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#rodent) native to [[Eurasia|List-of-animals-by-region#europe]].
 
 ## Spawning and taming
