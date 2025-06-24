@@ -36,7 +36,7 @@ Quetzal have 5 species variants represented in WOTW: The Crested quetzal, Golden
     <th width="16%">Golden-headed</th>
     <th width="16%">Pavonine</th>
     <th width="16%">Crested</th>
-    <th width="16%">Golden-headed</th>
+    <th width="16%">White-tipped</th>
     <th width="16%">Baby</th>
   </tr>
   <tr>
