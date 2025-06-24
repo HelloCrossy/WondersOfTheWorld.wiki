@@ -33,6 +33,7 @@ Manakin have 9 species variants represented in WOTW: The Araripe manakin, Golden
 
 <table style="table-layout:fixed;">
   <tr>
+    <th></th>
     <th width="20%">Araripe</th>
     <th width="20%">Golden-headed</th>
     <th width="20%">Blue-capped</th>
@@ -40,25 +41,47 @@ Manakin have 9 species variants represented in WOTW: The Araripe manakin, Golden
     <th width="20%">Red-headed</th>
   </tr>
   <tr>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/7722ace2-46e9-41dc-b56e-f091d472c102"></td>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/20699dba-afc5-4eba-8d14-8cfe4c6d802b"></td>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/4085269c-e81f-48fb-b1a5-3c8638dbe68e"></td>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/4ad30110-7a4a-44d4-8746-8ca1ba7001c4"></td>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/9bcd1cc6-5a42-4958-8104-2cba69c7b007"></td>
+    <th scope="row">♂</th>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/88c27171-2b6b-43ba-8e42-bee1c6e24525"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/c5151176-7341-41a5-8973-71ada98e64fb"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/442e4ebf-1cab-4c14-bbc6-51d39d807462"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/c5151176-7341-41a5-8973-71ada98e64fb"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/442e4ebf-1cab-4c14-bbc6-51d39d807462"></td>
   </tr>
 
   <tr>
-    <th width="20%">White-beared</th>
+    <th scope="row">♀</th>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/4059f596-0386-4a7b-8fcb-4d9e529c7018"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/ec037479-9e75-4bf7-8a0a-972cd2883fe8"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/88c27171-2b6b-43ba-8e42-bee1c6e24525"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/c5151176-7341-41a5-8973-71ada98e64fb"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/442e4ebf-1cab-4c14-bbc6-51d39d807462"></td>
+  </tr>
+</table><!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
+
+<table style="table-layout:fixed;">
+  <tr>
+    <th></th>
+    <th width="20%">White-bearded</th>
     <th width="20%">White-collared</th>
     <th width="20%">White-crowned</th>
     <th width="20%">Band-tailed</th>
-   <th width="20%">Baby</th>
+    <th width="20%">Baby</th>
   </tr>
   <tr>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/1597d14a-7b90-4d93-83dc-2b5ffa1ac455"></td>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/270412d7-a852-4fca-a7e2-5a3ed3003d79"></td>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/719fd5d5-9e5a-4bb7-bf82-4b4d5c84f501"></td>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/719fd5d5-9e5a-4bb7-bf82-4b4d5c84f501"></td>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/719fd5d5-9e5a-4bb7-bf82-4b4d5c84f501"></td>
+    <th scope="row">♂</th>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/c5151176-7341-41a5-8973-71ada98e64fb"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/442e4ebf-1cab-4c14-bbc6-51d39d807462"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/c5151176-7341-41a5-8973-71ada98e64fb"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/442e4ebf-1cab-4c14-bbc6-51d39d807462"></td>
+    <td rowspan="2"><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/7a76c1a6-f8de-416a-9e2a-e6305be0f497"></td>
+  </tr>
+
+  <tr>
+    <th scope="row">♀</th>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/ec037479-9e75-4bf7-8a0a-972cd2883fe8"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/88c27171-2b6b-43ba-8e42-bee1c6e24525"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/c5151176-7341-41a5-8973-71ada98e64fb"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/442e4ebf-1cab-4c14-bbc6-51d39d807462"></td>
   </tr>
 </table>
