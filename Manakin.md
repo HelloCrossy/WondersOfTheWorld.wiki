@@ -1,6 +1,6 @@
 _(image by: )_
 
-The **Manakin** is a [small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [bird](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#bird) native to [[South America|List-of-animals-by-region#south-america]].
+The **Manakin** is a [tiny](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [bird](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#bird) native to [[South America|List-of-animals-by-region#south-america]].
 
 
 ## Spawning and taming
