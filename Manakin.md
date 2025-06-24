@@ -15,7 +15,7 @@ The Manakin can be tamed with [insectivore kibble](https://github.com/ZAWA-Evolv
 ## Care
 Manakin have 3 hearts (6 points) of health, can deal 0.5 heart (1 points) of damage, and drop 1 [small meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Small-Meat) and 1 feather upon death. 
 
-The Manakin is a [small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animal with modest food needs. They eat an [[frugivore|Diets#frugivore]] diet, consisting of fruit, seeds and grain.
+The Manakin is a [tiny](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animal with pint-sized food needs. They eat an [[frugivore|Diets#frugivore]] diet, consisting of fruit, seeds and grain.
 
 Manakin can use [[perching-block|Blocks#perching-block]], [[branch|Blocks#branch]], [[pineapple pinata|Blocks#pineapple-pinata]] and [[sprinkler|Blocks#Sprinkler]] enrichment items.
 
