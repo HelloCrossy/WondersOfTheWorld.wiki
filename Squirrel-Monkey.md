@@ -4,7 +4,7 @@ _(image by: )_
 The **Squirrel monkey** is a [small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [primate](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#primates) native to [[South America|List-of-animals-by-region#south-america]].
 
 ## Spawning and taming
-Squirrel monkey are an [uncommon](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [[wet rainforest|List-of-animals-by-biome#wet rainforest]] biomes. They spawn in groups of 4-5. They have a 1:1 sex ratio and are not sexually dimorphic.
+Squirrel monkey are an [uncommon](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [[wet rainforest|List-of-animals-by-biome#wet rainforest]] biomes. They spawn in groups of 4-5. Males and females have an equal chance of spawning and are not sexually dimorphic.
 
 Squirrel monkey are [fast](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [neutral](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal.
 
