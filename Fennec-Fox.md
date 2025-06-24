@@ -1,4 +1,5 @@
-_(image by: )_
+![image](https://github.com/user-attachments/assets/52153a1b-8117-4db2-bb09-2dc911ef71e8)
+_(image by: Arty)_
 
 
 The **Fennec fox** is a [small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [feline](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#felines) native to [[Africa|List-of-animals-by-region#africa]].
