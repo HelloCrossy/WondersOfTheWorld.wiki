@@ -3,7 +3,7 @@ _(image by: )_
 The **Tamarin** is a [tiny](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [primate](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#primate) native to [[South America|List-of-animals-by-region#south-america]].
 
 ## Spawning and taming
-Tamarin are an [uncommon](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [wet rainforest|List-of-animals-by-biome#wet-rainforest]] (all) [dry rainforest|List-of-animals-by-biome#dry-rainforest]] (Cotton-top, Geoffrey's) biomes. They spawn in groups of 2-4. They have a 1:2 sex ratio, and are not sexually dimorphic.
+Tamarin are an [uncommon](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [[wet rainforest|List-of-animals-by-biome#wet-rainforest]] (all) [[dry rainforest|List-of-animals-by-biome#dry-rainforest]] (Cotton-top, Geoffrey's) biomes. They spawn in groups of 2-4. They have a 1:2 sex ratio, and are not sexually dimorphic.
 
 The Tamarin is a [fast](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [neutral](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal.
 
