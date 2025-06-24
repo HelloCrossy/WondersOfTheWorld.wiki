@@ -1,4 +1,6 @@
-_(image by: )_
+
+![image](https://github.com/user-attachments/assets/22837eeb-ee5f-4d22-b416-fc3fb6e10679)
+_(image by: Arty)_
 
 The **Tamarin** is a [tiny](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [primate](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#primate) native to [[South America|List-of-animals-by-region#south-america]].
 
