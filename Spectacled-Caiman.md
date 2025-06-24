@@ -1,4 +1,5 @@
-_(image by: )_
+![image](https://github.com/user-attachments/assets/5cc255a9-d09b-4bda-ab73-c2ef4712e6bb)
+_(image by: Arty)_
 
 
 The **Spectacled caiman** is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [reptile](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#reptiles) native to [[South America|List-of-animals-by-region#south-america]].
