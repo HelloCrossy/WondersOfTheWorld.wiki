@@ -33,10 +33,10 @@ Western lowland bongo have 3 natural variants: Conga, Kenkeni and Djembi. These 
 <table style="table-layout:fixed;">
   <tr>
     <th></th>
-    <th width="21%">Conga</th>
-    <th width="21%">Kenkeni</th>
-    <th width="21%">Djembi</th>
-    <th width="21%">Baby</th>
+    <th width="25%">Conga</th>
+    <th width="25%">Kenkeni</th>
+    <th width="25%">Djembi</th>
+    <th width="25%">Baby</th>
   </tr>
   <tr>
     <th scope="row">♂</th>
