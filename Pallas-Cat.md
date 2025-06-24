@@ -1,6 +1,5 @@
 ![image](https://github.com/user-attachments/assets/3ae936d6-76c2-4d4c-8d18-da1d7189cf55)
-
-_(image by: )_
+_(image by: Arty)_
 
 
 The **Pallas cat** is a [small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [feline](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#felines) native to [[Asia|List-of-animals-by-region#south-america]].
