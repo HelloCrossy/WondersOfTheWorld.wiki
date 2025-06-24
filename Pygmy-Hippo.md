@@ -9,7 +9,7 @@ The Pygmy hippo is a [slow](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-sta
 
 Keepers should be sure to bring a [tranquiliser gun](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#tranquilizer-gun) and darts to subdue these large, territorial weapons. Pygmy hippos can be captured and transported with either [capture nets](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#capture-net) or [capture cages](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#capture-cage).
 
-The Pygmy hippo can be tamed with [Herbivore kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Kibble).
+The Pygmy hippo can be tamed with [herbivore kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Kibble).
 
 ## Care
 Pygmy hippo have 8 hearts (16 points) of health, can deal 1 hearts (2 points) of damage, and drop 2 [medium meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Medium-Meat) and 2 leather upon death. 
