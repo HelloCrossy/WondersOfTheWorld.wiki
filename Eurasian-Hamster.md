@@ -1,4 +1,5 @@
-_(image by: )_
+![image](https://github.com/user-attachments/assets/28d458e1-2f72-4d90-af48-b8b3b7e1eab8)
+_(image by: Arty)_
 
 The **Eurasian hamster** is a [tiny](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [rodent](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#rodent) native to [[Eurasia|List-of-animals-by-region#europe]].
 
