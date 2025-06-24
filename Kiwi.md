@@ -1,4 +1,5 @@
-_(image by: )_
+![image](https://github.com/user-attachments/assets/36008161-e6bd-4777-8ede-c6fe040a018f)
+_(image by: Arty)_
 
 The **Kiwi** is a [small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [bird](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#bird) native to [[Australia|List-of-animals-by-region#australia]].
 
