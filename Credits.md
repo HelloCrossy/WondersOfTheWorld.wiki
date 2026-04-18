@@ -10,7 +10,7 @@
 **Sleep** is an artist, modeller & texturer. He is a veteran team member, and is known especially for his [Reptiles](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-type#reptiles) & [Hoofstock](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-type#ungulates-and-hoofstock).
 
 ### Chilotic
-**Chi** is a modeller and texturer. He is a veteran team member and is known especially for his [Ambients](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-type#fish).
+**Chi** is a modeller and texturer. He is a veteran team member and is known especially for his [Ambients](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-type#fish) and aquatics. He also co-owns, and maintains, the [Biological Wonders](https://github.com/HelloCrossy/BiologicalWonders) addon, and is a team member of ZAWA & other addons.
 
 # Retired team members
 
