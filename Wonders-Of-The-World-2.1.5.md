@@ -1,6 +1,6 @@
-# WOTW 2.1 - WOTW: Final Update
+# Wonders Of The World 2.1.5
 
-WOTW 2.0 is the second official release of WOTW. It was worked on by Crossy, Sleep, Chi, Spig, Arty, Platinum & Pumpkinedpatch  as developers, with additional input from Mnesikos & fisk.
+Wonders Of The World 2.1.5 is the second official release of WOTW. It was worked on by Crossy, Sleep, Chi, Spig, Arty, Platinum & Pumpkinedpatch  as developers, with additional input from Mnesikos & fisk.
 
 This update contains 2 sponsor animals, from Shoresy & Gizmo. The other animals are assorted hoofstock.
 
