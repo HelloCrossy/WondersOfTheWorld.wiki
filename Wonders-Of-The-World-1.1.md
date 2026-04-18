@@ -1,6 +1,6 @@
-# WOTW Update 1.1 - Sponsor Boogaloo
+# Wonders Of The World 1.1
 
-Sponsor Boogaloo is the second release of Wonders Of The World. It was worked on by Crossy, Sleep, Chi, Spig, Arty & Pumpkinedpatch  as developers, with additional input from Mnesikos, fisk & Shoresy.
+Wonders Of The World 1.1 is the second release of Wonders Of The World. It was worked on by Crossy, Sleep, Chi, Spig, Arty & Pumpkinedpatch  as developers, with additional input from Mnesikos, fisk & Shoresy.
 
 This update contains 3 sponsor animals, from PidgeyPerson & CinnamonGames. The other animals are from a backlog made during WOTW's 1.0 update.
 
