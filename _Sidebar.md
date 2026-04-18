@@ -1,10 +1,11 @@
 ### **[[Home]]**
 
 # **[[Animals|List-of-all-animals]]**
-- [[1.0 - Horns Paws & Claws]]
-- [[1.1 - Sponsor Boogaloo]]
-- [[2.0 - WOTW: Evolved]]
-- [[2.1 - WOTW: Here We Go Again]]
+- [[Wonders Of The World 1.0]]
+- [[Wonders Of The World 1.1]]
+- [[Wonders Of The World 2.0]]
+- [[Wonders Of The World 2.1]]
+- [[Wonders Of The World 2.1.5]]
 - [Ambients](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-all-animals#ambients)
 
 ### [[Blocks]]
