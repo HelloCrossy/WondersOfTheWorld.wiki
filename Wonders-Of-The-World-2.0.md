@@ -11,4 +11,4 @@ This update contains 2 sponsor animals, from Shoresy & Gizmo. The other animals 
 - [[Hammerkop]]
 
 
-Additionally, there were remodels & edits for the Saiga Antelope, Tibetan Antelope, Lowland Nyala, Sloth Bear, Takin, Bongo, Discus Fish & Oscar, aswell as  baby models for all the animals.
+Additionally, there were remodels & edits for the Saiga Antelope, Tibetan Antelope, Lowland Nyala, Sloth Bear, Takin, Bongo, Discus Fish & Oscar, as well as  baby models for all the animals.
