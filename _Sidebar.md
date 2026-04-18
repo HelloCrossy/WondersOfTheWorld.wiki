@@ -9,11 +9,6 @@
 - [Ambients](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-all-animals#ambients)
 
 ### [[Blocks]]
-- [[Plush|Animal-plush]]
-- Cracked Stone
-- Bricks
-- Plants
-- Other
 
 ### [[Items]]
 - [[Animal drops|Items#animal-drops]]
