@@ -6,7 +6,7 @@ The **Sloth bear** is a [large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal
 ## Spawning and taming
 Sloth bear are [super rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [[dry forest|List-of-animals-by-biome#dry forest]] biomes. They always spawn individually. They have a 1:2 sex ratio.
 
-The Sloth bear is a [slow](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [aggressive](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animals and will attempt to prey on the player. They pursue prey until it is dead, and will actively chase a player until they can no longer reach them.
+The Sloth bear is a [slow](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [aggressive](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal and will attempt to prey on the player. They pursue prey until it is dead, and will actively chase a player until they can no longer reach them.
 
 Keepers should be sure to bring a [tranquiliser gun](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#tranquilizer-gun) and darts to subdue these large, aggressive predators. Sloth bear can be captured and transported with [capture cages](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#capture-cage). 
 
