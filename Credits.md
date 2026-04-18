@@ -18,11 +18,6 @@
 ### Chilotic
 **Chi** is a modeller and texturer. He is a veteran team member and is known especially for his [Ambients](https://github.com/ZAWA-Evolved/ZAWA/wiki/List-of-animals-by-type#fish).
 
-### Pumpkinedpatch
-
-**Pumpkin** is an artist, they work on Pixelart for the add-on and item textures.
-
-
 # Retired team members
 
 ### Kiew
@@ -30,6 +25,10 @@
 
 ### LleoZCL
 **Lleo** was a modeller for WOTW.
+
+### Pumpkinedpatch
+
+**Pumpkin** was an artist, they worked on Pixelart for the add-on and item textures.
 
 # Contributors
 
