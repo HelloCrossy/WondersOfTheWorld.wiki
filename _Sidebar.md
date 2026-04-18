@@ -11,13 +11,11 @@
 - [[Plush|Animal-plush]]
 - Cracked Stone
 - Bricks
+- Plants
 - Other
 
 ### [[Items]]
 - [[Animal drops|Items#animal-drops]]
 - [[Ambient Buckets|Items#feeder-items]]
-
-### [[Advancements]]
-
 
 [[Credits]] & [[Other Addons]]
