@@ -4,7 +4,7 @@ _(image by: )_
 The **Serval** is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [feline](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#felines) native to [[Africa|List-of-animals-by-region#africa]].
 
 ## Spawning and taming
-Serval are an [uncommon](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [[dry savanna|List-of-animals-by-biome#dry savanna]] biomes. They spawn alone. They have a 1:1 sex ratio and are not sexually dimorphic.
+Serval are an [uncommon](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [[dry savanna|List-of-animals-by-biome#dry savanna]] biomes. They spawn alone. Male and females are equally likely to spawn, and are not sexually dimorphic.
 
 Servals are [fast](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [territorial](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animals and are harmless if left alone. However, players who get too close to them will become easy prey to these deadly felines.
 
