@@ -4,7 +4,7 @@ _(image by: )_
 The **Sloth bear** is a [large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [bear](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#bear) native to [[East Asia|List-of-animals-by-region#asia]].
 
 ## Spawning and taming
-Sloth bear are [super rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [[dry forest|List-of-animals-by-biome#dry forest]] biomes. They always spawn individually. They have a 1:2 sex ratio.
+Sloth bear are [rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [[dry forest|List-of-animals-by-biome#dry forest]] biomes. They always spawn individually. They have a 1:2 sex ratio and are not sexually dimorphic.
 
 The Sloth bear is a [slow](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [aggressive](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal and will attempt to prey on the player. They pursue prey until it is dead, and will actively chase a player until they can no longer reach them.
 
@@ -13,11 +13,11 @@ Keepers should be sure to bring a [tranquiliser gun](https://github.com/ZAWA-Evo
 The Sloth bear can be tamed with [omnivore kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Kibble).
 
 ## Care
-Sloth bear have 10 hearts (20 points) of health, can deal 3.5 hearts (7 points) of damage, and drop 1 [large meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Large-Meat) and 2 leather upon death. 
+Sloth bear have 16 hearts (32 points) of health, can deal 3.5 hearts (7 points) of damage, and drop 1 [large meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Large-Meat) and 1 bone upon death. 
 
-The Sloth bear is a [large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animal with a sizable hunger bar. They eat a [[omnivore|Diets#carnivore]] diet, consisting of fresh large animal prey.
+The Sloth bear is a [large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animal with a sizable hunger bar. They eat a [[omnivore|Diets#omnivore]] diet, consisting of fresh large animal prey.
 
-Sloth bear can use [[boomer ball|Blocks#boomer-ball]], [[puzzle feeder|Blocks#puzzle-feeder]], [[salt lick|Blocks#Salt-lick]], [[sprinkler|Blocks#Sprinkler]], and [[beef ice treat|Blocks#Ice-treat]] enrichment items.
+Sloth bear can use [[boomer ball|Blocks#boomer-ball]], [[puzzle feeder|Blocks#puzzle-feeder]], [[scratching post|Blocks#Scratching-post]], [[scented ball|Blocks#Scenteed-ball]], and [[beef ice treat|Blocks#Ice-treat]] enrichment items.
 
 The Sloth bear is a [low](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with [termites](https://github.com/ZAWA-Evolved/ZAWA/wiki/Termites). As large-sized animals they have a [gestation period](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 72000 ticks, and give birth to 1-2 cubs that will take 6 minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
