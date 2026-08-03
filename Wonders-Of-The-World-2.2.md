@@ -1,4 +1,4 @@
-# Wonders Of The World 2.1.5
+# Wonders Of The World 2.2
 
 Wonders Of The World 2.1.5 is the second official release of WOTW. It was worked on by Crossy, Sleep, Chi, Spig, Arty, Platinum & Pumpkinedpatch  as developers, with additional input from Mnesikos & fisk.
 
