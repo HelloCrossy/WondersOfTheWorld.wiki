@@ -15,9 +15,9 @@ The Eurasian hamster can be tamed with [omnivore kibble](https://github.com/ZAWA
 ## Care
 Eurasian hamster have 3 hearts (6 points) of health, can deal 0.5 heart (1 points) of damage, and drop 1 [small meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Small-Meat) upon death. 
 
-The Eurasian hamster is a [tiny](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animal with pint-sized food needs. With the exception of animal byproducts and some toxic fruits, omnivorous animals can eat almost every food in the game, including cooked meat and prepared foods.
+The Eurasian hamster is a [tiny](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animal with pint-sized food needs. They eat an [[omnivore|Diets#omnivore]] diet. With the exception of animal byproducts and some toxic fruits, omnivorous animals can eat almost every food in the game, including cooked meat and prepared foods.
 
-Eurasian hamster can use [[ball pit|Blocks#ball-pit]], [[heat rock|Blocks#heat-rock]] and [[apple ice treat|Blocks#Ice-treat]] enrichment items.
+Eurasian hamster can use [[ball pit|Blocks#ball-pit]], [[heat lamp|Blocks#heat-lamp]] and [[apple ice treat|Blocks#Ice-treat]] enrichment items.
 
 The Eurasian hamster is a [high](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with **wheat seeds**. As tiny-sized animals they have a [gestation period](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 24000 ticks, and give birth to 3-5 babies that will take 2 minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
