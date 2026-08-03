@@ -6,20 +6,20 @@ The **Squirrel monkey** is a [small](https://github.com/ZAWA-Evolved/ZAWA/wiki/A
 ## Spawning and taming
 Squirrel monkey are an [uncommon](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [[wet rainforest|List-of-animals-by-biome#wet rainforest]] biomes. They spawn in groups of 4-5. Males and females have an equal chance of spawning and are not sexually dimorphic.
 
-Squirrel monkey are [fast](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [neutral](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal.
+Squirrel monkey are [fast](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [neutral](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal; they are aware of the player, but generally unbothered by their presence unless their offspring are attacked
 
-Squirrel monkey are one of the least difficult animals to capture. Once found, they can be picked up and moved with ease by the player without any tranquilizing or extra items.
+Eurasian hoopoe are one of the least difficult animals to capture. Once found, they can be picked up and moved with ease by the player without any tranquilizing or extra items.
 
 The Squirrel monkey can be tamed with [omnivore kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Kibble).
 
 ## Care
-Squirrel monkey have 4 hearts (8 points) of health, can deal 0.5 heart (1 points) of damage, and drop 1 [small meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Small-Meat) upon death. 
+Squirrel monkey have 5 hearts (10 points) of health, can deal 0.5 heart (1 points) of damage, and drop 1 [small meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Small-Meat) upon death. 
 
-The Squirrel monkey is a [small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animal with modest food needs. With the exception of animal byproducts and some toxic fruits, omnivorous animals can eat almost every food in the game, including cooked meat and prepared foods.
+The Squirrel monkey is a [small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animal with modest food needs. They eat an [[omnivore|Diets#omnivore]] diet. With the exception of animal byproducts and some toxic fruits, omnivorous animals can eat almost every food in the game, including cooked meat and prepared foods.
 
-Squirrel monkey can use [[pineapple pinata|Blocks#pineapple-pinata]], [[puzzle feeder|Blocks#puzzle-feeder]], [[rope|Blocks#rope]], [[branch|Blocks#Branch]], [[ball pit|Blocks#ball-pit]], and [[apple ice treat|Blocks#Ice-treat]] enrichment items.
+Squirrel monkey can use [[vine|Blocks#vine]], [[branch|Blocks#branch]], [[pineapple pinata|Blocks#pineapple-pinata]], [[rope|Blocks#Rope]], [[scented ball|Blocks#Scented-ball]], [[tire swing|Blocks#tire-swing]], [[hanging browsee|Blocks#hanging-browse]], [[puzzle feeder|Blocks#puzzle-feeder]], [[wind chimes|Blocks#wind-chimes]], [[bamboo feeder|Blocks#bamboo-feeder]], [[apple ice treat|Items#apple ice treat]] and [[scratching post|Blocks#Scratching-post]] enrichment items.
 
-The Squirrel monkey is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with [small meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Small-Meat). As small-sized animals they have a [gestation period](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 40000 ticks, and give birth to 1 baby that will take 3 1/3 minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
+The Squirrel monkey is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with **melon slices**. As small-sized animals they have a [gestation period](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 40000 ticks, and give birth to 1 baby that will take 3 1/3 minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
 ## Exhibit building
 (note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)
