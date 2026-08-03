@@ -5,22 +5,22 @@ The **Eurasian hoopoe** is a [small](https://github.com/ZAWA-Evolved/ZAWA/wiki/A
 
 
 ## Spawning and taming
-Eurasian Hoopoe are a [common](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [[dry grassland|List-of-animals-by-biome#dry grassland]] & [[wet rainforest|List-of-animals-by-biome#wet rainforest]] biomes. They spawn in groups of 3-5. Male and females are equally as likely to spawn and are not sexually dimorphic.
+Eurasian hoopoe are a [common](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [[dry grassland|List-of-animals-by-biome#dry grassland]] & [[wet rainforest|List-of-animals-by-biome#wet rainforest]] biomes. They spawn in groups of 3-5. Male and females are equally as likely to spawn and are not sexually dimorphic.
 
-The eurasian hoopoe is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [timid](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal.
+The eurasian hoopoe is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [neutral](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal; they are aware of the player, but generally unbothered by their presence unless their offspring are attacked
 
 Eurasian hoopoe are one of the least difficult animals to capture. Once found, they can be picked up and moved with ease by the player without any tranquilizing or extra items.
 
 The Eurasian hoopoe can be tamed with [insectivore kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Kibble). 
 
 ## Care
-Eurasian hoopoe have 3 hearts (6 points) of health, can deal 0.5 heart (1 points) of damage, and drop 1 [small meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Small-Meat) and 2 feathers upon death. 
+Eurasian hoopoe have 4 hearts (8 points) of health, can deal 0.5 heart (1 points) of damage, and drop 1 [small meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Small-Meat) and 2 feathers upon death. 
 
 The Eurasian hoopoe is a [small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animal with modest food needs. They eat an [[insectivore|Diets#insectivore]] diet, consisting of insects.
 
-Eurasian hoopoe can use [[perching-block|Blocks#perching-block]], [[branch|Blocks#branch]], [[pineapple pinata|Blocks#pineapple-pinata]] and [[sprinkler|Blocks#Sprinkler]] enrichment items.
+Eurasian hoopoe can use [[perching-block|Blocks#perching-block]], [[branch|Blocks#branch]], [[pineapple pinata|Blocks#pineapple-pinata]], [[rope|Blocks#Rope]], [[scented ball|Blocks#Scented-ball]], [[tire swing|Blocks#tire-swing]], [[hanging browsee|Blocks#hanging-browse]], [[puzzle feeder|Blocks#puzzle-feeder]], [[wind chimes|Blocks#wind-chimes]], [[bamboo feeder|Blocks#bamboo-feeder]] and [[sprinkler|Blocks#Sprinkler]] enrichment items.
 
-The Eurasian hoopoe is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with [earthworms](https://github.com/ZAWA-Evolved/ZAWA/wiki/Earthworms). As small-sized animals they have a [gestation period](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 40000 ticks, and lay 1-4 eggs. Their chicks will take 3 1/3 minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
+The Eurasian hoopoe is a [high](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with [earthworms](https://github.com/ZAWA-Evolved/ZAWA/wiki/Earthworms). As small-sized animals they have a [gestation period](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 40000 ticks, and lay 1-4 eggs. Their chicks will take 3 1/3 minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
 ## Exhibit building
 (note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)
