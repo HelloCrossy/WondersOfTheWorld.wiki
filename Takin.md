@@ -6,7 +6,7 @@ The **Takin** is a [large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stat
 ## Spawning and taming
 Takin are [rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [[temperate alpine|List-of-animals-by-biome#temperate alpine]] biomes. They always spawn in groups of 2-4 animals. They have a 1:3 sex ratio and are not sexually dimorphic.
 
-The Takin is a [slow](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [neutral](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal; they will not attack the player unless their young are threatened.
+The Takin is a [slow](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [neutral](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal;  they are aware of the player, but generally unbothered by their presence unless their offspring are attacked
 
 Takin can be captured and transported with [capture cages](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#capture-cage).
 
