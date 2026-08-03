@@ -6,7 +6,7 @@
 
 Species variants of animals are listed, but not captive-bred colors.
 
-Release 1 (1.0 & 1.1)
+Release 1.0
 
 * [[Takin]] (Mishmi, Bhutan, Golden, Sichuan)
 * [[Western Lowland Bongo]] 
@@ -20,6 +20,8 @@ Release 1 (1.0 & 1.1)
 * [[Mouse Deer]] (Water, Indian Spotted, Sri Lankan, Yellow Striped, Javan, Lesser, Greater, Philippine, Vietnam, Williamson's)
 * [[Margay]]
 * [[Eurasian Hoopoe]]
+
+Release 1.1
 * [[Sloth Bear]]
 * [[Eurasian Hamster]]
 * [[Pallas Cat]]
@@ -30,11 +32,23 @@ Release 1 (1.0 & 1.1)
 * [[Squirrel Monkey]]
 * [[Guanaco]]
 
-Release 2 (2.0+)
+Release 2.0
 - [[Warthog]]
 - [[Pygmy Hippo]]
 - [[Quetzal]] (Crested, Golden-Headed, Pavonine, Resplendent, White-Tipped)
 - [[Hammerkop]]
+
+Release 2.1
+- [[African Water Buffalo]]
+- [[Kirk's DikDik]]
+- [[Oryx]] (Scimitar-Horned, Arabian, Gemsbok, Beisa, Fringe-Eared)
+- [[Sable Antelope]]
+- [[Southern Caracara]]
+- [[Honey Badger]]
+- [[Gaboon Viper]]
+- [[Rufous Elephant Shrew]]
+
+Release 2.2
 
 ### Ambients
 * [[Discus Fish]]
