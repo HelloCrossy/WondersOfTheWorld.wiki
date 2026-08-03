@@ -8,7 +8,7 @@ Mouse deer are a [super rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-s
 
 The mouse deer is a [fast](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [timid](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal, meaning they are wary of the player and will flee from them on sight until cornered or captured. 
 
-Kiwi are one of the least difficult animals to capture. Once found, they can be picked up and moved with ease by the player without any tranquilizing or extra items.
+Mouse Deer are one of the least difficult animals to capture. Once found, they can be picked up and moved with ease by the player without any tranquilizing or extra items.
 
 The Mouse deer can be tamed with [herbivore kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Kibble). 
 
@@ -19,7 +19,8 @@ The Mouse deer is a [tiny](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stat
 
 Mouse deer can use [[hanging browse|Blocks#Hanging-browse]] [[sprinkler|Blocks#Sprinkler]] and [[apple ice treat|Blocks#Ice-treat]] enrichment items.
 
-The Mouse deer is a [low](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with [legumes](https://github.com/ZAWA-Evolved/ZAWA/wiki/Plants#legume). As tiny-sized animals they have a [[gestation time|Animal-breeding#gestation]] of 24000 ticks, and give birth to 1 calf that will take 2 minecraft days to [[reach adulthood|Animal-breeding#growth-times]].
+The Mouse deer is a [low](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with [legumes](https://github.com/ZAWA-Evolved/ZAWA/wiki/Plants#legume). As tiny-sized animals they have a [gestation period](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 24000 ticks, and give birth to 1 calf that will take 2 minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
+
 
 ## Exhibit building
 (note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)
