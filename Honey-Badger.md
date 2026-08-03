@@ -1,24 +1,24 @@
-ANIMAL NAME
-
 _(image by: )_
 
-The **ANIMAL** is a [large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [type](https://github.com/Author/Addon/wiki/List-of-animals-by-type#type) native to [[REGION|List-of-animals-by-region#region]].
+The **Honey badger** is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [mustelid](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#mustelid) native to [[Africa|List-of-animals-by-region#africa]].
 
 ## Spawning and taming
-ANIMAL are [rarity](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [[biome|List-of-animals-by-biome#biome]] biomes. They always spawn individually/in groups of GROUP SIZE animals. They have a SEX RATIO sex ratio and are/are not not sexually dimorphic.
+Honey badger are an [rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [[dry savanna biomes|List-of-animals-by-biome#dry savanna]]. They spawn individually. Male and females are equally as likely to spawn and are not sexually dimorphic.
 
-The ANIMAL is a [SPEED](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [TEMPERAMENT](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal and _______.
+Honey badger are [fast](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [aggressive](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament)animal and will attempt to prey on the player. They pursue prey until it is dead, and will actively chase a player until they can no longer reach them.
 
-The ANIMAL can be tamed with [KIBBLE](https://github.com/ZAWA-Evolved/ZAWA/wiki/Kibble).
+Keepers should be sure to bring a [tranquiliser gun](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#tranquilizer-gun) and darts to subdue these quick, aggressive predators. Honey badger can be captured and transported with either [capture nets](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#capture-net) or [capture cages](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#capture-cage).
+
+Honey badger can be tamed with [carnivore kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Kibble).
 
 ## Care
-ANIMAL have HEARTS hearts (HEARTS X2 points) of health, can deal DAMAGE heart (DAMAGE X2 points) of damage, and drop ENTITY DROPS upon death. 
+Honey badger have 10 hearts (20 points) of health, can deal 3 heart (6 points) of damage, and drop 2 [medium meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Medium-Meat) upon death. 
 
-The ANIMAL is a [SIZE](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animal with____. They eat an [[DIET|Diets#DIET]] diet, consisting ____.
+The Honey badger is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animal with moderate food needs. They eat a [[small carnivore|Diets#Small-carnivore]] diet, consisting of small animal prey.
 
-ANIMAL can use LIST ENRICHMENT ITEMS enrichment items.
+Honey badger can use [[scented ball|Blocks#Scented-ball]], [[sprinkler|Blocks#Sprinkler]], [[scratching post|Blocks#Scratching-post]], [[ball pit|Blocks#Ball-pit]] [[heat rock|Blocks#heat-rock]] and [[beef ice treat|Blocks#Ice-treat]] enrichment items.
 
-ANIMAL are a [FERTILITY](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with **BREEDING ITEM**. As SIZE-sized animals they have a [gestation period](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of GESTATION PERIOD ticks, and give birth to LITTER SIZE calf that will take GROWTH TIME minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
+The Honey badger is a [low](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with **raw chicken**. As medium-sized animals they have a [gestation period](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 56000 ticks, and give birth to 1 pup that will take 4 2/3 minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
 ## Exhibit building
 (note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)
