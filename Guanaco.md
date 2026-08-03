@@ -1,25 +1,25 @@
 _(image by: )_
 
 
-The **Guanaco** is a [large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [ungulate](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#ungulates-and-hoofstock) native to [[South America|List-of-animals-by-region#south-america]].
+The **Guanaco** is a [large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [camelid](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#ungulates-and-hoofstock) native to [[South America|List-of-animals-by-region#south-america]].
 
 ## Spawning and taming
-Guanaco are [rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [[dry alpine|List-of-animals-by-biome#dry-alpine]] and [[dry savanna|List-of-animals-by-biome#dry-savanna]] biomes. They always spawn in groups of 2-4 animals. They have a 1:3 sex ratio.
+Guanaco are [rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [[dry alpine|List-of-animals-by-biome#dry-alpine]] and [[dry savanna|List-of-animals-by-biome#dry-savanna]] biomes. They always spawn in groups of 2-4 animals. They have a 1:3 sex ratio and are not sexually dimorphic.
 
-The Guanaco is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [territorial](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal; will retaliate against players who attack them. They also react aggressively towards players in the vicinity of their offspring.
+The Guanaco is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [neutral](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal; they are aware of the player, but generally unbothered by their presence unless their young are attacked.
 
-Keepers should be sure to bring a [tranquiliser gun](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#tranquilizer-gun) and darts to subdue these quick, territorial beasts. Guanaco can be captured and transported with either [capture nets](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#capture-net) or [capture cages](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#capture-cage).
+Guanaco can be captured and transported with [capture cages](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#capture-cage).
 
 The Guanaco can be tamed with [herbivore kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Kibble).
 
 ## Care
-Guanaco have 14 hearts (28 points) of health, can deal 0.5 hearts (1 points) of damage, and drop 2 [large meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Large-Meat) and 2 leather upon death. 
+Guanaco have 16 hearts (32 points) of health, can deal 0.5 hearts (1 points) of damage, and drop 2 [large meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Large-Meat), 2 bones and 1 leather upon death. 
 
 Guanaco are [large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with a sizable hunger bar. They eat a [[herbivore|Diets#Herbivore]] diet, consisting of diverse fruit, vegetables and roughage.
 
-Guanaco can use [[scratching post|Blocks#Scratching-post]], [[salt lick|Blocks#Salt-lick]], and [[apple ice treat|Blocks#Ice-treat]] enrichment items.
+Guanaco can use [[scratching post|Blocks#Scratching-post]], [[salt lick|Blocks#Salt-lick]], [[hanging browse|Blocks#Hanging-browse]], [[sprinkler|Blocks#Sprinkler]] and [[apple ice treat|Blocks#Ice-treat]] enrichment items.
 
-Guanaco are a [high](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with **hay bales**. As large-sized animals they have a [gestation period](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 72000 ticks, and give birth to 1 calf that will take 6 minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
+Guanaco are a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with **hay blocks**. As large-sized animals they have a [gestation period](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 72000 ticks, and give birth to 1 calf that will take 6 minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
 ## Exhibit building
 (note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)
