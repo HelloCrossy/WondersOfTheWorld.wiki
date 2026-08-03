@@ -7,7 +7,7 @@ Caracal are an [rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rar
 
 Caracal are [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [aggressive](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament)animal and will attempt to prey on the player. They pursue prey until it is dead, and will actively chase a player until they can no longer reach them.
 
-Keepers should be sure to bring a [tranquiliser gun](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#tranquilizer-gun) and darts to subdue these quick, territorial predators. Caracal can be captured and transported with either [capture nets](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#capture-net) or [capture cages](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#capture-cage).
+Keepers should be sure to bring a [tranquiliser gun](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#tranquilizer-gun) and darts to subdue these quick, aggressive predators. Caracal can be captured and transported with either [capture nets](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#capture-net) or [capture cages](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#capture-cage).
 
 Caracal can be tamed with [carnivore kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Kibble).
 
