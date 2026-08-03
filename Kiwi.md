@@ -4,20 +4,20 @@ _(image by: Arty)_
 The **Kiwi** is a [small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [bird](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#bird) native to [[Australia|List-of-animals-by-region#australia]].
 
 ## Spawning and taming
-Kiwi are a [super rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [[temperate forest|List-of-animals-by-biome#temperate-forest]] (all) & [[wet forest|List-of-animals-by-biome#wet-forest]] (northern brown, greater spotted, southern brown) biomes. They spawn individually. Male and females are equally as likely to spawn and are not sexually dimorphic.
+Kiwi are a [super rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [[temperate forest|List-of-animals-by-biome#temperate-forest]] biomes. They spawn individually. Male and females are equally as likely to spawn and are not sexually dimorphic.
 
-The Kiwi is a [fast](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [timid](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal.
+The Kiwi is a [fast](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [timid](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal, meaning they are wary of the player and will flee from them on sight until cornered or captured. 
 
 Kiwi are one of the least difficult animals to capture. Once found, they can be picked up and moved with ease by the player without any tranquilizing or extra items.
 
 The Kiwi can be tamed with [insectivore kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Kibble). 
 
 ## Care
-Kiwi have 4 hearts (8 points) of health, can deal 0.5 heart (1 points) of damage, and drop 1 [small meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Small-Meat) and 1 feather upon death. 
+Kiwi have 4 hearts (8 points) of health, can deal 0.5 heart (1 points) of damage, and drop 1 [small meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Small-Meat) and 2 feather upon death. 
 
-The Kiwi is a [small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animal with modest food needs. They eat an [[insectivore|Diets#insectivore]] diet, consisting of insects.
+The Kiwi is a [small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animal with pint-sized food needs. They eat an [[insectivore|Diets#insectivore]] diet, consisting of insects.
 
-Kiwi can use [[puzzle feeder|Blocks#puzzle-feeder]] and [[sprinkler|Blocks#Sprinkler]] enrichment items.
+Kiwi can use [[scented ball|Blocks#scented-ball]], [[sprinkler|Blocks#Sprinkler]], [[hanging browse|Blocks#hanging-browse]], and [[apple ice treat|Blocks#Ice-treat]] enrichment items.
 
 The Kiwi is a [low](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with [mealworms](https://github.com/ZAWA-Evolved/ZAWA/wiki/mealworms). As small-sized animals they have a [gestation period](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 40000 ticks, and lay 1 egg. Their chicks will take 3 1/3 minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
