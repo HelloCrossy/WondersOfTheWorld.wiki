@@ -5,7 +5,7 @@
 - [[Wonders Of The World 1.1]]
 - [[Wonders Of The World 2.0]]
 - [[Wonders Of The World 2.1]]
-- [[Wonders Of The World 2.1.5]]
+- [[Wonders Of The World 2.2]]
 - [Ambients](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-all-animals#ambients)
 
 ### [[Blocks]]
