@@ -9,6 +9,10 @@
 - [Ambients](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-all-animals#ambients)
 
 ### [[Blocks]]
+- [[Bars]]
+- [[Decorative blocks|Blocks#decorative-blocks]]
+- [[Plants]]
+- [[Plush|Animal-plush]]
 
 ### [[Items]]
 - [[Animal drops|Items#animal-drops]]
