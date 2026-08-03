@@ -15,7 +15,7 @@ The Kiwi can be tamed with [insectivore kibble](https://github.com/ZAWA-Evolved/
 ## Care
 Kiwi have 4 hearts (8 points) of health, can deal 0.5 heart (1 points) of damage, and drop 1 [small meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Small-Meat) and 2 feather upon death. 
 
-The Kiwi is a [small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animal with pint-sized food needs. They eat an [[insectivore|Diets#insectivore]] diet, consisting of insects.
+The Kiwi is a [small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animal with moderate food needs. They eat an [[insectivore|Diets#insectivore]] diet, consisting of insects.
 
 Kiwi can use [[scented ball|Blocks#scented-ball]], [[sprinkler|Blocks#Sprinkler]], [[hanging browse|Blocks#hanging-browse]], and [[apple ice treat|Blocks#Ice-treat]] enrichment items.
 
