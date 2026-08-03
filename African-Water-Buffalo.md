@@ -26,30 +26,4 @@ The African water buffalo is a [high](https://github.com/ZAWA-Evolved/ZAWA/wiki/
 
 
 ## Variants
-African water buffalo have 3 natural variants: Boer, Banyan, Baob. These are in-game color variants, not real subspecies.
-
-<!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
-
-<table style="table-layout:fixed;">
-  <tr>
-    <th></th>
-    <th width="25%">Boer</th>
-    <th width="25%">Banyan</th>
-    <th width="25%">Baob</th>
-    <th width="255%">Baby</th>
- </tr>
-  <tr>
-    <th scope="row">♂</th>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/88c27171-2b6b-43ba-8e42-bee1c6e24525"></td>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/c5151176-7341-41a5-8973-71ada98e64fb"></td>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/442e4ebf-1cab-4c14-bbc6-51d39d807462"></td>
-    <td rowspan="2"><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/7a76c1a6-f8de-416a-9e2a-e6305be0f497"></td>
-  </tr>
-  <tr>
-    <th scope="row">♀</th>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/4059f596-0386-4a7b-8fcb-4d9e529c7018"></td>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/ec037479-9e75-4bf7-8a0a-972cd2883fe8"></td>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/e89bcb2e-aaff-4cd0-b2ec-753c1958045b"></td>
-
-  </tr>
-</table>
+ANIMAL have VARIANT COUNT species/colour variants represented in ADDON. (List Species Variants here if applicable)
