@@ -5,20 +5,20 @@ _(image by: Arty)_
 The **Pallas cat** is a [small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [feline](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#felines) native to [[Asia|List-of-animals-by-region#south-america]].
 
 ## Spawning and taming
-Pallas cat are an [rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [[tundra alpine|List-of-animals-by-biome#tundra-alpine]] biomes. They spawn alone. They have a 1:2 sex ratio and are not sexually dimorphic.
+Pallas cat are a [super rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [[tundra alpine|List-of-animals-by-biome#tundra-alpine]] biomes. They spawn alone. Male and females are equally likely to spawn, and are not sexually dimorphic.
 
-The Pallas cat is a [fast](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [territorial](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animals and are harmless if left alone. However, players who get too close to them will become easy prey to these deadly felines.
+The Pallas cat is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [defensive](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal; they will acknowledge players, but not attack them unless hit. They also react aggressively towards players in the vicinity of their offspring
 
-Keepers should be sure to bring a [tranquiliser gun](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#tranquilizer-gun) and darts to subdue these quick, territorial predators. Pallas cat can be captured and transported with either [capture nets](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#capture-net) or [capture cages](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#capture-cage).
+Keepers should be sure to bring a [tranquiliser gun](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#tranquilizer-gun) and darts to subdue these quick, defensive predators. Pallas cat can be captured and transported with [capture nets](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#capture-net).
 
 The Pallas cat can be tamed with [carnivore kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Kibble).
 
 ## Care
-Pallas cat have 5 hearts (10 points) of health, can deal 1 heart (2 points) of damage, and drop 2 [small meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Small-Meat) upon death. 
+Pallas cat have 6 hearts (12 points) of health, can deal 1 heart (2 points) of damage, and drop 2 [small meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Small-Meat) upon death. 
 
 The Pallas cat is a [small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animal with modest food needs. They eat a [[small carnivore|Diets#small-carnivore]] diet, consisting of small animal prey.
 
-Pallas cat can use [[scented ball|Blocks#Scented-ball]], [[scratching post|Blocks#scratching-post]], [[snow-pit|Blocks#snow-pit]] and [[heat rock|Blocks#Heat-rock]] enrichment items.
+Pallas cat can use [[scented ball|Blocks#Scented-ball]], [[sprinkler|Blocks#Sprinkler]], [[scratching post|Blocks#Scratching-post]], [[ball pit|Blocks#Ball-pit]] [[heat rock|Blocks#heat-rock]] and [[beef ice treat|Blocks#Ice-treat]] enrichment items.
 
 The Pallas cat is a [low](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with [small meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Small-Meat). As small-sized animals they have a [gestation period](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 40000 ticks, and give birth to 1-3 kittens that will take 3 1/3 minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
