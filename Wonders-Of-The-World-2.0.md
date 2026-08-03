@@ -7,8 +7,8 @@ This update contains 2 sponsor animals, from Shoresy & Gizmo. The other animals 
 # Roster
 - [[Warthog]]
 - [[Pygmy Hippo]]
-- [[Quetzal]] (Crested, Golden Headed, Pavonine, Resplendent, White Tipped)
 - [[Hammerkop]]
+- [[Quetzal]] (Crested, Golden Headed, Pavonine, Resplendent, White Tipped)
 
 
 Additionally, there were remodels & edits for the Saiga Antelope, Tibetan Antelope, Lowland Nyala, Sloth Bear, Takin, Bongo, Discus Fish & Oscar, as well as  baby models for all the animals.
