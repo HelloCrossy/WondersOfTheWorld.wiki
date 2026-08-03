@@ -4,22 +4,22 @@ _(image by: )_
 The **Serval** is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [feline](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#felines) native to [[Africa|List-of-animals-by-region#africa]].
 
 ## Spawning and taming
-Serval are an [uncommon](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [[dry savanna|List-of-animals-by-biome#dry savanna]] biomes. They spawn alone. They have a 1:2 sex ratio and are not sexually dimorphic.
+Serval are an [uncommon](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [[dry savanna|List-of-animals-by-biome#dry savanna]] biomes. They spawn alone. They have a 1:1 sex ratio and are not sexually dimorphic.
 
-Servals are [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [territorial](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animals and are harmless if left alone. However, players who get too close to them will become easy prey to these deadly felines.
+Servals are [fast](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [territorial](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animals and are harmless if left alone. However, players who get too close to them will become easy prey to these deadly felines.
 
 Keepers should be sure to bring a [tranquiliser gun](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#tranquilizer-gun) and darts to subdue these quick, territorial predators. Servals can be captured and transported with either [capture nets](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#capture-net) or [capture cages](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#capture-cage).
 
 Servals can be tamed with [carnivore kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Kibble).
 
 ## Care
-Serval have 6 hearts (12 points) of health, can deal 1 heart (2 points) of damage, and drop 1 [medium meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Medium-Meat) upon death. 
+Serval have 9 hearts (18 points) of health, can deal 1 heart (2 points) of damage, and drop 2 [medium meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Medium-Meat) upon death. 
 
 The Serval is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animal with moderate food needs. They eat a [[small carnivore|Diets#Small-carnivore]] diet, consisting of small animal prey.
 
-Serval can use [[scented ball|Blocks#Scented-ball]], [[sprinkler|Blocks#Sprinkler]], [[heat rock|Blocks#heat-rock]] and [[beef ice treat|Blocks#Ice-treat]] enrichment items.
+Serval can use [[scented ball|Blocks#Scented-ball]], [[sprinkler|Blocks#Sprinkler]], [[scratching post|Blocks#Scratching-post]], [[ball pit|Blocks#Ball-pit]] [[heat rock|Blocks#heat-rock]] and [[beef ice treat|Blocks#Ice-treat]] enrichment items.
 
-The Serval is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with **raw chicken**. As medium-sized animals they have a [gestation period](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 56000 ticks, and give birth to 1 kitten that will take 4 2/3 minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
+The Serval is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with **raw chicken**. As medium-sized animals they have a [gestation period](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 56000 ticks, and give birth to 2-3 kittens that will take 4 2/3 minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
 ## Exhibit building
 (note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)
