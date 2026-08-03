@@ -15,7 +15,7 @@ The Sloth bear can be tamed with [omnivore kibble](https://github.com/ZAWA-Evolv
 ## Care
 Sloth bear have 16 hearts (32 points) of health, can deal 3.5 hearts (7 points) of damage, and drop 1 [large meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Large-Meat) and 1 bone upon death. 
 
-The Sloth bear is a [large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animal with a sizable hunger bar. They eat a [[omnivore|Diets#omnivore]] diet, consisting of fresh large animal prey.
+The Sloth bear is a [large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animal with a sizable hunger bar. They eat an [[omnivore|Diets#omnivore]] diet. With the exception of animal byproducts and some toxic fruits, omnivorous animals can eat almost every food in the game, including cooked meat and prepared foods.
 
 Sloth bear can use [[boomer ball|Blocks#boomer-ball]], [[puzzle feeder|Blocks#puzzle-feeder]], [[scratching post|Blocks#Scratching-post]], [[scented ball|Blocks#Scenteed-ball]], and [[beef ice treat|Blocks#Ice-treat]] enrichment items.
 
