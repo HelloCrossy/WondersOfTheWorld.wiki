@@ -1,24 +1,26 @@
-ANIMAL NAME
-
 _(image by: )_
 
-The **ANIMAL** is a [large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [type](https://github.com/Author/Addon/wiki/List-of-animals-by-type#type) native to [[REGION|List-of-animals-by-region#region]].
+
+The **Southern caracara** is a [small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [bird](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#bird) native to [[South America|List-of-animals-by-region#south-america]].
+
 
 ## Spawning and taming
-ANIMAL are [rarity](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [[biome|List-of-animals-by-biome#biome]] biomes. They always spawn individually/in groups of GROUP SIZE animals. They have a SEX RATIO sex ratio and are/are not not sexually dimorphic.
+Southern caracara are a [uncommon](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [[dry rainforest|List-of-animals-by-biome#dry rainforest]] biomes. They spawn either in pairs or individually. Male and females are equally as likely to spawn and are not sexually dimorphic.
 
-The ANIMAL is a [SPEED](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [TEMPERAMENT](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal and _______.
+The Southern caracara is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [[territorial|Animal-stats#territorial]] animal and are harmless if left alone. However, players who get too close to them can be swooped until they flee out of range.
 
-The ANIMAL can be tamed with [KIBBLE](https://github.com/ZAWA-Evolved/ZAWA/wiki/Kibble).
+Southern caracara are small, flying animals, and other than getting out of range, being attacked is another complication to capture. They can technically be [[picked up|Animal-capture#bare-hand-capture]], but will thrash and deal damage to a player. Keepers' best option is to bring a [[net gun|Animal-capture#slingshot-net]] and ammunition, and net an eagle before it sees them.
+
+Southern caracara can be tamed with [[carnivore kibble|Animal-stats#kibble]]. 
 
 ## Care
-ANIMAL have HEARTS hearts (HEARTS X2 points) of health, can deal DAMAGE heart (DAMAGE X2 points) of damage, and drop ENTITY DROPS upon death. 
+Southern caracara have 7 hearts (14 points) of health, can deal 2 heart (4 points) of damage, and drop 2 [small meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Small-Meat) and 2 feathers upon death. 
 
-The ANIMAL is a [SIZE](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animal with____. They eat an [[DIET|Diets#DIET]] diet, consisting ____.
+The Southern caracara is a [small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animal with modest food needs. They eat a [[scavenger|Diets#insectivore]] diet, consisting of various carrion and meats.
 
-ANIMAL can use LIST ENRICHMENT ITEMS enrichment items.
+Southern caracara can use [[perching-block|Blocks#perching-block]], [[branch|Blocks#branch]], [[rope|Blocks#Rope]], [[scented ball|Blocks#Scented-ball]], [[beef ice treat|Blocks#ice-treat]] and [[sprinkler|Blocks#Sprinkler]] enrichment items.
 
-ANIMAL are a [FERTILITY](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with **BREEDING ITEM**. As SIZE-sized animals they have a [gestation period](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of GESTATION PERIOD ticks, and give birth to LITTER SIZE calf that will take GROWTH TIME minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
+The Southern caracara is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with **rotten flesh**. As small-sized animals they have a [gestation period](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 40000 ticks, and lay 2-3 eggs. Their chicks will take 3 1/3 minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
 ## Exhibit building
 (note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)
