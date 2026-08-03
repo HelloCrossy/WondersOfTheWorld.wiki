@@ -7,7 +7,7 @@ The **Southern caracara** is a [small](https://github.com/ZAWA-Evolved/ZAWA/wiki
 ## Spawning and taming
 Southern caracara are a [uncommon](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [[dry rainforest|List-of-animals-by-biome#dry rainforest]] biomes. They spawn either in pairs or individually. Male and females are equally as likely to spawn and are not sexually dimorphic.
 
-The Southern caracara is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [[territorial|Animal-stats#territorial]] animal and are harmless if left alone. However, players who get too close to them can be swooped until they flee out of range.
+The Southern caracara is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [territorial](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal and are harmless if left alone. However, players who get too close to them can be swooped until they flee out of range.
 
 Southern caracara are small, flying animals, and other than getting out of range, being attacked is another complication to capture. They can technically be [[picked up|Animal-capture#bare-hand-capture]], but will thrash and deal damage to a player. Keepers' best option is to bring a [[net gun|Animal-capture#slingshot-net]] and ammunition, and net an eagle before it sees them.
 
