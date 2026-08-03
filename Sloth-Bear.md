@@ -4,7 +4,7 @@ _(image by: )_
 The **Sloth bear** is a [large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [bear](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#bear) native to [[East Asia|List-of-animals-by-region#asia]].
 
 ## Spawning and taming
-Sloth bear are [rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [[dry forest|List-of-animals-by-biome#dry forest]] biomes. They always spawn individually. They have a 1:2 sex ratio and are not sexually dimorphic.
+Sloth bear are [rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [[dry forest|List-of-animals-by-biome#dry forest]] biomes. They spawn alone. Male and females are equally likely to spawn, and are not sexually dimorphic.
 
 The Sloth bear is a [slow](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [aggressive](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal and will attempt to prey on the player. They pursue prey until it is dead, and will actively chase a player until they can no longer reach them.
 
