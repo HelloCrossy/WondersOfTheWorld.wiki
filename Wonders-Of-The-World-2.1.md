@@ -5,13 +5,15 @@ Wonders Of The World 2.1 is the fourth official release of WOTW. It was worked o
 This update contains 4 sponsor animals, from CinnamonGames, QueenOfGanymede & ClimbableChunky. The other animals are assorted favourites.
 
 # Roster
-- [[Oryx]]
-- [[Southern Caracara]]
-- [[Gaboon Viper]]
-- [[Kirk's DikDik]]
-- [[Sable Antelope]]
+
 - [[African Water Buffalo]]
+- [[Kirk's DikDik]]
+- [[Oryx]]
+- [[Sable Antelope]]
+- [[Southern Caracara]]
 - [[Honey Badger]]
+- [[Gaboon Viper]]
+- [[Rufous Elephant Shrew]]
 
 
 Additionally, there were remodels & edits for the Squirrel Monkey, Spectacled Caiman, Warthog & Eurasian Hamster, aswell as new babies for the Kiwi and Eurasian Hamster.
