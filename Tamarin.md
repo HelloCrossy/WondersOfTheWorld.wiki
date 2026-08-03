@@ -5,11 +5,11 @@ _(image by: Arty)_
 The **Tamarin** is a [tiny](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [primate](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#primate) native to [[South America|List-of-animals-by-region#south-america]].
 
 ## Spawning and taming
-Tamarin are an [uncommon](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [[wet rainforest|List-of-animals-by-biome#wet-rainforest]] (all) [[dry rainforest|List-of-animals-by-biome#dry-rainforest]] (Cotton-top, Geoffrey's) biomes. They spawn in groups of 2-4. They have a 1:2 sex ratio, and are not sexually dimorphic.
+Tamarin are an [uncommon](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [[wet rainforest|List-of-animals-by-biome#wet-rainforest]] biomes. They spawn in groups of 2-4. Male and females are equally likely to spawn, and are not sexually dimorphic.
 
-The Tamarin is a [fast](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [neutral](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal.
+The Tamarin is a [fast](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [timid](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal, meaning they are wary of the player and will flee from them on sight until cornered or captured.
 
-Tamarin are one of the least difficult animals to capture. Once found, they can be picked up and moved with ease by the player without any tranquilizing or extra items.
+Tamarins are one of the least difficult animals to capture. Once found, they can be picked up and moved with ease by the player without any tranquilizing or extra items.
 
 The Tamarin can be tamed with [omnivore kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Kibble). 
 
@@ -18,7 +18,7 @@ Tamarin have 4 hearts (8 points) of health, can deal 0.5 heart (1 points) of dam
 
 The Tamarin is a [tiny](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animal with pint-sized food needs. With the exception of animal byproducts and some toxic fruits, omnivorous animals can eat almost every food in the game, including cooked meat and prepared foods.
 
-Tamarin can use [[pineapple pinata|Blocks#pineapple-pinata]], [[puzzle feeder|Blocks#puzzle-feeder]], [[rope|Blocks#rope]], [[branch|Blocks#Branch]], [[ball pit|Blocks#ball-pit]], and [[apple ice treat|Blocks#Ice-treat]] enrichment items.
+Tamarin can use [[vine|Blocks#vine]], [[branch|Blocks#branch]], [[pineapple pinata|Blocks#pineapple-pinata]], [[rope|Blocks#Rope]], [[scented ball|Blocks#Scented-ball]], [[tire swing|Blocks#tire-swing]], [[hanging browsee|Blocks#hanging-browse]], [[puzzle feeder|Blocks#puzzle-feeder]], [[wind chimes|Blocks#wind-chimes]], [[bamboo feeder|Blocks#bamboo-feeder]], [[apple ice treat|Items#apple ice treat]] and [[scratching post|Blocks#Scratching-post]] enrichment items.
 
 The Tamarin is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with **melon slice**. As tiny-sized animals they have a [gestation period](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 24000 ticks, and give birth to 1-3 babies that will take 2 minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
