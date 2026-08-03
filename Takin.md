@@ -4,22 +4,22 @@ _(image by: )_
 The **Takin** is a [large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [ungulate](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#ungulates-and-hoofstock) native to [[East Asia|List-of-animals-by-region#asia]].
 
 ## Spawning and taming
-Takin are [rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [[temperate alpine|List-of-animals-by-biome#temperate alpine]] biomes. They always spawn in groups of 2-4 animals. They have a 1:2 sex ratio and are not sexually dimorphic.
+Takin are [rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [[temperate alpine|List-of-animals-by-biome#temperate alpine]] biomes. They always spawn in groups of 2-4 animals. They have a 1:3 sex ratio and are not sexually dimorphic.
 
-The Takin is a [slow](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [defensive](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal; will retaliate against players who attack them. They also react aggressively towards players in the vicinity of their offspring.
+The Takin is a [slow](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [neutral](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal; they will not attack the player unless their young are threatened.
 
 Takin can be captured and transported with [capture cages](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#capture-cage).
 
 The Takin can be tamed with [herbivore kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Kibble).
 
 ## Care
-Takin have 16 hearts (32 points) of health, can deal 2 hearts (4 points) of damage, and drop 1 [large meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Large-Meat) and 2 leather upon death. 
+Takin have 15 hearts (30 points) of health, can deal 0.5 hearts (1 point) of damage, and drop 2 [large meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Large-Meat) and 1 leather upon death. 
 
 Takin are [large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with a sizeable hunger bar. They eat a [[herbivore|Diets#Herbivore]] diet, consisting of diverse fruit, vegetables and roughage.
 
-Takin can use [[scratching post|Blocks#Scratching-post]], [[salt lick|Blocks#Salt-lick]], and [[apple ice treat|Blocks#Ice-treat]] enrichment items.
+Takin can use [[scratching post|Blocks#Scratching-post]], [[salt lick|Blocks#Salt-lick]],[[hanging browse|Blocks#Hanging-browse]], [[sprinkler|Blocks#Sprinkler]] and [[apple ice treat|Blocks#Ice-treat]] enrichment items.
 
-Takin are a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with **hay bales**. As large-sized animals they have a [gestation period](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 72000 ticks, and give birth to 1 calf that will take 6 minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
+Takin are a [low](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with **hay blocks**. As large-sized animals they have a [gestation period](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 72000 ticks, and give birth to 1 calf that will take 6 minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
 ## Exhibit building
 (note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)
