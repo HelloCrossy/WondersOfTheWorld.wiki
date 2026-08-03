@@ -4,9 +4,9 @@ _(image by: )_
 The **Emu** is a [large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [ratite](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#ratites) native to [[Australia|List-of-animals-by-region#australia]].
 
 ## Spawning and taming
-Emu are an [uncommon](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [[dry savanna biomes|List-of-animals-by-biome#dry savanna]] & [[wet savanna biomes|List-of-animals-by-biome#wet savanna]]. They spawn in groups of 3-5.Males & females are equally as likely to spawn and are not sexually dimorphic.
+Emu are an [common](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [[wet savanna biomes|List-of-animals-by-biome#wet savanna]]. They spawn in groups of 3-5. Males & females are equally as likely to spawn and are not sexually dimorphic.
 
-Emu are [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [territorial](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animals and are harmless if left alone. However, players who get too close to them will become easy prey to these deadly felines.
+Emu are [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [defensive](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animals; they will acknowledge players, but not attack them unless hit. They also react aggressively towards players in the vicinity of their offspring
 
 Keepers should be sure to bring a [tranquiliser gun](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#tranquilizer-gun) and darts to subdue these towering, territorial animals. Emu can be captured and transported with [capture cages](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#capture-cage). 
 
@@ -17,13 +17,12 @@ Emu have 14 hearts (28 points) of health, can deal 2.5 hearts (5 points) of dama
 
 The Emu is a [large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animal with a sizeable hunger bar. They eat an [[omnivore|Diets#omnivore]] diet. With the exception of animal byproducts and some toxic fruits, omnivorous animals can eat almost every food in the game, including cooked meat and prepared foods.
 
-Emu can use [[boomer ball|Blocks#boomer-ball]], [[sprinkler|Blocks#Sprinkler]], and [[apple ice treat|Blocks#Ice-treat]] enrichment items.
+Emu can use [[scented ball|Blocks#scented-ball]], [[sprinkler|Blocks#Sprinkler]], [[hanging browse|Blocks#hanging-browse]], and [[apple ice treat|Blocks#Ice-treat]] enrichment items.
 
 The Emu is a [high](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with [brown rat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#animal-drops). As large-sized animals they have a [gestation period](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 72000 ticks, and lay 1-5 eggs. Their chicks will take 6 minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
 ## Exhibit building
 (note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)
-
 
 ## Variants
 Emu have 4 natural variants: Rockwall, Bruny, Rottnest and Howe. Beddara, an albino variant, is breed-only and does not spawn naturally.
