@@ -4,9 +4,9 @@ The **Hammerkop** is a [small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-
 
 
 ## Spawning and taming
-Hammerkop are an [uncommon](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [[wet savanna|List-of-animals-by-biome#wet-savanna]] biomes. They spawn in groups of 2-3. They have a sex ratio of 1:2.
+Hammerkop are a [common](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [[dry grassland|List-of-animals-by-biome#dry-grassland]] and [[wet savanna|List-of-animals-by-biome#wet-savanna]] biomes. They spawn in groups of 3-5. Male and females are equally as likely to spawn and are not sexually dimorphic.
 
-The Hammerkop is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [neutral](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal.
+The Hammerkop is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [neutral](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal; they are aware of the player, but generally unbothered by their presence unless their offspring are attacked.
 
 Hammerkop are one of the least difficult animals to capture. Once found, they can be picked up and moved with ease by the player without any tranquilizing or extra items.
 
@@ -17,7 +17,7 @@ Hammerkop have 4 hearts (8 points) of health, can deal 0.5 heart (1 points) of d
 
 The Hammerkop is a [small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animal with modest food needs. They eat an [[piscivore|Diets#piscivore]] diet, consisting of fish.
 
-Hammerkop can use [[perching-block|Blocks#perching-block]], [[branch|Blocks#branch]], [[pineapple pinata|Blocks#pineapple-pinata]] and [[sprinkler|Blocks#Sprinkler]] enrichment items.
+Hammerkop can use [[perching-block|Blocks#perching-block]], [[branch|Blocks#branch]], [[pineapple pinata|Blocks#pineapple-pinata]], [[rope|Blocks#Rope]], [[scented ball|Blocks#Scented-ball]], [[tire swing|Blocks#tire-swing]], [[hanging browsee|Blocks#hanging-browse]], [[puzzle feeder|Blocks#puzzle-feeder]], [[wind chimes|Blocks#wind-chimes]], [[bamboo feeder|Blocks#bamboo-feeder]] and [[sprinkler|Blocks#Sprinkler]] enrichment items.
 
 The Hammerkop is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with [african lake cichlid](https://github.com/ZAWA-Evolved/ZAWA/wiki/Africa-lake-cichlid). As small-sized animals they have a [gestation period](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 40000 ticks, and lay 3-4 eggs. Their chicks will take 3 1/3 minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
