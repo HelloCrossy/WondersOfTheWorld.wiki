@@ -5,16 +5,16 @@ _(image by: Arty)_
 The **Spectacled caiman** is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [reptile](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#reptiles) native to [[South America|List-of-animals-by-region#south-america]].
 
 ## Spawning and taming
-Spectacled caiman are an [rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [[slow freshwater|List-of-animals-by-biome#slow-freshwater]] biomes. They spawn in groups of 1-2. They have a 1:2 sex ratio and are not sexually dimorphic.
+Spectacled caiman are an [rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawn in [[slow freshwater|List-of-animals-by-biome#slow-freshwater]] biomes. They spawn in groups of 1-2. Male and females are equally as likely to spawn and are not sexually dimorphic.
 
-Spectacled caiman are [slow](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [territorial](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animals and are harmless if left alone. However, players who get too close to them will become easy prey to these deadly felines.
+Spectacled caiman are [slow](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [territorial](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animals and are harmless if left alone. However, players who get too close to them will become easy prey to these prehistoric reptiles.
 
 Keepers should be sure to bring a [tranquiliser gun](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#tranquilizer-gun) and darts to subdue these slow but territorial predators. Spectacled caiman can be captured and transported with either [capture nets](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#capture-net) or [capture cages](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#capture-cage).
 
 Spectacled caiman can be tamed with [carnivore kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Kibble).
 
 ## Care
-Spectacled caiman have 1 hearts (22 points) of health, can deal 3 heart (6 points) of damage, and drop 2 [medium meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Medium-Meat) upon death. 
+Spectacled caiman have 12 hearts (24 points) of health, can deal 3 heart (6 points) of damage, and drop 2 [medium meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Medium-Meat) and 1 bone upon death. 
 
 The Spectacled caiman is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animal with moderate food needs. They eat a [[small carnivore|Diets#Small-carnivore]] diet, consisting of small animal prey.
 
