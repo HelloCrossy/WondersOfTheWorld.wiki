@@ -17,7 +17,7 @@ Manakin have 3 hearts (6 points) of health, can deal 0.5 heart (1 points) of dam
 
 The Manakin is a [tiny](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animal with pint-sized food needs. They eat an [[frugivore|Diets#frugivore]] diet, consisting of fruit, seeds and grain.
 
-Manakin can use [[perching-block|Blocks#perching-block]], [[branch|Blocks#branch]], [[pineapple pinata|Blocks#pineapple-pinata]] and [[sprinkler|Blocks#Sprinkler]] enrichment items.
+Manakin can use [[perching-block|Blocks#perching-block]], [[branch|Blocks#branch]], [[pineapple pinata|Blocks#pineapple-pinata]], [[rope|Blocks#Rope]], [[scented ball|Blocks#Scented-ball]], [[tire swing|Blocks#tire-swing]], [[hanging browsee|Blocks#hanging-browse]], [[puzzle feeder|Blocks#puzzle-feeder]], [[wind chimes|Blocks#wind-chimes]], [[bamboo feeder|Blocks#bamboo-feeder]] and [[sprinkler|Blocks#Sprinkler]] enrichment items.
 
 The Manakin is a [high](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with **melon seeds**. As tiny-sized animals they have a [gestation period](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 24000 ticks, and lay 1-3 eggs. Their chicks will take 2 minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
