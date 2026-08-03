@@ -49,6 +49,19 @@ Release 2.1
 - [[Rufous Elephant Shrew]]
 
 Release 2.2
+- `REDACTED`
+- `REDACTED`
+- `REDACTED`
+- `REDACTED`
+- `REDACTED`
+- `REDACTED`
+- `REDACTED`
+- `REDACTED`
+- `REDACTED`
+- `REDACTED`
+- `REDACTED`
+- `REDACTED`
+
 
 ### Ambients
 * [[Discus Fish]]
@@ -56,4 +69,5 @@ Release 2.2
 * [[Tetra]]
 * [[Flowerhorn Cichlid]]
 * [[Killifish]]
+* `REDACTED`
 
