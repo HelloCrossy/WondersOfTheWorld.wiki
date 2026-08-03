@@ -17,7 +17,7 @@ Takin have 15 hearts (30 points) of health, can deal 0.5 hearts (1 point) of dam
 
 Takin are [large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animals with a sizeable hunger bar. They eat a [[herbivore|Diets#Herbivore]] diet, consisting of diverse fruit, vegetables and roughage.
 
-Takin can use [[scratching post|Blocks#Scratching-post]], [[salt lick|Blocks#Salt-lick]],[[hanging browse|Blocks#Hanging-browse]], [[sprinkler|Blocks#Sprinkler]] and [[apple ice treat|Blocks#Ice-treat]] enrichment items.
+Takin can use [[scratching post|Blocks#Scratching-post]], [[salt lick|Blocks#Salt-lick]], [[hanging browse|Blocks#Hanging-browse]], [[sprinkler|Blocks#Sprinkler]] and [[apple ice treat|Blocks#Ice-treat]] enrichment items.
 
 Takin are a [low](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with **hay blocks**. As large-sized animals they have a [gestation period](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 72000 ticks, and give birth to 1 calf that will take 6 minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
 
