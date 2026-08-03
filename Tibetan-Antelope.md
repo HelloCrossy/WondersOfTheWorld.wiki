@@ -1,25 +1,25 @@
 _(image by: )_
 
 
-The **Tibetan antelope** is a [large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [ungulate](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#ungulates-and-hoofstock) native to [[East Asia|List-of-animals-by-region#asia]].
+The **Tibetan antelope** is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [ungulate](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#ungulates-and-hoofstock) native to [[East Asia|List-of-animals-by-region#asia]].
 
 ## Spawning and taming
-Tibetan antelope are [super rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [[cold grasslands|List-of-animals-by-biome#cold grasslands]] biomes. They always spawn in groups of 3-4 animals. They have a 1:3 sex ratio and are sexually dimorphic.
+Tibetan antelope are [rare](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [[cold grasslands|List-of-animals-by-biome#cold grasslands]] biomes. They always spawn in groups of 3-4 animals. They have a 1:5 sex ratio and are sexually dimorphic.
 
-The Tibetan antelope is a [fast](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [neutral](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal; they are aware of the player, but generally unbothered by their presence unless their offspring are attacked.
+The Tibetan antelope is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed, [neutral](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal; they are aware of the player, but generally unbothered by their presence unless their offspring are attacked.
 
-Tibetan antelope can be captured and transported with [capture cages](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#capture-cage).
+Tibetan antelope can be captured and transported with either [capture nets](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#capture-nets) or [capture cages](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#capture-cage).
 
 The Tibetan antelope can be tamed with [herbivore kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Kibble).
 
 ## Care
-Tibetan antelope have 12 hearts (24 points) of health, can deal 1 hearts (4 points) of damage, and drop 1 [large meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Large-Meat) and 1 leather upon death. 
+Tibetan antelope have 14 hearts (28 points) of health, can deal 0.5 hearts (1 points) of damage, and drop 2 [medium meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Medium-Meat), 2 bones and 1 leather upon death. 
 
-The Tibetan antelope is a [large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animal with a sizeable hunger bar. They eat a [[herbivore|Diets#Herbivore]] diet, consisting of diverse fruit, vegetables and roughage.
+The Tibetan antelope is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animal with moderate food needs. They eat a [[herbivore|Diets#Herbivore]] diet, consisting of diverse fruit, vegetables and roughage.
 
-Tibetan antelope can use [[scratching post|Blocks#Scratching-post]], [[salt lick|Blocks#Salt-lick]], [[sprinkler|Blocks#Sprinkler]], and [[apple ice treat|Blocks#Ice-treat]] enrichment items.
+Tibetan antelope can use [[scratching post|Blocks#Scratching-post]], [[salt lick|Blocks#Salt-lick]], [[hanging browse|Blocks#Hanging-browse]], [[sprinkler|Blocks#Sprinkler]] and [[apple ice treat|Blocks#Ice-treat]] enrichment items.
 
-The Tibetan antelope is a [low](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with **oak leaves**. As large-sized animals they have a [gestation period](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#gestation) of 72000 ticks, and give birth to 1 calf that will take 6 minecraft days to [reach adulthood](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding#growth-times).
+The Tibetan antelope is a [low](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fertility species, and can be bred with **Oak leaves**. As medium-sized animals they have a [[gestation time|Animal-breeding#gestation]] of 56000 ticks, and give birth to 1 calf that will take 4 2/3 minecraft days to [[reach adulthood|Animal-breeding#growth-times]].
 
 ## Exhibit building
 (note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)
