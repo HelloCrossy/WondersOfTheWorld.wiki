@@ -6,7 +6,7 @@ The **Lowland nyala** is a [large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Ani
 ## Spawning and taming
 Nyala are [uncommon](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#rarity) spawns in [[wet savanna|List-of-animals-by-biome#wet savanna]] biomes. They always spawn in groups of 3-4 animals. They have a 1:5 sex ratio and are sexually dimorphic.
 
-The Nyala is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed,  [neutral](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal; they will not attack the player unless their young are threatened.
+The Nyala is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed) speed,  [neutral](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament) animal; they are aware of the player, but generally unbothered by their presence unless their offspring are attacked
 
 Nyala can be captured and transported with [capture cages](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#capture-cage).
 
