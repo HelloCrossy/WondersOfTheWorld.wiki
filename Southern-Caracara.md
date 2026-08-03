@@ -11,12 +11,12 @@ The Southern caracara is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/An
 
 Southern caracara are small, flying animals, and other than getting out of range, being attacked is another complication to capture. They can technically be [[picked up|Animal-capture#bare-hand-capture]], but will thrash and deal damage to a player. Keepers' best option is to bring a [[net gun|Animal-capture#slingshot-net]] and ammunition, and net an eagle before it sees them.
 
-Southern caracara can be tamed with [[carnivore kibble|Animal-stats#kibble]]. 
+Southern caracara can be tamed with [carnivore kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Kibble).
 
 ## Care
 Southern caracara have 7 hearts (14 points) of health, can deal 2 heart (4 points) of damage, and drop 2 [small meat](https://github.com/ZAWA-Evolved/ZAWA/wiki/Small-Meat) and 2 feathers upon death. 
 
-The Southern caracara is a [small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animal with modest food needs. They eat a [[scavenger|Diets#insectivore]] diet, consisting of various carrion and meats.
+The Southern caracara is a [small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) animal with modest food needs. They eat a [[scavenger|Diets#scavenger]] diet, consisting of various carrion and meats.
 
 Southern caracara can use [[perching-block|Blocks#perching-block]], [[branch|Blocks#branch]], [[rope|Blocks#Rope]], [[scented ball|Blocks#Scented-ball]], [[beef ice treat|Blocks#ice-treat]] and [[sprinkler|Blocks#Sprinkler]] enrichment items.
 
