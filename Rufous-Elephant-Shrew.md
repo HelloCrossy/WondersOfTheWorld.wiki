@@ -1,4 +1,7 @@
-_(image by:)_
+
+<img width="1020" height="581" alt="image" src="https://github.com/user-attachments/assets/a637726d-d559-4f44-a850-2f07a3bdfb0e" />
+
+_(image by:Judas8164)_
 
 The **Rufous elephant shrew** is a [tiny](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [rodent](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#rodent) native to [[Africa|List-of-animals-by-region#africa]].
 
