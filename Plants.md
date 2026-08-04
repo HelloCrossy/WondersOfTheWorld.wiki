@@ -10,7 +10,9 @@ Most plants can be placed on either dirt, grass, podzol, or sand. Most plants ca
 
 # Terrestrial Plants
 
-*(image by)*
+<img width="480" height="270" alt="image" src="https://github.com/user-attachments/assets/dda215eb-0daa-4901-ac89-55590b4a1d7e" />
+
+*(image by Judas8164)*
 
 ### Weeds
 A grassy plant, handy for variation amongst grass and other foliage.
