@@ -1,7 +1,7 @@
 
 **Plants** are decorative blocks added by ZAWA: Evolved & WOTW. 
 
-WOTW plants are all craftable and do not currently spawn naturally. If the player is starting a new world, or is not in a biome where a desired plant spawns, they may be able to obtain one from a [[botanist]].
+WOTW plants are all craftable and do not currently spawn naturally. If the player is starting a new world, or is not in a biome where a desired plant spawns, they may be able to obtain one from a [botanist](https://github.com/ZAWA-Evolved/ZAWA/wiki/Botanist).
 
 Plants are a great way to decorate zoos, gardens and walkways, as well as making realistic enclosures. Some plants also have additional functionality, such as cactus growing fruit.
 
