@@ -5,41 +5,61 @@ This is a list of animals by temperament.
 ### **Timid**
 ***
 
-* [Kiwi](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Kiwi)
-* [Mouse Deer](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Mouse-Deer)
-* [Hoopoe](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Eurasian-Hoopoe)
-* [Eurasian Hamster](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Eurasian-Hamster)
+* [[Western Lowland Bongo]]
+* [[Kiwi]]
+* [[Mouse Deer]]
+* [[Eurasian Hamster]]
+* [[Tamarin]]
+* [[Manakin]]
+* [[Kirk's DikDik]]
+* [[Rufous Elephant Shrew]]
 
 ### **Neutral**
 ***
 
-* [Tibetan Antelope](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Tibetan-Antelope)
-* [Saiga Antelope](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Saiga-Antelope)
-* [Fennec Fox ](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Fennec-Fox)
+* [[Takin]]
+* [[Lowland Nyala]]
+* [[Tibetan Antelope]]
+* [[Saiga Antelope]]
+* [[Fennec Fox]]
+* [[Eurasian Hoopoe]]
+* [[Squirrel Monkey]]
+* [[Guanaco]]
+* [[Hammerkop]]
+* [[Quetzal]]
+* [[Oryx]]
+* [[Gaboon Viper]]
 
 ### **Defensive**
 ***
 
-* [Lowland Nyala](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Lowland-Nyala)
-* [Bongo](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Bongo)
-* [Takin](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Takin)
+* [[Emu]]
+* [[Pallas Cat]]
+* [[Warthog]]
+* [[Sable Antelope]]
 
 ### **Territorial**
 ***
 
-* [Serval](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Serval)
-* [Emu](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Emu)
-* [Margay](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Margay)
-* [Guanaco](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Guanaco)
-* [Spectacled Caiman](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Spectacled-Caiman)
+* [[Serval]]
+* [[Margay]]
+* [[Spectacled Caiman]]
+* [[Pygmy Hippopotamus]]
+* [[African Water Buffalo]]
+* [[Southern Caracara]]
 
 ### **Aggressive**
 ***
 
-
+* [[Sloth Bear]]
+* [[Caracal]]
+* [[Honey Badger]]
      
 ### **Ambient**
 ***
 
-* [Discus](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Discus-Fish)
-* [Oscar](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/Oscars)
+* [[Discus Fish]]
+* [[Oscar]]
+* [[Tetra]]
+* [[Flowerhorn Cichlid]]
+* [[Killifish]]
