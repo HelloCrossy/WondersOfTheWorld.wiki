@@ -42,10 +42,10 @@ Takin have 4 species variants represented in WOTW: The Golden takin, Sichuan tak
     <th width="16%">Baby</th>
   </tr>
   <tr>
-    <td><img width="1920" height="1009" alt="takin" src="https://github.com/user-attachments/assets/c8700f7d-ed50-411e-ba29-8ac25e257d6d" /></td>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/15132dd8-d8a3-49cd-8dd0-a15bf3a786c8"></td>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/15132dd8-d8a3-49cd-8dd0-a15bf3a786c8"></td>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/85313243-2a16-4364-a823-3d457a02306e"></td>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/6f7c1b2d-422b-4d65-a2a5-3d5603ce84a3"></td>
+    <td><img width="320" height="206" alt="takin" src="https://github.com/user-attachments/assets/f995674e-f06f-4482-bfc5-1946fee6cb24" /></td>
+    <td><img width="320" height="206" alt="takin(1)" src="https://github.com/user-attachments/assets/a677cbc8-9313-4f57-ba3a-1627f6e5ac39" /></td>
+    <td><img width="320" height="206" alt="takin" src="https://github.com/user-attachments/assets/2051a3b1-67ff-412f-a3fc-d26a8919dfd6" /></td>
+    <td><img width="320" height="206" alt="takin(2)" src="https://github.com/user-attachments/assets/9ff70039-26cc-4ba6-a429-066a54fb9d72" /></td>
+    <td><img width="320" height="206" alt="takin(1)" src="https://github.com/user-attachments/assets/1bcbac7e-1647-4e8a-a0e1-8fd4129b3d44" /></td>
   </tr>
 </table>
