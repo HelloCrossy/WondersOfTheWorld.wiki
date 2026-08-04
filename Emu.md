@@ -1,4 +1,7 @@
-_(image by: )_
+
+<img width="960" height="541" alt="image" src="https://github.com/user-attachments/assets/21ee0ef4-a09c-4a5e-81cf-9ecf1a82b12b" />
+
+_(image by: Judas8164)_
 
 
 The **Emu** is a [large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [ratite](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#ratites) native to [[Australia|List-of-animals-by-region#australia]].
