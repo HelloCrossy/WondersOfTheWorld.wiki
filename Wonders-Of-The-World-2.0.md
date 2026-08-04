@@ -6,7 +6,7 @@ This update contains 2 sponsor animals, from Shoresy & Gizmo. The other animals 
 
 # Roster
 - [[Warthog]]
-- [[Pygmy Hippo]]
+- [[Pygmy Hippopotamus]]
 - [[Hammerkop]]
 - [[Quetzal]] (Crested, Golden Headed, Pavonine, Resplendent, White Tipped)
 
