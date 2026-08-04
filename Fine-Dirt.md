@@ -11,4 +11,4 @@ Fine dirt is crafted with **2x dirt and 2x coarse dirt.** This recipe yields **4
 
 | Ingredients | Crafting Recipe |
 | --- | --- |
-| Coarse Dirt +<br>Dirt | ![](https://github.com/user-attachments/assets/677267d5-b4f9-40ac-9be2-2a1312cece74) |
+| Coarse Dirt +<br>Dirt | <img width="305" height="161" alt="image" src="https://github.com/user-attachments/assets/4c5defdb-06d2-42a1-8eae-fc40732fdf46" /> |
