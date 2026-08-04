@@ -1,125 +1,26 @@
-Plants are decorative blocks added by ZAWA:Evolved.
 
-All plants generate naturally on worldgen if ZAWA:Evolved is installed. If the player is starting a new world, or is not in a biome where a desired plant spawns, they may be able to obtain one from a botanist.
+**Plants** are decorative blocks added by ZAWA: Evolved & WOTW. 
 
-Plants are a great way to decorate zoos, gardens and walkways, as well as making realistic enclosures. Some plants also have additional functionality, such as cactus spiking and even growing fruit.
+WOTW plants are all craftable and do not currently spawn naturally. If the player is starting a new world, or is not in a biome where a desired plant spawns, they may be able to obtain one from a [[botanist]].
 
-Most plants can be placed on either dirt/grass/podzol, or sand. Most plants can also be placed on [mulch](https://github.com/ZAWA-Evolved/ZAWA/wiki/Mulch). Aquatic plants and corals can also be placed on stone, wood, gravel and log blocks.
+Plants are a great way to decorate zoos, gardens and walkways, as well as making realistic enclosures. Some plants also have additional functionality, such as cactus growing fruit.
 
-Aquatic Plants
+Most plants can be placed on either dirt, grass, podzol, or sand. Most plants can also be placed on [[fine dirt]], [[fine sand]] & [[textured dirt]].
 
-Freshwater
 
-(image by Arzher)
+# Terrestrial Plants
 
-Amazon sword
+*(image by)*
 
-An aquatic plant that spawns in jungle biomes.
+### Weeds
+A grassy plant, handy for variation amongst grass and other foliage.
 
-Duckweed
+### Savannah Bush
+A savannah plant, used for enclosure decoration.
 
-A floating, aquatic plant that spawns in forest and dark forest biomes.
+### Brush Grass
+A grassy plan, handy for variation amongst grass and other foliage.
 
-Hornwort
+### Small Johnson Grass
+The smaller version of ZAWA's [Johnson Grass](https://github.com/ZAWA-Evolved/ZAWA/wiki/Plants#johnson-grass)
 
-A tall, aquatic plant that spawns in jungle, dark oak, forest, and savanna biomes.
-
-Java moss
-
-An aquatic plant that spawns in jungle, dark forest, forest, and savanna biomes.
-
-Red myrio
-
-A tall, aquatic plant that spawns in jungle and forest biomes.
-
-Red root floater
-
-A floating, aquatic plant that spawns in forest, dark forest, and taiga biomes.
-
-Water hawthorne
-
-A floating, aquatic plant that spawns in plains and savanna biomes.
-
-Water hyacinth
-
-A floating, aquatic plant that spawns in jungle biomes.
-
-Water lettuce
-
-A floating, aquatic plant that spawns in jungle and dark forest biomes.
-
-Saltwater and corals
-
-Brain coral
-
-Branch coral
-
-Condy anemone
-
-Coral plates
-
-Coral rocks
-
-Haitian reef anemone
-
-Purple urchin
-
-Staghorn coral
-
-Striped colonial anemone
-
-Tropical urchin
-
-Turtle grass
-
-Terrestrial Plants
-
-(image by FrogMan)
-
-Agavoid
-
-An arid plant that spawns in desert and badlands biomes.
-
-Arctic moss
-
-An arctic plant that spawns in snowy biomes.
-
-Arctic poppy
-
-An arctic plant that spawns in snowy biomes.
-
-[Bamboo](https://github.com/ZAWA-Evolved/ZAWA/wiki/Bamboo)
-
-Black bamboo is a temperate plant that spawns in dark forest and taiga biomes.
-Yellow bamboo is a temperate plant that spawns in forest and mountain biomes.
-Bromeliad
-
-Red bromeliad is a tropical plant that spawns in jungle, beach, and swamp biomes.
-Yellow bromeliad is a tropical plant that spawns in jungle, beach, and swamp biomes.
-[Eucalyptus tree](https://github.com/ZAWA-Evolved/ZAWA/wiki/Eucalyptus-tree)
-
-A tall, grassland plant that spawns in plains and savanna biomes.
-
-Fan palm
-
-A tall, tropical plant that spawns in jungle, beach, and swamp biomes.
-
-Golden barrel cactus
-
-An arid plant that spawns in desert and badlands biomes.
-
-Johnson grass
-
-A tall, grassland plant that spawns in plains and savanna biomes.
-
-Kochia
-
-An arid plant that spawns in desert and badlands biomes.
-
-[Prickly pear cactus](https://github.com/ZAWA-Evolved/ZAWA/wiki/Prickly-pear-cactus)
-
-A tall, arid plant that spawns in desert and badlands biomes.
-
-Violet
-
-A temperate plant that spawns in forest, dark forest, taiga, and mountain biomes.
