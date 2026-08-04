@@ -1,4 +1,8 @@
-_(image by: )_
+
+<img width="960" height="541" alt="image" src="https://github.com/user-attachments/assets/b9967484-df28-4179-9a25-7621a338c988" />
+
+
+_(image by: w.fel1pe)_
 
 
 The **Western lowland bongo** is a [large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [ungulate](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#ungulates-and-hoofstock) native to [[Africa|List-of-animals-by-region#africa]].
