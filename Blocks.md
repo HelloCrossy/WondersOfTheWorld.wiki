@@ -81,15 +81,28 @@ Some decorative blocks, like fences and lamps, may have additional functions, ju
 ### Landscaping
 
 - [[Cracked Stone]]
-- Cracked Stone Slab
-- Cracked Stone Stairs
+   - Cracked Stone Slab
+   - Cracked Stone Stairs
 - [[Mossy Cracked Stone]]
+   - Mossy Cracked Stone Slab
+   - Mossy Cracked Stone Stairs
 - [[Light Cracked Stone]]
+   - Light Cracked Stone Slab
+   - Light Cracked Stone Stairs
 - [[Mesa Cracked Stone]]
+   - Mesa Cracked Stone Slab
+   - Mesa Cracked Stone Stairs
 - [[Desert Cracked Stone]]
+   - Desert Cracked Stone Slab
+   - Desert Cracked Stone Stairs
 - [[Arctic Cracked Stone]]
+   - Arctic Cracked Stone Slab
+   - Arctic Cracked Stone Stairs
 - [[Fine Dirt]]
 - [[Textured Dirt]]
 - [[Fine Sand]]
 - [[Plants]]
-
+   - Weeds
+   - Brush Grass   
+   - Savanna Bush
+   - Small Johnson Grass
