@@ -1,5 +1,5 @@
 
-<img width="1020" height="571" alt="image" src="https://github.com/user-attachments/assets/3dec1ac6-e19c-4933-bba0-661c130a4ff9" />
+<img width="960" height="541" alt="image" src="https://github.com/user-attachments/assets/3dec1ac6-e19c-4933-bba0-661c130a4ff9" />
 
 _(image by:Judas8164)_
 
