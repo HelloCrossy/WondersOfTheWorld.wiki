@@ -44,9 +44,9 @@ Bars can be crafted into **six bar slabs** with **3x bars.** Bar slabs are versa
 
 **Black Wire bars** have dark, powder-coated, thin bars.
 
-Eight black wire bars can be crafted with **8x [Wire Bars](#wire-bars) around 1x Black Dye.**
+Eight black wire bars can be crafted with **2x [Wire fence](https://github.com/ZAWA-Evolved/ZAWA/wiki/Bars#wire-bars) crossed with 2x [Acrylic fence](https://github.com/ZAWA-Evolved/ZAWA/wiki/Bars#acrylic-bars).**
 
 | Ingredients | Crafting Recipe |
 | --- | --- |
-| Wire Bars + <br>Black Dye | ![](https://github.com/user-attachments/assets/8b15139d-40a9-49bc-90e9-8c689104ed01) |
+| Wire Fence + <br>Acrylic Fence | ![](https://github.com/user-attachments/assets/8b15139d-40a9-49bc-90e9-8c689104ed01) |
 
