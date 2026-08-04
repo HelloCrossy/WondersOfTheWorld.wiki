@@ -40,10 +40,10 @@ Fennec fox have 3 natural variants: Moroccan, Mauritanian & Sudanese. There is a
     <th width="16%">Baby</th>
   </tr>
   <tr>
-    <td><img width="480" height="152" alt="fennec_fox" src="https://github.com/user-attachments/assets/5048a721-ecea-4448-918e-96ecd152f384" /></td>
-    <td><img width="480" height="152" alt="fennec_fox(1)" src="https://github.com/user-attachments/assets/02345c2d-bd6d-487b-a8f1-ce530af7777f" /></td>
-    <td><img width="480" height="152" alt="fennec_fox(2)" src="https://github.com/user-attachments/assets/71608349-7192-4c65-aa17-f707b12e0788" /></td>
-    <td><img width="480" height="152" alt="fennec_fox(3)" src="https://github.com/user-attachments/assets/9d4bec37-842d-4da3-9021-56bf3c1592f8" /></td>
+    <td><img width="480" height="132" alt="fennec_fox" src="https://github.com/user-attachments/assets/5048a721-ecea-4448-918e-96ecd152f384" /></td>
+    <td><img width="480" height="132" alt="fennec_fox(1)" src="https://github.com/user-attachments/assets/02345c2d-bd6d-487b-a8f1-ce530af7777f" /></td>
+    <td><img width="480" height="132" alt="fennec_fox(2)" src="https://github.com/user-attachments/assets/71608349-7192-4c65-aa17-f707b12e0788" /></td>
+    <td><img width="480" height="132" alt="fennec_fox(3)" src="https://github.com/user-attachments/assets/9d4bec37-842d-4da3-9021-56bf3c1592f8" /></td>
     <td><img width="480" height="112" alt="fennec_fox(4)" src="https://github.com/user-attachments/assets/e18e9089-7028-4ce8-959c-6f6373dfdee7" /></td>
   </tr>
 </table>
