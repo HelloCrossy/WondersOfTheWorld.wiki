@@ -1,7 +1,7 @@
 
 <img width="960" height="541" alt="image" src="https://github.com/user-attachments/assets/3dec1ac6-e19c-4933-bba0-661c130a4ff9" />
 
-_(image by:Judas8164)_
+_(image by: Judas8164)_
 
 The **Honey badger** is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [mustelid](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#mustelid) native to [[Africa|List-of-animals-by-region#africa]].
 
