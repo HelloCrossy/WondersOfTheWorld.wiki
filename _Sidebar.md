@@ -11,6 +11,7 @@
 ### [[Blocks]]
 - [[Bars]]
 - [[Decorative blocks|Blocks#decorative-blocks]]
+- [[Landscaping blocks|Blocks#landscaping]]
 - [[Plants]]
 - [[Plush|Animal-plush]]
 
