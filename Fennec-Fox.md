@@ -40,10 +40,10 @@ Fennec fox have 3 natural variants: Moroccan, Mauritanian & Sudanese. There is a
     <th width="16%">Baby</th>
   </tr>
   <tr>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/9752d98e-f409-4a80-97ac-d9457d042798"></td>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/15132dd8-d8a3-49cd-8dd0-a15bf3a786c8"></td>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/6e78aebe-9330-477d-adf8-bfaa1774f829"></td>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/85313243-2a16-4364-a823-3d457a02306e"></td>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/6f7c1b2d-422b-4d65-a2a5-3d5603ce84a3"></td>
+    <td><img width="480" height="152" alt="fennec_fox" src="https://github.com/user-attachments/assets/5048a721-ecea-4448-918e-96ecd152f384" /></td>
+    <td><img width="480" height="152" alt="fennec_fox(1)" src="https://github.com/user-attachments/assets/02345c2d-bd6d-487b-a8f1-ce530af7777f" /></td>
+    <td><img width="480" height="152" alt="fennec_fox(2)" src="https://github.com/user-attachments/assets/71608349-7192-4c65-aa17-f707b12e0788" /></td>
+    <td><img width="480" height="152" alt="fennec_fox(3)" src="https://github.com/user-attachments/assets/9d4bec37-842d-4da3-9021-56bf3c1592f8" /></td>
+    <td><img width="480" height="112" alt="fennec_fox(4)" src="https://github.com/user-attachments/assets/e18e9089-7028-4ce8-959c-6f6373dfdee7" /></td>
   </tr>
 </table>
