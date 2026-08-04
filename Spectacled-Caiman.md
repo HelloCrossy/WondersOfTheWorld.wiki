@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/5cc255a9-d09b-4bda-ab73-c2ef4712e6bb)
+<img width="960" height="541" alt="image" src="https://github.com/user-attachments/assets/7f914e37-1797-4714-b435-41427468cc8c" />
 _(image by: Arty)_
 
 
