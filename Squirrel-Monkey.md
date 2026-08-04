@@ -1,4 +1,7 @@
-_(image by: )_
+
+<img width="960" height="541" alt="image" src="https://github.com/user-attachments/assets/986a46d8-b0c8-4cc0-8b19-7cee92323ef9" />
+
+_(image by: Judas8164)_
 
 
 The **Squirrel monkey** is a [small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [primate](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#primates) native to [[South America|List-of-animals-by-region#south-america]].
