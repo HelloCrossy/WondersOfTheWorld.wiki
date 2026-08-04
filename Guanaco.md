@@ -1,7 +1,7 @@
 
-<img width="1020" height="571" alt="image" src="https://github.com/user-attachments/assets/bc5ee918-bedd-4181-b4e6-b10344092741" />
+<img width="960" height="541" alt="image" src="https://github.com/user-attachments/assets/bc5ee918-bedd-4181-b4e6-b10344092741" />
 
-_(image by:Judas8164)_
+_(image by: Judas8164)_
 
 
 The **Guanaco** is a [large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [camelid](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#ungulates-and-hoofstock) native to [[South America|List-of-animals-by-region#south-america]].
