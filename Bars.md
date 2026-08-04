@@ -48,5 +48,5 @@ Eight black wire bars can be crafted with **2x [Wire fence](https://github.com/Z
 
 | Ingredients | Crafting Recipe |
 | --- | --- |
-| Wire Fence + <br>Acrylic Fence | ![](https://github.com/user-attachments/assets/8b15139d-40a9-49bc-90e9-8c689104ed01) |
+| Wire Fence + <br>Acrylic Fence | <img width="313" height="164" alt="image" src="https://github.com/user-attachments/assets/1ea69442-5690-4ff4-97c4-c6df10ab88dd" /> |
 
