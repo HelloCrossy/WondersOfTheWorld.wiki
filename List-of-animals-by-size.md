@@ -20,7 +20,7 @@ This is a list of animals by their size attribute.
 * [[Saiga Antelope]]
 * [[Serval]]
 * [[Caracal]]
-* [[Specetacled Caiman]]
+* [[Spectacled Caiman]]
 * [[Warthog]]
 * [[Pygmy Hippopotamus]]
 
