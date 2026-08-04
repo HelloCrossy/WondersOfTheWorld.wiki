@@ -14,7 +14,7 @@ There are 6 variants of cracked stone, each of which can be used for different e
 
 | Ingredients | Cracked Stone |Cracked Stone Stairs |Cracked Stone Slab |
 | --- | --- | --- | --- |
-| Crafting +<br>Recipie | <img width="305" height="161" alt="image" src="https://github.com/user-attachments/assets/bebaccab-4943-4682-8964-3944621211fd" /> | <img width="305" height="161" alt="image" src="https://github.com/user-attachments/assets/62404a89-c143-42e0-9567-b4ca95d5837b" /> |<img width="305" height="161" alt="image" src="https://github.com/user-attachments/assets/fbf7e4ef-c8d0-45b0-b6c2-10e858db87ae" />|
+| Crafting +<br>Recipie | <img width="255" height="161" alt="image" src="https://github.com/user-attachments/assets/bebaccab-4943-4682-8964-3944621211fd" /> | <img width="255" height="161" alt="image" src="https://github.com/user-attachments/assets/62404a89-c143-42e0-9567-b4ca95d5837b" /> |<img width="255" height="161" alt="image" src="https://github.com/user-attachments/assets/fbf7e4ef-c8d0-45b0-b6c2-10e858db87ae" />|
 |  | Gravel + Stone | Cracked Stone | Cracked Stone |
 
 All types of cracked stone require cracked stone surrounding another block or item.
