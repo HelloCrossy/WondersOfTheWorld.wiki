@@ -1,6 +1,10 @@
 
 **Fine Dirt** is a decorative and landscaping block.
 
+Fine dirt functions identically to vanilla dirt. Players can place plants, saplings and other blocks that would otherwise need dirt or grass on fine dirt and they will place and grow normally.
+
+Since fine dirt does not grow grass, it's a solid alternative to dirt for building enclosures where a zookeeper might want bare soil. It can be mixed with grass for a natural look without being overgrown.
+
 Fine dirt can be used in a variety of ways; for enclosure detail, landscaping, paths and also for general construction and building.
 
 Fine dirt is crafted with **2x dirt and 2x coarse dirt.** This recipe yields **4 fine dirt.**
