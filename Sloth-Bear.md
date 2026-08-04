@@ -1,4 +1,8 @@
-_(image by: )_
+
+<img width="960" height="541" alt="image" src="https://github.com/user-attachments/assets/3374f34d-8994-4781-acd6-33365c691947" />
+
+
+_(image by: Judas8164)_
 
 
 The **Sloth bear** is a [large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [bear](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#bear) native to [[East Asia|List-of-animals-by-region#asia]].
