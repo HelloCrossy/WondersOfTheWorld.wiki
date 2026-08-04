@@ -39,7 +39,7 @@ Takin have 4 species variants represented in WOTW: The Golden takin, Sichuan tak
     <th width="16%">Baby</th>
   </tr>
   <tr>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/9752d98e-f409-4a80-97ac-d9457d042798"></td>
+    <td><img width="1920" height="1009" alt="takin" src="https://github.com/user-attachments/assets/c8700f7d-ed50-411e-ba29-8ac25e257d6d" /></td>
     <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/15132dd8-d8a3-49cd-8dd0-a15bf3a786c8"></td>
     <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/15132dd8-d8a3-49cd-8dd0-a15bf3a786c8"></td>
     <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/85313243-2a16-4364-a823-3d457a02306e"></td>
