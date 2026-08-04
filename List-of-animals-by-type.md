@@ -11,18 +11,23 @@ Short-tailed, big pawed caniform carnivores.
 Feathered bipeds.
 
 * [[Eurasian Hoopoe]]
-* [[Kookaburra]]
 * [[Manakin]]
 * [[Emu]]
 * [[Kiwi]]
+* [[Hammerkop]]
+* [[Quetzal]]
+* [[Southern Caracara]]
 
 ### **Birds of prey**
 Birds with sharp pointy bits and judgmental faces.
+
+* [[Southern Caracara]]
 
 ### **Canine and doglike animals**
 Caniforms and things that look like them.
 
 * [[Fennec Fox]]
+* [[Honey Badger]]
 
 ### **Ratites**
 Prehistoric looking, flightless idiots with wings.
@@ -45,7 +50,10 @@ Cat and cat-adjacent critters.
 Friends with fins.
 
 * [[Discus Fish]]
-* [[Oscars]]
+* [[Oscar]]
+* [[Tetra]]
+* [[Flowerhorn Cichlid]]
+* [[Killifish]]
 
 ### **Invertebrates**
 Cute or creepy? It depends on who you ask!
@@ -55,6 +63,7 @@ Pals with pouches.
 
 ### **Megafauna**
 Very big.
+* [[African Water Buffalo]]
 
 ### **Parrots**
 Birds with hooked beaks and weird feet.
@@ -66,31 +75,37 @@ Water bears.
 Things with thumbs.
 
 * [[Tamarin]]
+* [[Squirrel Monkey]]
 
 ### **Reptiles**
 Stuff with scales.
 
 * [[Spectacled Caiman]]
+* [[Gaboon Viper]]
 
 ### **Rodents and other small mammals**
 Is it small, furry, and smaller than a bread box?
 
 * [[Eurasian Hamster]]
+* [[Rufous Elephant Shrew]]
 
 ### **Ungulates and hoofstock**
 Homies with hooves.
 
-
-* [[Oryx]]
 * [[Takin]]
+* [[Western Lowland Bongo]]
 * [[Lowland Nyala]]
 * [[Saiga Antelope]]
-* [[Bongo]]
-* [[Mouse Deer]]
 * [[Tibetan Antelope]]
+* [[Mouse Deer]]
 * [[Guanaco]]
+* [[Warthog]]
+* [[Pygmy Hippopotamus]]
+* [[Kirk's DikDik]]
+* [[Oryx]]
+* [[Sable Antelope]]
 
 ### **Waterbirds**
 Birds, but wetter.
 
-
+* [[Hammerkop]]
