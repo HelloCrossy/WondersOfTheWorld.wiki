@@ -22,7 +22,7 @@ All bars can be crafted into **three bar doors** with **6x bars** vertically. De
 | Door | Iron Nugget + <br>Matching Fence | ![](https://github.com/user-attachments/assets/68f60e44-8b78-4d18-8389-813ce530696f) |
 
 
-All bars can be crafted into **two trapdoors** with **6x bars** horizontally. Trapdoors can be used to create safe feeding doors for zookeepers, to avoid direct contact with [[aggressive|Animal-stats#aggressive]] animals.
+All bars can be crafted into **two trapdoors** with **6x bars** horizontally. Trapdoors can be used to create safe feeding doors for zookeepers, to avoid direct contact with [agggressive](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-temperament#aggressive) animals.
 
 | Type | Ingredients | Crafting Recipe |
 | --- | --- | --- |
