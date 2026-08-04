@@ -16,7 +16,7 @@ One bongo plush can be crafted with
 ## Caracal
 This plush is the soft, cuddly counterpart of the [[Caracal]].
 
-One emu plush can be crafted with
+One caracal plush can be crafted with
 | Ingredients | Crafting Recipe |
 | --- | --- |
 | Bamboo +<br>Black Wool +<br>Brown Wool +<br>White Wool | ![wild dog plush](https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/b1cdf5fe-ed75-43a5-bffd-27c6d965e84a) 
