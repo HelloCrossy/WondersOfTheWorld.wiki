@@ -31,6 +31,13 @@ Takin are a [low](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-breeding) fer
 ## Variants
 Takin have 4 species variants represented in WOTW: The Golden takin, Sichuan takin, Mishmi takin and Bhutan takin. All species variants can be found in the wild.
 
+| Golden | Sichuan | Mishmi | Bhutan | Baby |
+| --- | --- | --- | --- | --- |
+| <img width="380" height="182" alt="takin" src="https://github.com/user-attachments/assets/a2b5bc10-ad57-4e4a-97e3-36aaf724c17d" /> | <img width="380" height="182" alt="takin" src="https://github.com/user-attachments/assets/a2b5bc10-ad57-4e4a-97e3-36aaf724c17d" /> | <img width="380" height="182" alt="takin" src="https://github.com/user-attachments/assets/a2b5bc10-ad57-4e4a-97e3-36aaf724c17d" /> |<img width="380" height="182" alt="takin" src="https://github.com/user-attachments/assets/a2b5bc10-ad57-4e4a-97e3-36aaf724c17d" /> | <img width="380" height="182" alt="takin" src="https://github.com/user-attachments/assets/a2b5bc10-ad57-4e4a-97e3-36aaf724c17d" /> |
+
+
+
+
 <!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
 
 <table style="table-layout:fixed;">
