@@ -1,4 +1,7 @@
-_(image by: )_
+
+<img width="960" height="541" alt="image" src="https://github.com/user-attachments/assets/a45979a2-2cab-4753-b65f-e5d89e4db866" />
+
+_(image by: Judas8164)_
 
 The **Gaboon viper** is a [small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [snake](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#reptile) native to [[Africa|List-of-animals-by-region#africa]].
 
