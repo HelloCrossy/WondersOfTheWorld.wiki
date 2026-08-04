@@ -1,4 +1,4 @@
-_(image by: )_
+_(image by:Judas8164)_
 
 
 The **Margay** is a [small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [feline](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#felines) native to [[South America|List-of-animals-by-region#south-america]].
