@@ -1,4 +1,7 @@
-_(image by: )_
+
+<img width="960" height="541" alt="image" src="https://github.com/user-attachments/assets/ac1bd3a6-1976-47d5-936c-51f12d115584" />
+
+_(image by: Judas8164)_
 
 
 The **Tibetan antelope** is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [ungulate](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#ungulates-and-hoofstock) native to [[East Asia|List-of-animals-by-region#asia]].
