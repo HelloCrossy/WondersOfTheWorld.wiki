@@ -36,10 +36,10 @@ Pygmy hippo have 3 natural variants: Thug, Moo Deng & William Johnson. These are
     <th width="25%">Baby</th>
   </tr>
   <tr>
-    <td><img width="480" height="252" alt="pygmy_hippo" src="https://github.com/user-attachments/assets/488ec0fd-959f-4b48-b000-9b1d826c7272" /></td>
-    <td><img width="480" height="252" alt="pygmy_hippo(1)" src="https://github.com/user-attachments/assets/7f4d913c-e42e-4327-bc5d-2ead0c91999c" /></td>
-    <td><img width="480" height="252" alt="pygmy_hippo(2)" src="https://github.com/user-attachments/assets/a2a4b2c0-345c-4f0a-bcc6-df1ead15326e" /></td>
-    <td><img width="480" height="252" alt="pygmy_hippo(3)" src="https://github.com/user-attachments/assets/de703999-cd83-4291-839d-411e4c9dc7de" /></td>
+    <td><img width="480" height="152" alt="pygmy_hippo" src="https://github.com/user-attachments/assets/488ec0fd-959f-4b48-b000-9b1d826c7272" /></td>
+    <td><img width="480" height="152" alt="pygmy_hippo(1)" src="https://github.com/user-attachments/assets/7f4d913c-e42e-4327-bc5d-2ead0c91999c" /></td>
+    <td><img width="480" height="152" alt="pygmy_hippo(2)" src="https://github.com/user-attachments/assets/a2a4b2c0-345c-4f0a-bcc6-df1ead15326e" /></td>
+    <td><img width="480" height="152" alt="pygmy_hippo(3)" src="https://github.com/user-attachments/assets/de703999-cd83-4291-839d-411e4c9dc7de" /></td>
  
   </tr>
 </table>
