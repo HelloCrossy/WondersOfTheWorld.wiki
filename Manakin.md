@@ -1,7 +1,7 @@
 
-<img width="1020" height="571" alt="image" src="https://github.com/user-attachments/assets/dfe809bc-638c-44f2-8b6c-125142790e60" />
+<img width="960" height="541" alt="image" src="https://github.com/user-attachments/assets/dfe809bc-638c-44f2-8b6c-125142790e60" />
 
-_(image by:Judas8164)_
+_(image by: Judas8164)_
 
 The **Manakin** is a [tiny](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [bird](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#bird) native to [[South America|List-of-animals-by-region#south-america]].
 
