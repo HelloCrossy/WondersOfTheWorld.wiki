@@ -34,7 +34,7 @@ Release 1.1
 
 Release 2.0
 - [[Warthog]]
-- [[Pygmy Hippo]]
+- [[Pygmy Hippopotamus]]
 - [[Quetzal]] (Crested, Golden-Headed, Pavonine, Resplendent, White-Tipped)
 - [[Hammerkop]]
 
