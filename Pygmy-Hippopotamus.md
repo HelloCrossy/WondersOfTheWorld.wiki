@@ -36,10 +36,10 @@ Pygmy hippo have 3 natural variants: Thug, Moo Deng & William Johnson. These are
     <th width="25%">Baby</th>
   </tr>
   <tr>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/9752d98e-f409-4a80-97ac-d9457d042798"></td>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/15132dd8-d8a3-49cd-8dd0-a15bf3a786c8"></td>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/6e78aebe-9330-477d-adf8-bfaa1774f829"></td>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/85313243-2a16-4364-a823-3d457a02306e"></td>
+    <td><img width="480" height="252" alt="pygmy_hippo" src="https://github.com/user-attachments/assets/488ec0fd-959f-4b48-b000-9b1d826c7272" /></td>
+    <td><img width="480" height="252" alt="pygmy_hippo(1)" src="https://github.com/user-attachments/assets/7f4d913c-e42e-4327-bc5d-2ead0c91999c" /></td>
+    <td><img width="480" height="252" alt="pygmy_hippo(2)" src="https://github.com/user-attachments/assets/a2a4b2c0-345c-4f0a-bcc6-df1ead15326e" /></td>
+    <td><img width="480" height="252" alt="pygmy_hippo(3)" src="https://github.com/user-attachments/assets/de703999-cd83-4291-839d-411e4c9dc7de" /></td>
  
   </tr>
 </table>
