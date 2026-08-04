@@ -1,4 +1,7 @@
-_(image by: )_
+
+<img width="960" height="541" alt="image" src="https://github.com/user-attachments/assets/26780e5f-656c-4ae1-9121-347a7a3b1c70" />
+
+_(image by: Judas8164)_
 
 
 The **Serval** is a [medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [feline](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#felines) native to [[Africa|List-of-animals-by-region#africa]].
