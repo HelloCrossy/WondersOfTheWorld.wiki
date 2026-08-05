@@ -49,13 +49,13 @@ Release 2.1
 - [[Rufous Elephant Shrew]]
 
 Release 2.2
-- `REDACTED`
-- `REDACTED`
-- `REDACTED`
-- `REDACTED`
-- `REDACTED`
-- `REDACTED`
-- `REDACTED`
+- [[Bearded Vulture]]
+- [[Lowland Anoa]]
+- [[Ibis]] (African Sacred, American White, Scarlet, Northern Bald, Straw Necked, Madagascan, Black-Faced, Green, Crested)
+- [[Black-footed Cat]]
+- [[Peafowl]] (Indian, Green)
+- [[Ruffed Lemur]] (Red, Black & White)
+- [[Black & White Colobus]]
 - `REDACTED`
 - `REDACTED`
 - `REDACTED`
