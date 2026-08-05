@@ -1,73 +1,55 @@
-# Africa
-- Lowland Bongo (sub-Saharan Africa) 
-- Mountain Bongo (Aberdare Mountains (Central Kenya)
-- Fennec fox (Sahara Desert)
-- Lowland Nyala (Southern Mozambique, Eastern South Africa)
-- Serval (sub-Saharan Africa)
-- Eurasian Hoopoe (Europe, Asia, Central Africa)
-- Water Chevrotain (Congo Rainforest)
-- Caracal (Across Africa. parts of Türkiye, Arabian peninsula, Pakistan & India)
+### Africa
+* [[Western Lowland Bongo]] (Sub-Saharan Africa).
+* [[Lowland Nyala]] (Sub-Saharan Africa).
+* [[Serval]] (Sub-Saharan Africa).
+* [[Caracal]] (Sub-Saharan Africa).
+* [[Warthog]] (Sub-Saharan Africa).
+* [[Pygmy Hippopotamus]] (West Africa, Sub-Saharan Africa).
+* [[Hammerkop]] (Sub-Saharan Africa).
+* [[African Water Buffalo]] (Sub-Saharan Africa).
+* [[Kirk's Dikdik]] (East Africa, Sub-Saharan Africa).
+* [[Oryx]] (Sub-Saharan Africa).
+* [[Sable Antelope]] (Southern and Central Africa, Sub-Saharan Africa).
+* [[Honey Badger]] (Sub-Saharan Africa).
+* [[Gaboon Viper]] (Central and West Africa, Sub-Saharan Africa).
+* [[Rufous Elephant Shrew]] (East Africa, Sub-Saharan Africa).
+* [[Bearded Vulture]] (East Africa and Southern Africa).
+* [[Ibis]] (Sub-Saharan Africa).
+* [[Black-footed Cat]] (Southern Africa, Sub-Saharan Africa).
+* [[Black-and-white Colobus]] (Sub-Saharan Africa).
+* [[Nubian Ibex]] (Northeast Africa).
+* [[Fennec Fox]] (North Africa and Sahara region)
+* [[Ruffed Lemur]] (Madagascar).
+* [[Fossa]] (Madagascar).
+* [[Killifish]] (Sub-Saharan Africa and South America).
 
-# Asia
-- Indian Mouse deer( India, Southern Nepal)
-- Sri Lankan Spotted Mouse deer( Sri Lanka)
-- Yellow-striped Mouse deer( Sri Lanka)
-- Java Mouse deer( Java)
-- Lesser Mouse deer(Southeast Asia)
-- Greater Mouse deer( Myanmar, Thailand, Sumatra, Borneo)
-- Philippine Mouse deer(Balabac Island)
-- Eurasian Hoopoe (Europe, Asia, Central Africa)
-- Vietnam Mouse deer( Southern Vietnam)
-- Willamson's Mouse Deer (Northern Thailand, Northern Laos)
-- Saiga antelope (South western Russia/ northern Kazakhstan, and the mongol steppe)
-- Tibetan antelope (Tibetan plateau)
-- Bhutan Takin (Bhutan, Northeastern India, Tibet)
-- Mishimi Takin (India, Myanmar, China)
-- Sichuan Takin (Tibet)
-- Golden Takin (Qinling Mountains (China))
-- Oscar (South America, Invasive in Asia, Australia, USA)
-- Eurasian Hoopoe (Europe, Asia, Central Africa)
-- Eurasian Hamster ( Belgium & Alsace to Russia and Kazakhstan)
-- Pallas' Cat (From Iran to South Eastern Russia)
-- Sloth Bear (India)
+### Asia
+* [[Takin]] (Eastern Himalayas and Southeast Asia).
+* [[Tibetan Antelope]] (Central Asia).
+* [[Saiga Antelope]] (Central Asia).
+* [[Mouse Deer]] (South and Southeast Asia).
+* [[Eurasian Hoopoe]] (Asia, Europe and North Africa).
+* [[Sloth Bear]] (South Asia).
+* [[Eurasian Hamster]] (Europe and Western Asia).
+* [[Pallas' Cat]] (Central Asia).
+* [[Flowerhorn Cichlid]] (Captive hybrid, developed in Asia from Central American cichlids).
+* [[Peafowl]] (South Asia and Southeast Asia).
 
-# Australia
-- Emu (Mainland Australia)
-- North Island Brown Kiwi (North island (New Zealand)
-- Great Spotted Kiwi (South island (New Zealand)
-- Okarito Kiwi (Ōkārito forest (New Zealand)
-- Southern Brown Kiwi (South island (New Zealand)
-- Little Spotted Kiwi (Hen island, Tiritiri Matangi & Motuihe islands, Red Mercury island, Kapiti island, Long island, Karori Sanctuary (New Zealand)
-- Oscar (South America, Invasive in Asia, Australia, USA)
+### South America
+* [[Tamarin]] (South America).
+* [[Manakin]] (South America).
+* [[Spectacled Caiman]] (South America).
+* [[Squirrel Monkey]] (South America).
+* [[Guanaco]] (South America).
+* [[Tetra]] (South America).
+* [[Discus Fish]] (South America).
+* [[Oscar]] (South America).
+* [[Margay]] (Central and South America).
+* [[Southern Caracara]] (South America).
+* [[Quetzal]] (Central America).
+* [[Killifish]] (Sub-Saharan Africa and South America).
 
-# Europe
-- Eurasian Hoopoe (Europe, Asia, Central Africa)
-- Eurasian Hamster (Belgium & Alsace to Russia and Kazakhstan)
+### Oceania
+* [[Emu]] (Australia).
+* [[Kiwi]] (New Zealand).
 
-# South America
-* Margay (From Northern Mexico to Southern Brazil / Northern Uruguay)
-* Oscar (South America, Invasive in Asia, Australia, USA)
-* Discus (Amazon River Basin)
-* Spectacled Caiman (Yucatan peninsula to Southern Amazon)
-* Guanaco (Andean mountains & Argentina)
-* Cotton-Top Tamarin (North Western Colombia)
-* Pied Tamarin (Around the city of Manaus (North Western Brazil))
-* White-Footed Tamarin (North Western Colombia)
-* Eastern Black-Handed Tamarin (Eastern Brazil)
-* Golden Lion Tamarin (Poço das Antas Biological Reserve & Fazenda União Biological Reserve (Southern Brazil))
-* Golden-Headed Lion Tamarin (Bahia (Eastern Brazil))
-* Emperor Tamarin (Acre & Amazonas (Brazil) to eastern Peru and northern Bolivia)
-* Red-Handed Tamarin (Northern Brazil, French guiana, Guyana & Suriname)
-* Araripe Manakin (Chapada do Araripe (Northern Brazil))
-* Blue-Backed Manakin (Across Northern South America)
-* Blue-Capped Manakin (North Western South America)
-* Gold-Headed Manakin (Northern South America)
-* Red-Headed Manakin (Brazil)
-* White-Bearded Manakin (Across Northen South America)
-* White-Collared Manakin (Southern Mexico to Costa Rica)
-* White-Crowned Manakin (Costa Rica, Peru & Brazil)
-* Band-Tailed Manakin (Central South America
-* Golden-Collared Manakin (North Western Colombia & Southern Panama)
-
-# North America
-- Oscar (South America, Invasive in Asia, Australia, USA)
