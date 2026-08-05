@@ -1,4 +1,7 @@
-_(image by: )_
+
+<img width="960" height="541" alt="image" src="https://github.com/user-attachments/assets/03d2bb40-0911-44b0-84ed-1c74c7080efd" />
+
+_(image by: Judas8164)_
 
 
 The **Mouse Deer** is a [tiny](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size) [ungulate](https://github.com/HelloCrossy/WondersOfTheWorld/wiki/List-of-animals-by-type#ungulates-and-hoofstock) native to [[Southeast Asia|List-of-animals-by-region#asia]].
