@@ -1,0 +1,13 @@
+**Red brick** is a decorative construction block.
+
+Red bricks are a versatile construction block, useable across your zoo builds and general minecraft world.
+
+| **Red brick** | **Red brick slab** | **Red brick stairs** | **Red brick wall** |
+| --- | --- | --- | --- |
+| <img src="https://github.com/user-attachments/assets/a9bca0e8-0a94-49c5-987b-33e893742754" height="200px"> | <img src="https://github.com/user-attachments/assets/ab3406ec-fff9-48d3-88ab-3e9ff63e1443" width="200px"> | <img src="https://github.com/user-attachments/assets/34db9b6f-e0a3-4007-acea-c95fa71a975a" height="200px"> |<img src="https://github.com/user-attachments/assets/34db9b6f-e0a3-4007-acea-c95fa71a975a" height="200px"> |
+
+8 red brick can be crafted with **8x breeze block and 1x red dye**
+
+| Ingredients | Crafting Recipe |
+| --- | --- |
+| Breeze block +<br>Red Dye | <img width="305" height="161" alt="image" src="https://github.com/user-attachments/assets/d45dd74a-4638-4512-9487-88d28bef679c" /> |
