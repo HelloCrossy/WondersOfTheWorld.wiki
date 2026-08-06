@@ -54,7 +54,7 @@
 * [[Lesser Mouse-deer]] (Southeast Asia)
 * [[Yellow-striped Mouse-deer]] (South Asia, India and Sri Lanka)
 * [[Sloth Bear]] (South Asia)
-* [[Pallas' Cat]] (Central Asia)
+* [[Pallas Cat]] (Central Asia)
 * [[Flowerhorn Cichlid]] (Captive hybrid, developed in Asia from Central American cichlids)
 * [[Peafowl]] (South Asia and Southeast Asia)
 * [[Golden Wonder Killifish]] (South Asia and Southeast Asia, India, Sri Lanka, Myanmar and Thailand)
