@@ -1,55 +1,132 @@
 ### Africa
-* [[Western Lowland Bongo]] (Sub-Saharan Africa).
-* [[Lowland Nyala]] (Sub-Saharan Africa).
-* [[Serval]] (Sub-Saharan Africa).
-* [[Caracal]] (Sub-Saharan Africa).
-* [[Warthog]] (Sub-Saharan Africa).
-* [[Pygmy Hippopotamus]] (West Africa, Sub-Saharan Africa).
-* [[Hammerkop]] (Sub-Saharan Africa).
-* [[African Water Buffalo]] (Sub-Saharan Africa).
-* [[Kirk's Dikdik]] (East Africa, Sub-Saharan Africa).
-* [[Oryx]] (Sub-Saharan Africa).
-* [[Sable Antelope]] (Southern and Central Africa, Sub-Saharan Africa).
-* [[Honey Badger]] (Sub-Saharan Africa).
-* [[Gaboon Viper]] (Central and West Africa, Sub-Saharan Africa).
-* [[Rufous Elephant Shrew]] (East Africa, Sub-Saharan Africa).
-* [[Bearded Vulture]] (East Africa and Southern Africa).
-* [[Ibis]] (Sub-Saharan Africa).
-* [[Black-footed Cat]] (Southern Africa, Sub-Saharan Africa).
-* [[Black-and-white Colobus]] (Sub-Saharan Africa).
-* [[Nubian Ibex]] (Northeast Africa).
+* [[Western Lowland Bongo]] (Sub-Saharan Africa)
+* [[Lowland Nyala]] (Sub-Saharan Africa)
+* [[Serval]] (Sub-Saharan Africa)
+* [[Caracal]] (Sub-Saharan Africa)
+* [[Warthog]] (Sub-Saharan Africa)
+* [[Pygmy Hippopotamus]] (West Africa, Sub-Saharan Africa)
+* [[Hammerkop]] (Sub-Saharan Africa)
+* [[African Water Buffalo]] (Sub-Saharan Africa)
+* [[Kirk's Dikdik]] (East Africa, Sub-Saharan Africa)
+* [[Water Mouse-deer]] (Central and West Africa)
+* [[Sable Antelope]] (Southern and Central Africa, Sub-Saharan Africa)
+* [[Honey Badger]] (Sub-Saharan Africa)
+* [[Gaboon Viper]] (Central and West Africa, Sub-Saharan Africa)
+* [[Rufous Elephant Shrew]] (East Africa, Sub-Saharan Africa)
+* [[Bearded Vulture]] (East Africa and Southern Africa)
+* [[Black-footed Cat]] (Southern Africa, Sub-Saharan Africa)
+* [[Black-and-white Colobus]] (Sub-Saharan Africa)
+* [[Nubian Ibex]] (Northeast Africa)
 * [[Fennec Fox]] (North Africa and Sahara region)
-* [[Ruffed Lemur]] (Madagascar).
-* [[Fossa]] (Madagascar).
-* [[Killifish]] (Sub-Saharan Africa and South America).
+* [[Ruffed Lemur]] (Madagascar)
+* [[Fossa]] (Madagascar)
+* [[Black Pearl Killifish]] (Central Africa, Gabon and Congo Basin)
+* [[Magnificent Killifish]] (Central Africa, Gabon)
+* [[Volcano Killifish]] (Central Africa, Cameroon)
+* [[Lyretail Killifish]] (West Africa, coastal regions from Cameroon to Gabon)
+* [[Striped Killifish]] (West Africa, Gabon and Equatorial Guinea)
+* [[Gabon Jewel Killifish]] (Central Africa, Gabon)
+* [[Clown Killifish]] (West Africa, coastal regions from Guinea to Nigeria)
+* [[Scimitar-horned Oryx]] (North Africa, formerly widespread in the Sahara region; reintroduced populations in Chad)
+* [[Beisa Oryx]] (East Africa, Ethiopia, Kenya, Somalia and Tanzania)
+* [[Gemsbok]] (Southern Africa, Botswana, Namibia and South Africa)
+* [[Fringe-eared Oryx]] (East Africa, Kenya and Tanzania)
+* [[Black-and-white Ruffed Lemur]] (Madagascar)
+* [[Red Ruffed Lemur]] (Madagascar)
+* [[African Sacred Ibis]] (Sub-Saharan Africa)
+* [[Madagascan Ibis]] (Madagascar)
+* [[Black-faced Ibis]] (Southern Africa)
 
 ### Asia
-* [[Takin]] (Eastern Himalayas and Southeast Asia).
-* [[Tibetan Antelope]] (Central Asia).
-* [[Saiga Antelope]] (Central Asia).
-* [[Mouse Deer]] (South and Southeast Asia).
-* [[Eurasian Hoopoe]] (Asia, Europe and North Africa).
-* [[Sloth Bear]] (South Asia).
-* [[Eurasian Hamster]] (Europe and Western Asia).
-* [[Pallas' Cat]] (Central Asia).
-* [[Flowerhorn Cichlid]] (Captive hybrid, developed in Asia from Central American cichlids).
-* [[Peafowl]] (South Asia and Southeast Asia).
+* [[Golden Takin]] (Eastern Himalayas, China)
+* [[Sichuan Takin]] (Eastern Himalayas, China)
+* [[Mishmi Takin]] (Eastern Himalayas, China and India)
+* [[Bhutan Takin]] (Eastern Himalayas, Bhutan, China and India)
+* [[Tibetan Antelope]] (Central Asia)
+* [[Saiga Antelope]] (Central Asia)
+* [[Philippine Mouse-deer]] (Southeast Asia, Philippines)
+* [[Greater Mouse-deer]] (Southeast Asia)
+* [[Javan Mouse-deer]] (Southeast Asia, Indonesia)
+* [[Sri Lankan Spotted Mouse-deer]] (South Asia, Sri Lanka)
+* [[Williamson's Mouse-deer]] (Southeast Asia, Thailand)
+* [[Vietnamese Mouse-deer]] (Southeast Asia, Vietnam)
+* [[Indian Spotted Mouse-deer]] (South Asia, India)
+* [[Lesser Mouse-deer]] (Southeast Asia)
+* [[Yellow-striped Mouse-deer]] (South Asia, India and Sri Lanka)
+* [[Sloth Bear]] (South Asia)
+* [[Pallas' Cat]] (Central Asia)
+* [[Flowerhorn Cichlid]] (Captive hybrid, developed in Asia from Central American cichlids)
+* [[Peafowl]] (South Asia and Southeast Asia)
+* [[Golden Wonder Killifish]] (South Asia and Southeast Asia, India, Sri Lanka, Myanmar and Thailand)
+* [[Arabian Oryx]] (Arabian Peninsula, especially Oman, Saudi Arabia and the United Arab Emirates)
+* [[Indian Peafowl]] (South Asia, India, Pakistan, Nepal and Sri Lanka)
+* [[Green Peafowl]] (Southeast Asia, Myanmar, Thailand, Cambodia, Laos, Vietnam and Indonesia)
+* [[Crested Ibis]] (East Asia, China and Japan)
 
 ### South America
-* [[Tamarin]] (South America).
-* [[Manakin]] (South America).
-* [[Spectacled Caiman]] (South America).
-* [[Squirrel Monkey]] (South America).
-* [[Guanaco]] (South America).
-* [[Tetra]] (South America).
-* [[Discus Fish]] (South America).
-* [[Oscar]] (South America).
-* [[Margay]] (Central and South America).
-* [[Southern Caracara]] (South America).
-* [[Quetzal]] (Central America).
-* [[Killifish]] (Sub-Saharan Africa and South America).
+* [[Tamarin]] (South America)
+* [[Manakin]] (South America)
+* [[Spectacled Caiman]] (South America)
+* [[Squirrel Monkey]] (South America)
+* [[Guanaco]] (South America)
+* [[Tetra]] (South America)
+* [[Discus Fish]] (South America)
+* [[Oscar]] (South America)
+* [[Margay]] (Central and South America)
+* [[Southern Caracara]] (South America)
+* [[Cotton-top Tamarin]] (Northern South America, Colombia)
+* [[Emperor Tamarin]] (Western Amazon, Peru, Brazil and Bolivia)
+* [[Red-handed Tamarin]] (Northern South America, Brazil, Guyana, Suriname and French Guiana)
+* [[Pied Tamarin]] (Northern South America, Brazil)
+* [[Eastern Black-handed Tamarin]] (Eastern Amazon, Brazil)
+* [[White-footed Tamarin]] (Northern South America, Colombia)
+* [[Golden Lion Tamarin]] (Atlantic Forest, Brazil)
+* [[Golden-headed Lion Tamarin]] (Atlantic Forest, Brazil)
+* [[Black Lion Tamarin]] (Atlantic Forest, Brazil)
+* [[Black-faced Lion Tamarin]] (Atlantic Forest, Brazil)
+* [[Moustached Tamarin]] (Western Amazon, Peru, Brazil and Bolivia)
+* [[Geoffroy's Tamarin]] (Central America, Panama and Colombia)
+* [[Araripe Manakin]] (Northeastern Brazil)
+* [[Golden-headed Manakin]] (Northern South America)
+* [[Blue-capped Manakin]] (Amazon Basin)
+* [[Blue-backed Manakin]] (Northern South America)
+* [[Red-headed Manakin]] (Northern South America)
+* [[White-bearded Manakin]] (Northern South America)
+* [[White-crowned Manakin]] (Northern South America)
+* [[Band-tailed Manakin]] (Western Amazon)
+* [[Collins' Squirrel Monkey]] (Eastern Amazon, Brazil)
+* [[Black-capped Squirrel Monkey]] (Western Amazon, Bolivia, Brazil and Peru)
+* [[Bare-eared Squirrel Monkey]] (Central Amazon, Brazil)
+* [[Humboldt's Squirrel Monkey]] (Northern Amazon, Colombia, Venezuela and Brazil)
+* [[Black Squirrel Monkey]] (Central Amazon, Brazil)
+* [[Guianan Squirrel Monkey]] (The Guianas and northern Brazil)
+* [[Neon Tetra]] (Western Amazon, Brazil, Colombia and Peru)
+* [[Cardinal Tetra]] (Rio Negro and Upper Orinoco, Brazil, Colombia and Venezuela)
+* [[Rainbow Tetra]] (Western Colombia)
+* [[Black Neon Tetra]] (Paraguay River Basin, Brazil and Paraguay)
+* [[Cochu's Blue Tetra]] (Western Amazon, Peru)
+* [[Buenos Aires Tetra]] (Paraná–Paraguay Basin, Argentina, Paraguay and Brazil)
+* [[Scarlet Ibis]] (Northern South America, Venezuela, Colombia, Guyana and Brazil)
+* [[Green Ibis]] (Northern South America and southern Central America)
+* [[Quetzal]] (Central America)
+* [[Geoffroy's Tamarin]] (Southern Central America, Panama)
+* [[White-collared Manakin]] (Southern Central America, from southern Mexico to Panama)
+* [[Central American Squirrel Monkey]] (Costa Rica and Panama)
+
+### North America
+* [[Blind Cave Tetra]] (Northeastern Mexico)
+* [[American White Ibis]] (Central America, Caribbean and southeastern United States)
 
 ### Oceania
-* [[Emu]] (Australia).
-* [[Kiwi]] (New Zealand).
+* [[Emu]] (Australia)
+* [[Straw-necked Ibis]] (Australia and New Guinea)
+* [[North Island Brown Kiwi]] (New Zealand, North Island)
+* [[Southern Brown Kiwi]] (New Zealand, South Island, Stewart Island and nearby islands)
+* [[Okarito Kiwi]] (New Zealand, Okarito region, South Island)
+* [[Greater Spotted Kiwi]] (New Zealand, South Island)
+* [[Little Spotted Kiwi]] (New Zealand, offshore islands and protected areas)
 
+### Widespread over several continents
+* [[Eurasian Hoopoe]] (Asia, Europe and North Africa)
+* [[Eurasian Hamster]] (Europe and Western Asia)
+* [[Northern Bald Ibis]] (North Africa and parts of the Middle East; reintroduced populations in Morocco)
